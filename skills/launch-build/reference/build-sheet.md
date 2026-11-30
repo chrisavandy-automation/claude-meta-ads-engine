@@ -6,8 +6,9 @@ Meta renames menus and buttons often. Each line below says what the setting **do
 
 ```
 # <Business> · <campaign name> · build sheet (<date>)
-Status: draft / ready to build / built <date> / live <date>
+Status: draft sheet / ready to build / built as draft <date> / published <date> (by the user)
 Shape: fair test | small-budget start, because <reason>
+Campaign tag: <e.g. FQ12> (every ad code starts with it)
 Blockers before build: <list, or "none">
 
 ## 1. Campaign
@@ -20,7 +21,7 @@ Blockers before build: <list, or "none">
 - Bid strategy: highest volume (no cost cap, no bid cap)
 
 ## 2. Ad sets (one row per ad set; one ad in each for a fair test)
-| # | Ad set name | Locations | Daily budget (fair test only) | Ad code |
+| # | Ad set name (`<code> · <area>`) | Locations | Daily budget (fair test only) | Ad code |
 |---|---|---|---|---|
 
 Same for every ad set:
@@ -37,7 +38,7 @@ Same for every ad set:
 - Placements: automatic (Advantage+)
 
 ## 3. Ads
-| Code | Ad name | Format | Files (square/4:5 + 9:16) | Link | Button | Primary text | Headline |
+| Code (`<tag>-V01`) | Ad name | Format | Files (square/4:5 + 9:16) | Link | Button | Primary text | Headline |
 |---|---|---|---|---|---|---|---|
 
 Same for every ad:
@@ -60,13 +61,13 @@ Same for every ad:
 |---|---|---|
 ```
 
-## Click by click (the usual path)
+## Click by click (without the connector)
 1. **Ads Manager → Create.** Pick the objective from the plan. If asked, choose manual set-up. Name the campaign.
 2. **Campaign level:** special ad category (only if the plan says so), A/B test off, campaign budget on or off as the plan says, bid strategy highest volume. Next.
 3. **Ad set level:** name it; where the result happens; performance goal; pick the dataset and event (a brand-new event can show as "inactive" until it fires for real; that's fine if it passed the test in D `pixel-and-events`); budget (fair test only) and start date; locations, age; automatic audience on; placements automatic. Next.
 4. **Ad level:** name it with its code; pick the page and Instagram account; format (single image or video / carousel); upload the square or 4:5 file, then swap in the 9:16 file for Stories and Reels (look for "edit placements" or the crop options per placement); primary text, headline, button; the link; URL parameters; check website events are ticked with the right dataset. Look at every placement preview.
 5. **More ads (fair test):** duplicate the whole ad set, rename it, swap the ad's files, copy and name. **Re-check the settings on every duplicate**: budgets, events and placements can shift when copied.
-6. **Don't publish yet.** Save as draft (or leave it unpublished) and run G `ready-to-launch` first.
+6. **Don't publish yet.** Leave it as a draft and run G `ready-to-launch` first.
 
 ## Before Publish (G `ready-to-launch` checks all of these)
 1. The event was proven firing, once, on the right page

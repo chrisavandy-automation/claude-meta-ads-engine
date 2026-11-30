@@ -16,7 +16,7 @@ Other skills don't send users here when the profile is missing: each one asks th
 
 ## Inputs
 - Nothing required. If `my-ads-profile.md` already exists, read it and only ask about what's missing or changed.
-- Optional: the Meta Ads connector, read-only.
+- The Meta Ads connector, if connected (step C asks them to connect it).
 
 ## Steps
 **A. Situation.** One line on what's about to happen ("Six quick questions so every step fits your business. I only ever read your ad account, never change it."), then one question with these options:
@@ -38,7 +38,8 @@ Other skills don't send users here when the profile is missing: each one asks th
 
 If they don't know their conversion rates, say the engine will use starting points (`reference/rules-of-thumb.md`, section 1) until real numbers come in. Don't let a "not sure" stop the interview.
 
-**C. Look at the account (only if the connector is attached).** Read-only: list the ad accounts they can see and let them pick one; note whether it has spent before and whether a pixel or dataset exists. Don't analyse anything yet. If the connector isn't attached, explain in one line that it's optional: with it, the engine reads their numbers directly; without it, they paste screenshots or exports when asked.
+**C. Connect the account.** If the Meta Ads connector isn't connected, ask them to connect it now: "In Claude, open Settings → Connectors, add Meta Ads, and sign in with the Facebook profile that manages your ad account." Say in two lines why: Claude can then read your numbers directly and build campaigns for you as drafts; it never publishes, switches anything on or changes a budget, so nothing spends until you press Publish. If they can't or won't, carry on: every skill also works from screenshots, exports and a click-by-click sheet.
+Once connected: list the ad accounts they can see and let them pick one; note whether it has spent before and whether a pixel or dataset exists. Don't analyse anything yet.
 
 **D. Write the profile.** Fill `reference/profile-template.md` with their answers. Write "not sure" rather than guess, and leave "My numbers" empty (`numbers-first` fills it).
 - In Claude Code or any app that can save files: save it as `my-ads-profile.md` in their working folder.
@@ -61,7 +62,7 @@ If they don't know their conversion rates, say the engine will use starting poin
 Statuses: `pass` (profile written) · `needs_data` (something needed to route is missing, e.g. no idea what a result is).
 
 ## Guardrails
-- Read-only on the ad account. Never publish, pause, edit or change budgets. The engine advises; the user clicks.
+- Reads the ad account; never publishes, switches on, pauses, deletes or changes a budget. Only F `launch-build` creates anything, and only as an unpublished draft after the user says "build it". Say this once, plainly, in step C.
 - Don't judge their ads or account here; that's Part 4. Just find the starting point.
 - Never invent a number for them. "Not sure" stays "not sure" until a skill works it out.
 - Plain words. If a Meta term has to come up (pixel, ad set), explain it in one line the first time.

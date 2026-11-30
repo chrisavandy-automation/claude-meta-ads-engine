@@ -33,7 +33,7 @@ Read `my-ads-profile.md` first.
 
 **E. Budget per ad set.** Fair test: each ad set gets at least the floor, and at least the target cost per result. Small-budget start: one budget for the campaign. Show daily and 30-day totals against their budget.
 
-**F. Names.** Campaign, ad set and ad names using "Naming"; give every ad its code.
+**F. Names.** Pick the campaign tag, then build the campaign, ad set and ad names and every ad code from it, using "Naming". The same codes go in the tracking sheet.
 
 **G. Save the plan.** Save `test-plan-<yyyy-mm>.md` (or show it, if files can't be saved) with everything above plus the switch-off line and the first review day (day 3–5). Update "Current step" and "Next step" in the profile.
 
@@ -52,6 +52,6 @@ Read `my-ads-profile.md` first.
 Statuses: `pass` (plan ready) · `fix` (event not proven, or fewer than 3 ads) · `needs_data` (no target or budget).
 
 ## Guardrails
-- Read-only. This plans; it builds nothing in their account.
+- This plans; building is F `launch-build`. Reads the ad account; never publishes, switches on, pauses, deletes or changes a budget. Only F `launch-build` creates anything, and only as an unpublished draft after the user says "build it".
 - Starting points, not laws: say that the per-ad budget and the 5-ad round are where to start, and their results will move them.
 - Special ad categories are Meta's rule, not a suggestion; when in doubt, check Meta's current list with them.

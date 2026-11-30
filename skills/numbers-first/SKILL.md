@@ -54,4 +54,4 @@ Statuses: `pass` (targets set) · `hypothesis` (targets set on starting-point ra
 ## Guardrails
 - These are targets, not promises. Say once that real results will move them, and that Part 4 updates them.
 - Never invent a rate or a price. If the user doesn't know, use the labelled starting point.
-- Read-only on the ad account.
+- Reads the ad account; never publishes, switches on, pauses, deletes or changes a budget. Only F `launch-build` creates anything, and only as an unpublished draft after the user says "build it".

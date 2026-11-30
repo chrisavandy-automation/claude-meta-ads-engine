@@ -4,7 +4,7 @@ Free Claude skills that walk you through running Meta (Facebook and Instagram) a
 
 Never run an ad? It starts with what you can afford to pay for a customer and takes you through set-up, making the ads, launching a fair test, reading the results and scaling what works. Already running ads? It reads your account and tells you what to switch off, what to change and what to scale.
 
-**Claude never touches your money.** The skills only read your ad account. They never publish, pause or change a budget: Claude tells you what to do and you click the buttons.
+**Claude builds, you publish.** Claude reads your ad account and can build a campaign for you as an unpublished draft. It never publishes, switches on, pauses or changes a budget: nothing spends a penny until you press Publish in Ads Manager.
 
 ## Install
 
@@ -16,7 +16,7 @@ Never run an ad? It starts with what you can afford to pay for a customer and ta
 
 **Claude app (claude.ai):** download the zip for each skill from Releases and upload it under Settings → Capabilities → Skills.
 
-**Optional, but worth it:** attach the Meta Ads connector to Claude. With it, the skills read your account's numbers directly. Without it, they ask you for a screenshot or an export when they need data.
+**Connect your Meta account (do this first):** in Claude, open Settings → Connectors, add **Meta Ads**, and sign in with the Facebook profile that manages your ad account. With it, Claude reads your numbers directly and can build campaigns as drafts. Without it, everything still works, but you'll paste screenshots and click through Ads Manager yourself from a sheet Claude writes.
 
 ## Then just ask
 Tell Claude what you want in your own words, for example:

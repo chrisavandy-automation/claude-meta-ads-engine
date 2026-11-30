@@ -2,7 +2,7 @@
 
 The campaign is built but not yet published (or published and paused). Each check says what to look at with the Meta Ads connector, and what to ask for without it.
 
-| # | Check | Pass when | With the connector (read-only) | Without it |
+| # | Check | Pass when | With the connector | Without it |
 |---|---|---|---|---|
 | 1 | Matches the sheet | Every campaign, ad set and ad setting equals the build sheet | Read the campaign, ad sets and ads; compare field by field | Screenshots of each level's settings, or they read them out |
 | 2 | Objective and event | Objective and event as planned; the event has fired in real tests | Ad set's optimisation event; dataset's recent events | Screenshot of the ad set's conversion section + Events Manager overview |

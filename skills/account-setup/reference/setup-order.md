@@ -25,5 +25,5 @@ Why the order matters: each piece hangs off the one before it. An ad account mad
 | Wrong currency or time zone | Picked at creation | New ad account in the same portfolio |
 | Ads say "special ad category required" | Housing, credit, jobs, or social / political subjects | Not a set-up fault; handled in E `campaign-structure` |
 
-## What the connector can confirm (read-only)
+## What the connector can confirm
 The ad accounts they can see (and each one's currency, time zone, status and whether it has spent), the pages and Instagram accounts linked to it, the datasets and whether each is connected, and who has access. Anything it can't see (two-factor, domain verification, card details), ask.

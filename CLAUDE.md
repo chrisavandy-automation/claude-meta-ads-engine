@@ -5,7 +5,8 @@ A free pack of Claude skills that walks anyone, in any industry, through running
 - Every skill has the same six parts (when it runs, inputs, lettered steps, decision rules, output, guardrails); template in `docs/skill-template.md`.
 - Own words only. No course, author or framework names from the source material, no copied text, own examples. Never credit the source course.
 - No niche. Examples rotate across industries; "result" means whatever the user counts (sale, lead, booked call, enquiry).
-- Skills only read the ad account. They never publish, pause, or change budgets. Missing data → `needs_data`, never a guessed number.
+- The account rule: skills read the ad account freely. Only `launch-build` creates anything, only after the user says "build it", and only as an unpublished draft. Nothing ever publishes, switches on, pauses, deletes or changes a budget; the user does those in Ads Manager. Missing data → `needs_data`, never a guessed number.
+- Users are told to connect the Meta Ads connector; every skill still works without it (screenshots, exports, a click-by-click sheet).
 - Every number lives in `shared/rules-of-thumb.md`, labelled as a starting point to adjust. Edit `shared/` only, then run `scripts/sync-shared.sh` (copies it into each skill's `reference/`).
 - Workflow: build one part at a time on a `draft/part-<n>` branch, show Chris what each skill does, merge to `main` only on his sign-off.
 - Corrections: park in `docs/next-up.md` → "Parked notes"; fold into the skill on Chris's approval.

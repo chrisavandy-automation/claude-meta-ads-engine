@@ -41,12 +41,15 @@ Small-budget start, the catch: one ad can take most of the money in a day. An ad
 Required by Meta for: housing (property sale or rent, mortgages, letting, home insurance), employment (job ads), credit and financial products, and social, electoral or political issues. These narrow the targeting options (no age or postcode targeting in some places). Building work, home improvement, healthcare and most services are **not** in a category. If unsure, check Meta's current list; picking one you don't need limits targeting for nothing, leaving one out that you need gets ads rejected.
 
 ## Naming
-Names are for you, not the customer. They must let you match every ad to its row in the tracking sheet at a glance.
+Names are for you, not the customer. Every ad's code comes from the campaign it's in, so one glance at a code tells you which campaign, which type of ad and which version, and the same code is used in the tracking sheet.
 
+**1. Give the campaign a short tag:** 2–4 capital letters for the offer, plus the month as two digits. "Free quote, December" → `FQ12`. "Spring sale, March" → `SS03`. Two campaigns for the same offer in the same month add a letter: `FQ12B`.
+
+**2. Build every name from the tag:**
 | Level | Pattern | Example |
 |---|---|---|
-| Campaign | `<offer> · <test or scale> · <yyyy-mm>` | `Free quote · test · 2026-12` |
-| Ad set | `<audience or area> · <ad code>` | `Broad UK · V01` / `St Albans 10mi · S02` |
-| Ad | `<ad code> · <angle or first words>` | `V01 · before-and-after` |
+| Campaign | `<tag> · <offer> · <test or scale>` | `FQ12 · Free quote · test` |
+| Ad set | `<ad code> · <audience or area>` | `FQ12-V01 · Broad UK` / `FQ12-S02 · St Albans 10mi` |
+| Ad | `<ad code> · <angle or first words>` | `FQ12-V01 · before-and-after` |
 
-Ad codes: `V` video, `S` single image, `C` carousel, then a number (`V01`, `S02`). A new version of an ad adds a letter: `V01b`, `V01c`, so the family stays together.
+**3. Ad codes:** the campaign tag, then `V` video, `S` single image or `C` carousel, then a number: `FQ12-V01`, `FQ12-S02`, `FQ12-C03`. A new version of an ad adds a letter: `FQ12-V01b`, `FQ12-V01c`, so the family stays together. When a winner moves to a scaling campaign it keeps its code, so its history follows it.

@@ -29,7 +29,7 @@ Last updated: <date>
 - Who makes the ads: <me on my phone / a designer or editor / AI tools / nobody yet>
 
 ## Set-up
-- Meta Ads connector attached to Claude: <yes / no>
+- Meta Ads connector connected: <yes / no / can't (reason)>
 - Ad account ID: <act_… or "not sure">
 - Pixel or dataset installed: <yes / no / not sure>
 - Website or landing page: <URL or "none yet">

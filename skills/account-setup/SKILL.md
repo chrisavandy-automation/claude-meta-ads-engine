@@ -20,7 +20,7 @@ Read `my-ads-profile.md` first.
   1. Have you run Meta ads before on this business?
   2. Is the Meta Ads connector attached? If not, can you send a screenshot of Business settings?
   3. Where are customers (for time zone and currency)?
-- Optional: the Meta Ads connector (read-only).
+- The Meta Ads connector, if connected (recommended).
 
 ## Steps
 **A. Find what exists.** With the connector: read what "What the connector can confirm" in `reference/setup-order.md` lists. Without it: ask them to open business.facebook.com/settings and tell you (or screenshot) what's under Pages, Instagram accounts, Ad accounts and Datasets.
@@ -47,6 +47,6 @@ Read `my-ads-profile.md` first.
 Statuses: `pass` · `fix` · `needs_data`.
 
 ## Guardrails
-- Read-only. Never create, change, assign or delete anything in their account; they click.
+- Never creates, changes, assigns or deletes anything in their set-up; they click. Reads the ad account; never publishes, switches on, pauses, deletes or changes a budget. Only F `launch-build` creates anything, and only as an unpublished draft after the user says "build it".
 - Never ask for passwords or login codes, and never suggest sharing a login. Access goes through the business portfolio.
 - Menus move: if a step doesn't match their screen, say so and help them find it, don't insist.

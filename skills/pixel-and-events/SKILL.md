@@ -20,7 +20,7 @@ Read `my-ads-profile.md` first.
   1. What happens after someone clicks your ad, step by step (page, form, booking, checkout)?
   2. What's the website or funnel built with?
   3. What's the result you want from ads?
-- Optional: the Meta Ads connector (datasets, events received, event quality: read-only); the site URL to look at the pages.
+- Optional: the Meta Ads connector (datasets, events received, event quality); the site URL to look at the pages.
 
 ## Steps
 **A. Map the funnel.** Write their funnel as numbered steps from the click to the result, using their own words for each page. Confirm it with them.
@@ -51,6 +51,6 @@ Read `my-ads-profile.md` first.
 Statuses: `pass` · `fix` · `needs_data` · `hypothesis` (looks right in code, not yet seen firing).
 
 ## Guardrails
-- Read-only. Never change their dataset, events, site or settings; they do it.
+- Never changes their dataset, events, site or settings; they do it. Reads the ad account; never publishes, switches on, pauses, deletes or changes a budget. Only F `launch-build` creates anything, and only as an unpublished draft after the user says "build it".
 - Test orders: suggest a cheap product or a refunded order; never a fake lead into a real client's CRM without telling them.
 - Privacy: advanced matching sends hashed customer details; tell them to make sure their privacy policy and cookie banner cover Meta tracking where the law requires it (UK and EU especially).

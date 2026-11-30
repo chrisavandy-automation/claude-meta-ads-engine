@@ -30,7 +30,7 @@ Fixed format: one-line verdict, the table, the next skill to run.
 Statuses: `pass` · `fix` · `needs_data` · `hypothesis`.
 
 ## Guardrails
-- Read-only on the ad account: never publish, pause, or change budgets.
+- The account rule (CLAUDE.md): read freely; never publish, switch on, pause, delete or change a budget. Only F `launch-build` creates anything, as an unpublished draft, after the user's yes.
 - No invented results, reviews or urgency; Meta policy.
 - Say when a number is a starting point, not a fact about their account.
 ```

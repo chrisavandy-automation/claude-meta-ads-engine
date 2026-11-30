@@ -11,7 +11,7 @@
 | E | `campaign-structure` | 2 Set-up | How should the test campaign be laid out, and how much goes on each ad? |
 | F | `launch-build` | 2 Set-up | What exactly do I click and type in Ads Manager? |
 | G | `ready-to-launch` | 2 Set-up | Is what I built safe to switch on? |
-| H | `competitor-ads` | 3 Creative | Which ads in my market have been running longest, and why? |
+| H | `market-research` | 3 Creative | What do my customers say, and which ads in my market have run longest? (one batch) |
 | I | `idea-sheet` | 3 Creative | What should my next ads be about, and how many can I afford to test? |
 | J | `hooks-and-scripts` | 3 Creative | What do I say in the first 3 seconds, and after that? |
 | K | `ad-check` | 3 Creative | Will this ad work, and is it allowed? |
@@ -33,7 +33,7 @@
 | Running ads, results are poor | R `why-not-working` | It sends you to the part that's broken |
 | Running ads, they work, you want more | U `weekly-readout` | Q `scale-check` |
 | Just want to understand your account | U `weekly-readout` | Whatever it flags |
-| Need new ads made | H `competitor-ads` (or I `idea-sheet` if you already know your market) | J → K → L |
+| Need new ads made | H `market-research` | I → J → K → L |
 | Ads made, about to launch | E `campaign-structure` | F → G |
 
 Anyone who hasn't done B `numbers-first` gets sent there before Parts 4 and 5, because "is this ad winning?" has no answer without a target.

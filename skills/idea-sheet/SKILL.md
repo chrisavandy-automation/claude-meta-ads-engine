@@ -8,17 +8,17 @@ description: Plans the next round of Meta ads - as many as the budget can test f
 Step I of the engine (Part 3, Creative). Say "Step I.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After H `competitor-ads`, or straight away if they know their market.
+- After H `market-research`, or straight away if they know their market.
 - Every new test round, including when P `next-iterations` asks for replacements.
 Next skill: J `hooks-and-scripts`.
 
 ## Inputs
-Read `my-ads-profile.md` first, then the latest `ad-research-*.md` and any past results.
+Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer voice + competitor ads) and any past results.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
   1. What do you sell, to whom, and what's the next step you want people to take?
   2. What do customers say they love, and what nearly stopped them buying?
   3. What can you film or photograph (you on camera, the work, the product, nothing)?
-- Best extra input: reviews, sales-call notes or common questions, pasted in. Ask for them once.
+- No research file? Run H `market-research` first; customer words are what this sheet is built from.
 
 ## Steps
 **A. Gather angles.** From the sources in order (`reference/idea-grid.md`, "Where angles come from"). Write each as a kind + one line. Quote customer words where you have them.

@@ -26,7 +26,7 @@ A Get started (interview, profile) → B Numbers → C Account → D Pixel and e
 | E | `campaign-structure` | 2 Set-up | Test v scale campaigns, ad sets, budget per ad, naming | Optional |
 | F | `launch-build` | 2 | Fill the build sheet, then build it as an unpublished draft through the connector (or click-by-click without it) | Yes (creates drafts) |
 | G | `ready-to-launch` | 2 | Read the built campaign back, check it against the sheet before spend | Yes |
-| H | `competitor-ads` | 3 Creative | Ad Library research, longest-running first, swipe file | Yes (Ad Library) |
+| H | `market-research` | 3 Creative | One batch: customer voice from calls, CRM/sales and reviews + competitor ads (longest-running first) | Yes (connected tools + Ad Library) |
 | I | `idea-sheet` | 3 | Angles × formats grid; what to make next | No |
 | J | `hooks-and-scripts` | 3 | Hooks per idea, then a script on one of our own structures | No |
 | K | `ad-check` | 3 | Score an ad on our checklist + Meta policy; rewrite the weakest part | Optional |

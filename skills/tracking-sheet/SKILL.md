@@ -28,7 +28,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` (if it exists) first.
 
 **B. Pull Meta's numbers** since the last update: spend, results and cost per result, per ad and in total. With the connector, read ad-level results for the date range; without it, ask for an export or screenshot of the ads with those columns.
 
-**C. Ask for what Meta can't see:** calls or appointments, sales and money in, since the last update. One short question. "Not sure" is fine; note it.
+**C. What Meta can't see:** calls or appointments, sales and money in, since the last update. Pull them from the connected CRM, booking tool or shop ("My data sources" in the profile); only ask the user for what isn't connected. "Not sure" is fine; note it.
 
 **D. Fill the sheet:** a daily log row per day since the last update (spend, results, cost per result, calls/sales, changes), the ad tracker's spend and results per ad, and the running month total against target.
 
@@ -53,5 +53,5 @@ Statuses: `pass` · `needs_data` (no targets, or no numbers for the period).
 
 ## Guardrails
 - Reads the ad account freely; changes nothing in it.
-- Sales and calls are the user's; Claude never fills them in from guesses.
+- Sales and calls come from their connected records or their own answer; Claude never fills them in from guesses.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

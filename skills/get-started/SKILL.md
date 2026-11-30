@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Sets up the Meta ads engine for a business. Asks a few questions (what you sell, what a sale is worth, what counts as a result, whether you've run ads, budget, whether the Meta Ads connector is attached), saves the answers to my-ads-profile.md, and sends you to the right step. Use the first time someone asks for help with Meta, Facebook or Instagram ads ("help me run my Meta ads", "help me with Facebook ads", "I've never run ads", "my ads aren't working", "where do I start", "can you look at my ad account"), when they type /get-started, or when they say "update my ads profile".
+description: Sets up the Meta ads engine for a business. Asks a few questions (what you sell, what a sale is worth, what counts as a result, whether you've run ads, budget), asks them to connect Meta Ads plus their customer data (sales calls, CRM and sales, reviews), saves the answers to my-ads-profile.md, and sends you to the right step. Use the first time someone asks for help with Meta, Facebook or Instagram ads ("help me run my Meta ads", "help me with Facebook ads", "I've never run ads", "my ads aren't working", "where do I start", "can you look at my ad account"), when they type /get-started, or when they say "update my ads profile".
 ---
 
 # Get started
@@ -34,12 +34,19 @@ Other skills don't send users here when the profile is missing: each one asks th
 4. Where are your customers (a town, a country, anywhere online)?
 5. What have you tried with ads so far, and what happened? (Skip for situation 1.)
 6. What could you comfortably spend a month? Who'll make the ads?
-7. Is the Meta Ads connector attached to Claude? Do you know your ad account ID and whether a pixel is installed? ("Not sure" is fine; step C of the engine checks.)
+7. Do you know your ad account ID and whether a pixel is installed? ("Not sure" is fine; step C of the engine checks.)
 
 If they don't know their conversion rates, say the engine will use starting points (`reference/rules-of-thumb.md`, section 1) until real numbers come in. Don't let a "not sure" stop the interview.
 
-**C. Connect the account.** If the Meta Ads connector isn't connected, ask them to connect it now: "In Claude, open Settings → Connectors, add Meta Ads, and sign in with the Facebook profile that manages your ad account." Say in two lines why: Claude can then read your numbers directly and build campaigns for you as drafts; it only publishes when you tell it to, after checking, and never pauses or changes a budget, so nothing spends until you say so. If they can't or won't, carry on: every skill also works from screenshots, exports and a click-by-click sheet.
+**C. Connect the account.** If the Meta Ads connector isn't connected, ask them to connect it now: "In Claude, open Settings → Connectors, add Meta Ads, and sign in with the Facebook profile that manages your ad account." Say in two lines why: Claude can then read your numbers directly and build campaigns for you as drafts; it only publishes when you tell it to, after checking, switches ads off only when you ask, and never changes a budget, so nothing spends until you say so. If they can't or won't, carry on: every skill also works from screenshots, exports and a click-by-click sheet.
 Once connected: list the ad accounts they can see and let them pick one; note whether it has spent before and whether a pixel or dataset exists. Don't analyse anything yet.
+
+**C2. Connect your customer data.** In one message, ask them to connect (Settings → Connectors) or point to whatever they have of these, and say why in one line: "Your customers' own words write better ads than anyone, and your sales data tells us which ads actually make money."
+- **Sales calls:** a call recorder or meeting tool with transcripts, or a folder of transcripts or notes
+- **Leads and sales:** their CRM, booking tool, shop or payments (whichever records who bought)
+- **Reviews:** where their reviews live (Google, Trustpilot, their site, Facebook), connected or pasted
+- **Anything else in customers' words:** emails, DMs, survey answers, common questions
+Whatever Claude has no connector for, a paste or export of the best 10–20 is plenty. Note in the profile's "My data sources" what's connected, what's pasted, what's missing. None at all is fine: H `market-research` works from competitors and their answers alone.
 
 **D. Write the profile.** Fill `reference/profile-template.md` with their answers. Write "not sure" rather than guess, and leave "My numbers" empty (`numbers-first` fills it).
 - In Claude Code or any app that can save files: save it as `my-ads-profile.md` in their working folder.
@@ -62,7 +69,7 @@ Once connected: list the ad accounts they can see and let them pick one; note wh
 Statuses: `pass` (profile written) · `needs_data` (something needed to route is missing, e.g. no idea what a result is).
 
 ## Guardrails
-- Reads the ad account freely. Only F `launch-build` creates anything, as an unpublished draft after the user says "build it"; only G `ready-to-launch` publishes, and only when the user asks for it in so many words. Never pauses, deletes or changes a budget. Say this once, plainly, in step C.
+- Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off (when the user asks, or under a standing permission they set in their profile). Never deletes or changes a budget. Say this once, plainly, in step C.
 - Don't judge their ads or account here; that's Part 4. Just find the starting point.
 - Never invent a number for them. "Not sure" stays "not sure" until a skill works it out.
 - Plain words. If a Meta term has to come up (pixel, ad set), explain it in one line the first time.

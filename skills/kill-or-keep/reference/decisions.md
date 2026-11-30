@@ -21,5 +21,5 @@ Costs often start high and fall over the first week as Meta learns. In the first
 ## How many winners
 Count the winners. 4–6 steady winners (rules of thumb, section 4) → Q `scale-check`. Fewer → keep testing new ads in the slots the switched-off ads leave.
 
-## Switching off is the user's job
-The engine never pauses anything. The output lists exactly what to switch off and where: Ads Manager → the campaign → the ad set (fair test) or ad (small-budget) → the toggle.
+## Switching off
+Only ads with a `switch off` verdict. The engine switches them off through the connector when the user says so, or under a standing permission in their profile (for routines). Otherwise the user does it: Ads Manager → the campaign → the ad set (fair test) or ad (small-budget) → the toggle. Every switch-off is logged in the tracking sheet's "What changed today".

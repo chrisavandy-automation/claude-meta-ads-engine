@@ -4,7 +4,7 @@ An ad is three choices: **what it says** (the angle), **how it looks** (the form
 
 ## Where angles come from (best first)
 1. **Customers' own words:** reviews (yours and competitors'), sales calls, emails, comments, the questions people ask before buying.
-2. **What's working:** your own winning ads (Part 4), and the long runners from H `competitor-ads`.
+2. **What's working:** your own winning ads (Part 4), and the long runners from H `market-research`.
 3. **The business:** what's different about it, the proof it has, the guarantee it can really give.
 
 ## Five kinds of angle to cover across a round

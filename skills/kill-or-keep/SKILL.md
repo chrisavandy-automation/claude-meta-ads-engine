@@ -1,6 +1,6 @@
 ---
 name: kill-or-keep
-description: Decides, ad by ad, which Meta ads to keep, switch off, wait on or mark as tired - judged on the result that pays (cost per lead, call or sale) against the business's target and switch-off line, after a fair amount of spend and time - and counts the winners towards scaling. Reads every ad's results through the Meta Ads connector. Never switches anything off itself: it lists exactly what the user should switch off. Use when someone says "which ads should I turn off", "kill or keep", "which ads are working", "should I pause this ad", "analyse my ads", "how are my ads doing", "which ad is winning", or on each review day.
+description: Decides, ad by ad, which Meta ads to keep, switch off, wait on or mark as tired - judged on the result that pays (cost per lead, call or sale) against the business's target and switch-off line, after a fair amount of spend and time - and counts the winners towards scaling. Reads every ad's results through the Meta Ads connector. Switches the losers off through the connector when the user says so (or under a standing permission in their profile, e.g. for a routine); otherwise lists exactly what to switch off. Use when someone says "which ads should I turn off", "kill or keep", "which ads are working", "should I pause this ad", "analyse my ads", "how are my ads doing", "which ad is winning", or on each review day.
 ---
 
 # Which ads stay on, and which go off?
@@ -30,7 +30,10 @@ Read `my-ads-profile.md` ("My numbers": target and switch-off line) and `ads-tra
 
 **D. Count winners** and say what that means ("How many winners").
 
-**E. The list for the user:** what to switch off, where it is, and what goes into the empty slot (a replacement from the idea sheet's spares, or P `next-iterations`).
+**E. Switch off, or list.** Show what should go off and what goes into each empty slot (a version of a winner, a spare idea, or P `next-iterations`). Then:
+- Profile "Standing permissions" says yes to switching off ads past the switch-off line → switch those off (only those, only that rule), read them back, and report.
+- Otherwise ask: "Shall I switch these <n> off?" On a clear yes, switch them off and read them back. On no, list where each is in Ads Manager.
+- Only ever ads with a `switch off` verdict; never winners, `wait` or `watch` ads, never whole campaigns unless the user names one.
 
 **F. Save.** Update each ad's status in `ads-tracker.md` and the profile's "Current step" and "Next step".
 
@@ -43,12 +46,13 @@ Read `my-ads-profile.md` ("My numbers": target and switch-off line) and `ads-tra
 ## Output
 1. One line: "<n> keep (<n> winners), <n> switch off, <n> wait, <n> tired. <n> of 4–6 winners needed to scale."
 2. The verdict table: ad code, spend, results, cost per result, verdict, the rule that decided it.
-3. "Switch these off in Ads Manager:" the list, with where each is.
-4. Next: O `where-its-breaking` for the losers, P `next-iterations` for the winners.
+3. What was switched off (read back from the account), or the list of what to switch off and where.
+4. The run report if anything was switched off: each call, what it did, anything that failed and why.
+5. Next: O `where-its-breaking` for the losers, P `next-iterations` for the winners.
 
 Statuses: `pass` · `needs_data` (no target, or no results yet).
 
 ## Guardrails
-- Never pauses, switches off or changes budgets: lists what the user should do.
+- Switches off only `switch off` verdicts, only on the user's word or their standing permission; never changes budgets, never deletes.
 - Says when an ad hasn't had a fair test, rather than calling it.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

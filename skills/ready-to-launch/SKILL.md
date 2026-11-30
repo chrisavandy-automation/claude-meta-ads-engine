@@ -49,7 +49,7 @@ Read `my-ads-profile.md` and the build sheet first.
 Statuses: `pass` · `fix` · `needs_data`.
 
 ## Guardrails
-- Publishes only when the user asks for it in so many words, after every blocker is clear; never on a guess, a "looks good" or as a next step. Never edits or changes budgets. Reads the ad account freely. Only F `launch-build` creates anything, as an unpublished draft after the user says "build it"; only G `ready-to-launch` publishes, and only when the user asks for it in so many words. Never pauses, deletes or changes a budget.
+- Publishes only when the user asks for it in so many words, after every blocker is clear; never on a guess, a "looks good" or as a next step. Never edits or changes budgets. Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off (when the user asks, or under a standing permission they set in their profile). Never deletes or changes a budget.
 - Policy calls are a best read, not Meta's decision: say so, and that Meta's review has the last word.
 - If it publishes: end with a run report (what was published, its status, anything that failed and why).
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

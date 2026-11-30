@@ -4,15 +4,15 @@
 - Part 0 (shared files + A `get-started`) signed off and merged, 30 Nov.
 - Part 1 (B `numbers-first`, C `account-setup`, D `pixel-and-events`) signed off and merged, 30 Nov.
 - Part 2 (E `campaign-structure`, F `launch-build`, G `ready-to-launch`) built on `draft/part-2`, waiting for Chris's sign-off. Added two rows to `shared/rules-of-thumb.md` section 2 (small-budget start, ad sizes).
-- Then Part 3: H `competitor-ads`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`.
+- Then Part 3: H `market-research`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`.
 - Workflow (Chris, 30 Nov): one part at a time; show what each skill does; merge on sign-off. Not waiting for Dmitry's pack.
 
 - Part 2 changes (30 Nov): build as draft through the connector; publish only in G, only on the user's word; connect Meta in get-started; ad codes from the campaign tag; run reports on the skills that change the account; silent self-improving tool notes on the user's side (`shared/tool-notes-template.md` → their `my-tool-notes.md`, Chris 30 Nov: "it should just run in the background"); Chris's own fixes ship in each skill's "Known tool problems". Waiting for sign-off, then a test build on a real account.
 
 - Part 2 signed off and merged, 30 Nov.
-- Part 3 (H `competitor-ads`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`) built on `draft/part-3`, waiting for sign-off. Added section 5 (making ads) to `shared/rules-of-thumb.md`. All hooks, script shapes and checklists are our own. Chris, 30 Nov: AI (presenters, UGC) is the user's call, so no rules against it; honesty items are heads-ups, never blockers; Meta's policy still blocks. Part 3 numbers scale with budget and offer (rules of thumb section 5).
+- Part 3 (H `market-research`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`) built on `draft/part-3`, waiting for sign-off. Added section 5 (making ads) to `shared/rules-of-thumb.md`. All hooks, script shapes and checklists are our own. Chris, 30 Nov: AI (presenters, UGC) is the user's call, so no rules against it; honesty items are heads-ups, never blockers; Meta's policy still blocks. Part 3 numbers scale with budget and offer (rules of thumb section 5).
 - Part 3 signed off and merged, 30 Nov.
-- Part 4 (M `tracking-sheet`, N `kill-or-keep`, O `where-its-breaking`, P `next-iterations`) built on `draft/part-4`, waiting for sign-off.
+- Part 4 (M `tracking-sheet`, N `kill-or-keep`, O `where-its-breaking`, P `next-iterations`) built on `draft/part-4`, waiting for sign-off. Chris, 30 Nov: kill-or-keep may switch ads off on the user's word or a standing permission in the profile (for routines); get-started asks for customer data (calls, CRM/sales, reviews); H renamed `market-research` (customer voice + competitor ads in one batch); tracking-sheet pulls calls and sales from connected tools.
 - Then Part 5: Q `scale-check`, R `why-not-working`, S `retargeting`, T `optimise-for-the-goal`, and U `weekly-readout`.
 
 ## Gotchas

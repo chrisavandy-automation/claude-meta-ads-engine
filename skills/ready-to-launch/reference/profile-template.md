@@ -35,6 +35,15 @@ Last updated: <date>
 - Website or landing page: <URL or "none yet">
 - Where leads go: <email / spreadsheet / CRM name>
 
+## My data sources (what Claude can learn from)
+- Sales calls: <call recorder connected (which) / transcripts in a folder / none>
+- Leads and sales: <CRM or shop connected (which) / export / none>
+- Reviews: <where they live: Google, Trustpilot, site, connected or pasted / none>
+- Other customer words: <emails, DMs, survey answers / none>
+
+## Standing permissions (only you set these)
+- Switch off ads past the switch-off line without asking (e.g. when a routine runs kill-or-keep): <no / yes>
+
 ## My numbers (filled in by the engine as results come in; these beat `rules-of-thumb.md`)
 - Target cost per result: <amount, from `numbers-first`>
 - Switch-off line: <amount>

@@ -1,0 +1,6 @@
+{
+  "name": "meta-ads-engine",
+  "description": "Free Claude skills that walk you through running Meta ads end to end, for any business: numbers, set-up, creative, analysis and scaling.",
+  "version": "0.1.0",
+  "author": { "name": "Chris Vandy" }
+}

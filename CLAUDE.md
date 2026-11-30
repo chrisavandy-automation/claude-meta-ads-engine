@@ -1,0 +1,11 @@
+# Claude Meta Ads Engine
+A free pack of Claude skills that walks anyone, in any industry, through running Meta (Facebook and Instagram) ads with Claude, from never having run an ad to scaling. Built by Chris Vandy; given away free.
+- Start of a session: read `docs/next-up.md`. The plan: `docs/plan.md`. Layout: `README.md`.
+- Building or changing a skill here: run the `arms` skill (brain repo, `chrisavandy-automation/chris-vandy-brain`; attach it if missing).
+- Every skill has the same six parts (when it runs, inputs, lettered steps, decision rules, output, guardrails); template in `docs/skill-template.md`.
+- Own words only. No course, author or framework names from the source material, no copied text, own examples. Never credit the source course.
+- No niche. Examples rotate across industries; "result" means whatever the user counts (sale, lead, booked call, enquiry).
+- Skills only read the ad account. They never publish, pause, or change budgets. Missing data → `needs_data`, never a guessed number.
+- Every number lives in `skills/_shared/rules-of-thumb.md`, labelled as a starting point to adjust.
+- Corrections: park in `docs/next-up.md` → "Parked notes"; fold into the skill on Chris's approval.
+- UK English, plain words. Commit and push after every change.

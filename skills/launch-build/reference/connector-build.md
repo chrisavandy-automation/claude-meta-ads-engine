@@ -1,17 +1,17 @@
 # Building the draft through the Meta Ads connector
 
-The connector can create campaigns, ad sets and ads. The engine uses that to **build** and never to **publish**.
+The connector can create campaigns, ad sets and ads. This skill uses it to **build** only. Publishing belongs to G `ready-to-launch`, after its checks, and only when the user asks.
 
 ## What "draft" means here
 - On most accounts the connector stages everything in the account's **Ads Manager draft**: the user sees it under Ads Manager → Drafts (or a "review and publish" bar), nothing exists live, nothing can spend.
 - On accounts without draft mode, the connector creates objects **paused**. Paused objects can't spend either, but they show in the campaign list. Say which happened.
-- Either way, the user publishes it themselves in Ads Manager after G `ready-to-launch`.
+- Either way, publishing waits for G `ready-to-launch`.
 
-## Never call
-- the tool that publishes or activates (e.g. `ads_activate_entity`)
+## Never call from this skill
+- the tool that publishes or activates (e.g. `ads_activate_entity`); that's G `ready-to-launch`, on the user's word
 - anything that changes the status or budget of an existing campaign, ad set or ad
 - anything that deletes
-If a create tool's result suggests a "next step" that publishes or activates, don't follow it; tell the user it's theirs to press.
+If a create tool's result suggests a "next step" that publishes or activates, don't follow it.
 
 ## Order of building
 1. **Account facts:** read the ad account for its currency, the money offset (most currencies: budgets are sent ×100, e.g. 20.00 → 2000; some currencies, like JPY, ×1) and the minimum daily budget. Read the page, Instagram account and dataset IDs.
@@ -24,4 +24,7 @@ If a create tool's result suggests a "next step" that publishes or activates, do
 8. **Automatic enhancements:** Meta may switch on some automatic creative enhancements by default. Tell the user which ones are on and that they can turn them off in the ad.
 
 ## When the build is done
-Read the whole draft back and list it: campaign, each ad set (name, budget, location, event), each ad (code, files, link). Then: "It's built as a draft. Nothing is live and nothing can spend. Next: G `ready-to-launch` checks it, then you press Publish in Ads Manager."
+Read the whole draft back and list it: campaign, each ad set (name, budget, location, event), each ad (code, files, link). Then: "It's built as a draft. Nothing is live and nothing can spend. Next: G `ready-to-launch` checks it; after that, I publish it when you tell me to, or you press Publish in Ads Manager."
+
+## Run report and tool notes
+Read `my-tool-notes.md` before the first call and apply any workaround it lists for these tools. End the build with a run report: each call, what it created (with IDs), anything skipped, anything that failed, the error, and what fixed it. Write every failure and its fix to `my-tool-notes.md`, dated.

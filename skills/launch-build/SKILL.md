@@ -1,6 +1,6 @@
 ---
 name: launch-build
-description: Turns a Meta ads test plan into a filled build sheet (every setting at campaign, ad set and ad level, names and ad codes, budgets, locations, files in both sizes, links, URL parameters), then, once the user says "build it", builds the whole campaign through the Meta Ads connector as an unpublished draft that can't spend anything. Without the connector it gives the click-by-click path through Ads Manager instead. Never publishes. Use when someone says "build the campaign", "set up the campaign", "build it for me", "create the ads in my account", "walk me through Ads Manager", "what do I click", "build sheet", "what settings do I use", "URL parameters", "UTMs", or has a test plan and is ready to build.
+description: Turns a Meta ads test plan into a filled build sheet (every setting at campaign, ad set and ad level, names and ad codes, budgets, locations, files in both sizes, links, URL parameters), then, once the user says "build it", builds the whole campaign through the Meta Ads connector as an unpublished draft that can't spend anything. Without the connector it gives the click-by-click path through Ads Manager instead. Doesn't publish (G ready-to-launch does that, only when asked). Use when someone says "build the campaign", "set up the campaign", "build it for me", "create the ads in my account", "walk me through Ads Manager", "what do I click", "build sheet", "what settings do I use", "URL parameters", "UTMs", or has a test plan and is ready to build.
 ---
 
 # Build the campaign (as a draft)
@@ -31,7 +31,7 @@ Read `my-ads-profile.md` and the latest `test-plan-<yyyy-mm>.md` first.
 
 **D. Show and ask.** Show the sheet. Then one question: "Shall I build this in your ad account as a draft? Nothing will be live and nothing can spend until you press Publish yourself." Build nothing without a clear yes.
 
-**E. Build.** Follow `reference/connector-build.md` in order: account facts, media, campaign, ad sets, creatives, ads, fixing any errors the connector reports as you go. Ask about AI-made media before the creatives. Never publish or activate.
+**E. Build.** Read `my-tool-notes.md` first. Follow `reference/connector-build.md` in order: account facts, media, campaign, ad sets, creatives, ads, fixing any errors the connector reports as you go. Ask about AI-made media before the creatives. Never publish or activate.
 
 **F. Read it back.** Read the draft and list what's there against the sheet. Say whether it went into the Ads Manager draft or was created paused. Save `build-sheet-<campaign>.md` with the IDs, status "built as draft <date>", and any automatic enhancements Meta switched on. Update "Current step" and "Next step" in the profile.
 
@@ -49,12 +49,13 @@ Read `my-ads-profile.md` and the latest `test-plan-<yyyy-mm>.md` first.
 1. One line: "Built as a draft: <n> ad sets, <budget>/day. Nothing is live." or "<n> blockers before building: <first one>."
 2. The filled build sheet (with IDs once built).
 3. What was built, read back from the account.
-4. Next: "G `ready-to-launch` checks it, then you press Publish in Ads Manager."
+4. The run report: what each tool call did, skipped or failed, and why.
+5. Next: "G `ready-to-launch` checks it; then I publish when you tell me to, or you press Publish."
 
 Statuses: `pass` (built as draft, or sheet ready to build by hand) · `fix` (blockers listed) · `needs_data` (no test plan, files or links).
 
 ## Guardrails
-- Builds only as an unpublished draft (or paused), only after the user's yes. Never publishes, activates, pauses, deletes or changes the budget of anything already in the account.
+- Builds only as an unpublished draft (or paused), only after the user's yes. Never publishes or activates (that's G `ready-to-launch`, on the user's word), and never pauses, deletes or changes the budget of anything already in the account.
 - The AI disclosure is the user's call: ask, never assume.
 - Ad words must be true: no invented reviews, results, prices or deadlines.
 - Menus move. Without the connector, if their screen doesn't match, find the setting by what it does.

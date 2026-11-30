@@ -4,7 +4,7 @@ Free Claude skills that walk you through running Meta (Facebook and Instagram) a
 
 Never run an ad? It starts with what you can afford to pay for a customer and takes you through set-up, making the ads, launching a fair test, reading the results and scaling what works. Already running ads? It reads your account and tells you what to switch off, what to change and what to scale.
 
-**Claude builds, you publish.** Claude reads your ad account and can build a campaign for you as an unpublished draft. It never publishes, switches on, pauses or changes a budget: nothing spends a penny until you press Publish in Ads Manager.
+**Nothing goes live without you.** Claude reads your ad account and can build a campaign for you as an unpublished draft. After it checks the draft, it publishes only if you tell it to ("publish it"), or you press Publish yourself. It never publishes on its own, and never pauses, deletes or changes a budget.
 
 ## Install
 
@@ -41,7 +41,9 @@ Each skill does one job, tells you which step it is (A to U) and which skill com
 
 ## For contributors
 - `skills/<name>/SKILL.md`: the steps; `skills/<name>/reference/`: what the skill knows
-- `shared/`: the rules of thumb and the profile template. Edit here, then run `scripts/sync-shared.sh` to copy them into every skill
+- `shared/`: the rules of thumb, the profile template and the tool-notes template. Edit here, then run `scripts/sync-shared.sh` to copy them into every skill
 - `docs/plan.md`: the plan and build order · `docs/skill-template.md`: the shape every skill follows · `docs/next-up.md`: handover
+
+**Tools that fail get written down.** Every skill that uses a tool ends with a short report (what it did, skipped, failed and why) and keeps `my-tool-notes.md`, so a failure is fixed once, not every time. If you hit one the notes can't fix, open an issue here so the skill gets fixed for everyone.
 
 Status: being built, part by part.

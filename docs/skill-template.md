@@ -30,7 +30,8 @@ Fixed format: one-line verdict, the table, the next skill to run.
 Statuses: `pass` · `fix` · `needs_data` · `hypothesis`.
 
 ## Guardrails
-- The account rule (CLAUDE.md): read freely; never publish, switch on, pause, delete or change a budget. Only F `launch-build` creates anything, as an unpublished draft, after the user's yes.
+- The account rule (CLAUDE.md): read freely. Only F `launch-build` creates (drafts, after the user's yes); only G `ready-to-launch` publishes (after its checks, when the user asks in so many words). Never pause, delete or change a budget.
+- Tool notes: read `my-tool-notes.md` before calling a tool; end with a run report (what each tool did, skipped, failed and why); write every failure and its workaround to `my-tool-notes.md` (`reference/tool-notes-template.md`).
 - No invented results, reviews or urgency; Meta policy.
 - Say when a number is a starting point, not a fact about their account.
 ```

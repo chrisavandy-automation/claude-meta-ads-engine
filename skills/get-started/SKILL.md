@@ -38,7 +38,7 @@ Other skills don't send users here when the profile is missing: each one asks th
 
 If they don't know their conversion rates, say the engine will use starting points (`reference/rules-of-thumb.md`, section 1) until real numbers come in. Don't let a "not sure" stop the interview.
 
-**C. Connect the account.** If the Meta Ads connector isn't connected, ask them to connect it now: "In Claude, open Settings → Connectors, add Meta Ads, and sign in with the Facebook profile that manages your ad account." Say in two lines why: Claude can then read your numbers directly and build campaigns for you as drafts; it never publishes, switches anything on or changes a budget, so nothing spends until you press Publish. If they can't or won't, carry on: every skill also works from screenshots, exports and a click-by-click sheet.
+**C. Connect the account.** If the Meta Ads connector isn't connected, ask them to connect it now: "In Claude, open Settings → Connectors, add Meta Ads, and sign in with the Facebook profile that manages your ad account." Say in two lines why: Claude can then read your numbers directly and build campaigns for you as drafts; it only publishes when you tell it to, after checking, and never pauses or changes a budget, so nothing spends until you say so. If they can't or won't, carry on: every skill also works from screenshots, exports and a click-by-click sheet.
 Once connected: list the ad accounts they can see and let them pick one; note whether it has spent before and whether a pixel or dataset exists. Don't analyse anything yet.
 
 **D. Write the profile.** Fill `reference/profile-template.md` with their answers. Write "not sure" rather than guess, and leave "My numbers" empty (`numbers-first` fills it).
@@ -62,7 +62,7 @@ Once connected: list the ad accounts they can see and let them pick one; note wh
 Statuses: `pass` (profile written) · `needs_data` (something needed to route is missing, e.g. no idea what a result is).
 
 ## Guardrails
-- Reads the ad account; never publishes, switches on, pauses, deletes or changes a budget. Only F `launch-build` creates anything, and only as an unpublished draft after the user says "build it". Say this once, plainly, in step C.
+- Reads the ad account freely. Only F `launch-build` creates anything, as an unpublished draft after the user says "build it"; only G `ready-to-launch` publishes, and only when the user asks for it in so many words. Never pauses, deletes or changes a budget. Say this once, plainly, in step C.
 - Don't judge their ads or account here; that's Part 4. Just find the starting point.
 - Never invent a number for them. "Not sure" stays "not sure" until a skill works it out.
 - Plain words. If a Meta term has to come up (pixel, ad set), explain it in one line the first time.

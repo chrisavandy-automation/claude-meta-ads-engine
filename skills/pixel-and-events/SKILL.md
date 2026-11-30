@@ -51,6 +51,6 @@ Read `my-ads-profile.md` first.
 Statuses: `pass` · `fix` · `needs_data` · `hypothesis` (looks right in code, not yet seen firing).
 
 ## Guardrails
-- Never changes their dataset, events, site or settings; they do it. Reads the ad account; never publishes, switches on, pauses, deletes or changes a budget. Only F `launch-build` creates anything, and only as an unpublished draft after the user says "build it".
+- Never changes their dataset, events, site or settings; they do it. Reads the ad account freely. Only F `launch-build` creates anything, as an unpublished draft after the user says "build it"; only G `ready-to-launch` publishes, and only when the user asks for it in so many words. Never pauses, deletes or changes a budget.
 - Test orders: suggest a cheap product or a refunded order; never a fake lead into a real client's CRM without telling them.
 - Privacy: advanced matching sends hashed customer details; tell them to make sure their privacy policy and cookie banner cover Meta tracking where the law requires it (UK and EU especially).

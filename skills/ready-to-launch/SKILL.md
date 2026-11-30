@@ -1,6 +1,6 @@
 ---
 name: ready-to-launch
-description: Checks a built but unpublished (or paused) Meta campaign against its build sheet before any money is spent - settings, event, dataset on every ad, budgets, one ad per ad set, locations, special ad category, both ad sizes, links and URL parameters, ad-to-page match, Meta policy and honest claims, names, columns, payment - and says go, or exactly what to fix. Reads the campaign through the Meta Ads connector if attached. Use when someone says "check my campaign before I launch", "is it ready to go", "can I publish", "check my settings", "pre-launch check", "did I set it up right", or after building from a build sheet.
+description: Checks a built but unpublished (or paused) Meta campaign against its build sheet before any money is spent - settings, event, dataset on every ad, budgets, one ad per ad set, locations, special ad category, both ad sizes, links and URL parameters, ad-to-page match, Meta policy and honest claims, names, columns, payment - and says go, or exactly what to fix. Publishes the campaign only if the user then asks it to. Reads the campaign through the Meta Ads connector if attached. Use when someone says "check my campaign before I launch", "is it ready to go", "can I publish", "publish it", "check my settings", "pre-launch check", "did I set it up right", or after building from a build sheet.
 ---
 
 # Is what I built safe to switch on?
@@ -32,7 +32,7 @@ Read `my-ads-profile.md` and the build sheet first.
 
 **E. Re-check.** When they say it's fixed, re-read (or re-ask) only the failed checks.
 
-**F. Go.** All blockers clear: tell them to publish it in Ads Manager (Drafts → review and publish, or switch the paused campaign on), remind them what happens in review and of the 48-hour no-touch rule (`reference/checks.md`, "After they publish"), and write the first review date in the profile. Update "Current step" and "Next step".
+**F. Go.** All blockers clear: say it's ready and ask how they want it published: "Shall I publish it, or will you press Publish in Ads Manager?" Publish only on a clear "publish it" (or the same in their words) for this campaign; then read it back to confirm it's in review. If they'll do it themselves: Drafts → review and publish, or switch the paused campaign on. Either way, remind them what happens in review and of the 48-hour no-touch rule (`reference/checks.md`, "After they publish"), and write the first review date in the profile. Update "Current step" and "Next step".
 
 ## Decision rules
 - Any blocker open → not ready. No "it's probably fine".
@@ -49,6 +49,6 @@ Read `my-ads-profile.md` and the build sheet first.
 Statuses: `pass` · `fix` · `needs_data`.
 
 ## Guardrails
-- Never publishes, edits or changes budgets; the user presses Publish in Ads Manager. Reads the ad account; never publishes, switches on, pauses, deletes or changes a budget. Only F `launch-build` creates anything, and only as an unpublished draft after the user says "build it".
+- Publishes only when the user asks for it in so many words, after every blocker is clear; never on a guess, a "looks good" or as a next step. Never edits or changes budgets. Reads the ad account freely. Only F `launch-build` creates anything, as an unpublished draft after the user says "build it"; only G `ready-to-launch` publishes, and only when the user asks for it in so many words. Never pauses, deletes or changes a budget.
 - Don't approve claims that can't be backed up, however good the ad is.
 - Policy calls are a best read, not Meta's decision: say so, and that Meta's review has the last word.

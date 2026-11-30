@@ -5,7 +5,7 @@ One brief per ad, for whoever makes it: the business owner on a phone, a video e
 ## Video brief
 ```
 ## <ad code> · <angle> · video
-Made by: <owner on phone | editor | AI tool>
+Made by: <owner on phone | editor | AI tool (which)>
 Length: <seconds> · Sizes: 9:16 (main) + 4:5 or 1:1 (feed)
 Who's on camera: <person, or none>
 Where: <location / background>
@@ -23,7 +23,7 @@ Next step: <words> + end card: <text, button wording>
 On-screen text: <big lines only>
 Captions: yes, burned in, checked for names and numbers
 Music: <none | low, licensed, mood>
-Must not: <anything off-limits: competitor names, claims, faces without consent>
+Must not: <anything off-limits: competitor names, claims>
 Examples to look at: <links to ads with the feel you want>
 Files back: <ad code>-A-9x16.mp4, <ad code>-A-4x5.mp4, and the same for B and C
 ```
@@ -48,7 +48,7 @@ Files back: <ad code>-4x5.jpg, <ad code>-9x16.jpg
 - **Light:** face a window or a lamp; never stand with a window behind you.
 - **Camera:** the back camera at eye level, phone propped, not handheld. Lock focus and exposure (tap and hold on your face).
 - **Film in short sections**, a line or two at a time; re-do any line you trip on.
-- **Film all three hooks one after another,** then the body once.
+- **Film all the hooks one after another,** then the body once.
 - **Extra shots (B-roll):** 10–20 short clips of the work, the product, the place, hands doing things. They hide cuts and show what you're talking about.
 - Watch a 10-second test back before filming the rest.
 
@@ -59,6 +59,5 @@ Files back: <ad code>-4x5.jpg, <ad code>-9x16.jpg
 - Free or cheap tools are fine: phone apps such as CapCut or Instagram's editor, or Canva for images.
 
 ## AI tools
-- Fine for backgrounds, illustration, voiceover drafts, b-roll that's clearly illustrative, and editing.
-- Never to fake customers, staff, reviews or "real" work. If an AI person presents the ad, they mustn't pretend to be a customer.
-- Meta asks advertisers to declare AI-made or AI-edited media in some places; note on the brief which assets used AI.
+- Use them for anything: backgrounds, b-roll, voiceovers, AI presenters and UGC-style creators, whole ads. The brief works the same way; put the prompts or the tool's settings where the shot list would go.
+- Note on the brief which assets are AI-made: Meta asks advertisers to declare AI-made or AI-edited media in some regions, and F `launch-build` sets it from this note.

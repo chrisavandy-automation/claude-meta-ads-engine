@@ -75,7 +75,7 @@ Same for every ad:
 3. Every ad has both sizes, with key words clear of the covered areas of the 9:16 version
 4. Locations are only where they can sell
 5. The ad follows Meta's policies (no personal attributes like "Are you overweight?", no before/after promises they can't keep, no fake buttons)
-6. No invented reviews, results, prices or deadlines
+6. Prices, offers and deadlines in the ad match the page
 7. The page after the click says the same thing as the ad (same offer, same price, same area)
 8. URL parameters on every ad
 9. Switch-off line and first review day written down

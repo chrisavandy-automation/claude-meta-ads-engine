@@ -16,7 +16,7 @@ An ad is three choices: **what it says** (the angle), **how it looks** (the form
 | Myth | A belief that's stopping them | "Long-haired breeds don't need a groom in winter" (they do) |
 | Proof | Why believe you | "1,200 dogs a year, 4.9 stars" |
 
-A first round of 5 ads: ideally one of each kind, so you learn which kind of message your market answers.
+A first round: as many kinds as the budget can test (rules of thumb, section 5), so you learn which kind of message your market answers.
 
 ## Formats
 | Format | Good for | Needs |
@@ -26,7 +26,7 @@ A first round of 5 ads: ideally one of each kind, so you learn which kind of mes
 | Text on screen (video or image) | Fast, cheap, testing a message | Nothing but words and a background |
 | Single image: result / before-and-after | Visible results | Real photos (and allowed by policy, see K `ad-check`) |
 | Single image: offer or headline card | Clear offers | A strong line and brand colours |
-| Single image: review card | Proof | A real review, with permission |
+| Single image: review card | Proof | A review |
 | Carousel | Steps, options, several products | 3–5 images that tell a story in order |
 | Screenshot style (a note, a text message, a list) | Looking native in the feed | A short, real-sounding message |
 
@@ -44,6 +44,6 @@ Spares (next round): <ideas that didn't make the 5>
 ```
 
 ## One thing at a time
-- **Testing angles:** same format and offer for all 5, different angles. Best first round.
-- **Testing formats:** take a winning angle and try it in 3–5 formats.
+- **Testing angles:** same format and offer for every ad, different angles. Best first round.
+- **Testing formats:** take a winning angle and try it in several formats.
 - Changing angle and format at once means a win can't be put down to either; say so on the sheet if it happens.

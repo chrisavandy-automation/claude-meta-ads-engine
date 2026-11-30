@@ -10,7 +10,7 @@
 - Part 2 changes (30 Nov): build as draft through the connector; publish only in G, only on the user's word; connect Meta in get-started; ad codes from the campaign tag; run reports on the skills that change the account; silent self-improving tool notes on the user's side (`shared/tool-notes-template.md` → their `my-tool-notes.md`, Chris 30 Nov: "it should just run in the background"); Chris's own fixes ship in each skill's "Known tool problems". Waiting for sign-off, then a test build on a real account.
 
 - Part 2 signed off and merged, 30 Nov.
-- Part 3 (H `competitor-ads`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`) built on `draft/part-3`, waiting for sign-off. Added section 5 (making ads) to `shared/rules-of-thumb.md`. All hooks, script shapes and checklists are our own.
+- Part 3 (H `competitor-ads`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`) built on `draft/part-3`, waiting for sign-off. Added section 5 (making ads) to `shared/rules-of-thumb.md`. All hooks, script shapes and checklists are our own. Chris, 30 Nov: AI (presenters, UGC) is the user's call, so no rules against it; honesty items are heads-ups, never blockers; Meta's policy still blocks. Part 3 numbers scale with budget and offer (rules of thumb section 5).
 - Then Part 4: M `tracking-sheet`, N `kill-or-keep`, O `where-its-breaking`, P `next-iterations`.
 
 ## Gotchas

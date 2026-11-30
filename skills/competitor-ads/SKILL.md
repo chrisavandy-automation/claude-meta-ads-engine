@@ -43,7 +43,7 @@ Read `my-ads-profile.md` first.
 1. One line: "<n> ads studied from <n> advertisers. Most used angle: <x>. Biggest gap: <y>."
 2. The table of ads.
 3. The pattern summary and 3–5 angles to test, each with its reason.
-4. Next: "Next is I `idea-sheet`, to turn these into your next 5 ads. Shall I start it?"
+4. Next: "Next is I `idea-sheet`, to turn these into your next round of ads. Shall I start it?"
 
 Statuses: `pass` · `needs_data` (no competitors found and no keywords to search).
 

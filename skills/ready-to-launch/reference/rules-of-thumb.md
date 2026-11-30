@@ -18,7 +18,7 @@ Worked example: a sale is worth 3,000. 10% → 300 per customer. 25% close → 7
 ## 2. Testing (Parts 2 and 4)
 | Rule | Starting point | Used by |
 |---|---|---|
-| Ads per test round | 5 new ads. Expect about 2 to work and 1 to win | `campaign-structure`, `idea-sheet` |
+| Ads per test round | As many as the budget can test fairly (section 5). Expect roughly 2 in 5 to work and 1 in 5 to win | `campaign-structure`, `idea-sheet` |
 | Ad sets in a test campaign | One ad per ad set, so each ad gets its own budget and a fair read | `campaign-structure`, `launch-build` |
 | Daily budget per ad set | At least your target cost per lead, and no lower than about 15–20 a day | `campaign-structure` |
 | Too little budget for one ad per ad set | If 3 ads × the daily floor is more than you can spend, run one campaign where Meta spreads the budget across 3 ads, and judge each ad on what it actually spent | `campaign-structure` |
@@ -54,12 +54,14 @@ Decide with the result that pays (cost per lead, per call, per sale). Use these 
 | Retargeting audience | People who visited the site in the last 180 days, minus anyone who already became a lead or customer | `retargeting` |
 
 ## 5. Making ads (Part 3)
-| Rule | Starting point | Used by |
+Most of these depend on the budget and the offer, so they're worked out per business, not fixed. The one fixed line is how Meta displays text.
+
+| Rule | How to work it out | Used by |
 |---|---|---|
-| New ads per round | 5, each with a different angle or hook, so the test tells you something | `idea-sheet` |
-| Hooks per script | 3 different openings for every script; the body and ending stay the same, so you can film once and make 3 ads | `hooks-and-scripts`, `creative-brief` |
-| Video length | Most first tests: 20–60 seconds. Longer is fine if people keep watching (check hold rate in Part 4) | `hooks-and-scripts` |
-| First words of the primary text | Only about the first 125 characters show before "See more": the hook goes there | `hooks-and-scripts`, `ad-check` |
-| Fresh ads | Add new ads every 1–2 weeks while testing; image ads tend to tire faster than videos | `idea-sheet`, `next-iterations` |
+| New ads per round | **As many as the budget can test fairly:** daily test budget ÷ the daily budget per ad (section 2), rounded down. Under 2: test 2–3 in one ad set and accept a rougher read (section 2, small-budget start). Big budgets: still no more than you can judge in 3–5 days, usually 5–10 | `idea-sheet` |
+| Hooks per script | **1–3.** 3 when the owner films (one session, three ads) and the budget funds 3+ ads; 1 when the budget only funds a few ads, or each ad is made separately (AI, designer) | `hooks-and-scripts`, `creative-brief` |
+| Video length | **Set by what the offer needs explaining:** a simple, cheap or well-known offer 15–30 seconds; a big-ticket or unfamiliar one can run 60–120 seconds if people keep watching (hold rate, section 3). Retargeting: short | `hooks-and-scripts` |
+| First words of the primary text | Fixed by Meta: only about the first 125 characters show before "See more", so the hook goes there | `hooks-and-scripts`, `ad-check` |
+| Fresh ads | **Set by spend, not the calendar:** add new ads when results slip or frequency climbs (section 3). Bigger budgets tire ads faster: high spend may need new ads weekly, small spend can run the same ads for a month or more | `idea-sheet`, `next-iterations` |
 | Competitor ads worth studying | Running 30+ days. Advertisers usually switch off ads that lose money, so a long run is the best public sign that an ad works (not proof) | `competitor-ads` |
-| First ads | Keep production simple (phone, good sound, captions) until a message has won; spend on polish after | `creative-brief` |
+| How polished | Match the budget: small budgets test simple, cheap ads (phone, AI, templates) until a message wins; bigger budgets can afford more production from the start | `creative-brief` |

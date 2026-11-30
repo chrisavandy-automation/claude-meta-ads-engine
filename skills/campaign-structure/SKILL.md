@@ -27,7 +27,7 @@ Read `my-ads-profile.md` first.
 
 **B. Shape.** Daily budget ÷ the per-ad floor (rules of thumb, section 2) = how many ads it can fund fairly. 3 or more → fair test. Fewer → small-budget start. Write the reason in one line.
 
-**C. Ads in the test.** Up to 5 (rules of thumb). More ads than the budget funds: pick the strongest few and keep the rest as replacements. Under 3: say they need more ads first (Part 3) or accept that a 1–2 ad test only tells you about those ads.
+**C. Ads in the test.** As many as the budget funds fairly (rules of thumb, section 5). More ads than the budget funds: pick the strongest few and keep the rest as replacements. Under 3: say they need more ads first (Part 3) or accept that a 1–2 ad test only tells you about those ads.
 
 **D. Who and where.** Locations (their real selling area), age, broad audience, placements, exclusions, special ad category, using "Settings for a test" and "Special ad categories". Any change from the defaults gets a reason.
 

@@ -14,7 +14,7 @@ The campaign is built but not yet published (or published and paused). Each chec
 | 8 | Both sizes | Each ad shows correctly in feed and in Stories/Reels; no key words under the covered areas | Ad previews per placement | Preview screenshots: feed + Reels |
 | 9 | Links work | Each link opens the right page, fast, on a phone; URL parameters attached | Ad links + parameters | They tap each link on their phone |
 | 10 | Page matches the ad | Same offer, price, area and promise on the page as in the ad | Look at the ad copy and the page | Ad copy + page URL |
-| 11 | Policy and honesty | No personal-attribute questions, no promises they can't keep, no invented reviews, results or deadlines, no fake buttons | Ad copy and images | Ad copy and images |
+| 11 | Meta policy | No personal-attribute questions, no banned claims or products, no fake buttons (K `ad-check` Part 2) | Ad copy and images | Ad copy and images |
 | 12 | Names | Every name follows the plan and each ad code matches the tracking sheet | Entity names | Screenshot of the campaign list |
 | 13 | Columns | A saved column set shows result, cost per result, and the rules-of-thumb section 3 measures | Not visible to the connector | Screenshot of the columns |
 | 14 | Money | Payment method active; any account spending limit above the planned spend for the test | Account status and spend limit | Billing screenshot |

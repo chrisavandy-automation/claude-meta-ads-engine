@@ -1,8 +1,8 @@
 # Script shapes
 
-Every script has three parts: **hook → body → next step**. The body is where shapes differ. Pick the shape that fits the angle; write three hooks for it (rules of thumb, section 5) so one filming makes three ads.
+Every script has three parts: **hook → body → next step**. The body is where shapes differ. Pick the shape that fits the angle; write 1–3 hooks for it (rules of thumb, section 5). More than one hook means one filming makes several ads.
 
-## The full shape (default for video, 30–90 seconds)
+## The full shape (default for video; length by the offer, rules of thumb section 5)
 1. **Hook** (one of the twelve kinds)
 2. **Who it's for**, if the hook didn't say
 3. **The problem**, in their words
@@ -20,7 +20,7 @@ Every script has three parts: **hook → body → next step**. The body is where
 | Proof first | The result, how it happened, how they can get it, next step | Proof |
 | Myth → truth | The belief, why it's wrong, what's true, what to do now, next step | Myth |
 | List | "3 things…" each short, then the next step | How-to hooks |
-| Customer story | A real customer: before, what changed, after, next step (with permission, in their words) | Proof, want |
+| Customer story | A customer (or UGC-style creator): before, what changed, after, next step | Proof, want |
 | Founder's why | Why the business exists, what it does differently, next step | Trust, small local businesses |
 | Offer card | Offer, who it's for, what's included, deadline (if real), next step | Offer first |
 

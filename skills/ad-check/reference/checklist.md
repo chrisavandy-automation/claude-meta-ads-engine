@@ -27,12 +27,10 @@ Meta's advertising rules change; these are the usual reasons ads get rejected or
 | **Other people's stuff** | Brand names, logos, music, footage or people they don't have rights to |
 | **Text in the 9:16 version** | Key words sit in the top ~15% or bottom ~35%, under buttons and captions (rules of thumb, section 2) |
 
-## Part 3: is it honest? (pass or fix)
-| Check | Fix if… |
+## Part 3: heads-ups (flag, never block)
+The user decides; the check just makes sure they know. One line each, only when it applies.
+| Flag when… | Why |
 |---|---|
-| Reviews and testimonials | Not real, not theirs, edited to change meaning, or used without permission |
-| Results and numbers | Can't be shown on request, or untypical results shown as typical |
-| Prices and offers | Not the price on the page, hidden extra costs, "free" that isn't free |
-| Urgency and scarcity | Deadline or "only 3 left" isn't true |
-| AI-made people or scenes | Shown as real customers, staff or work (AI is fine for illustration if it doesn't pretend to be real) |
-| The page after the click | Says something different from the ad (offer, price, area, promise) |
+| Reviews, results or testimonials are presented as coming from real customers but don't | Meta's rules and consumer law in many countries (e.g. the UK and US have specific fake-review rules) can apply; it's the advertiser's risk |
+| A price, offer or deadline in the ad isn't the one on the page | Meta may reject it, and people who click feel misled, which costs leads |
+| The page after the click says something different from the ad | Lower conversion, and Meta can mark the ad down |

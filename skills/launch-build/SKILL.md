@@ -57,6 +57,5 @@ Statuses: `pass` (built as draft, or sheet ready to build by hand) · `fix` (blo
 ## Guardrails
 - Builds only as an unpublished draft (or paused), only after the user's yes. Never publishes or activates (that's G `ready-to-launch`, on the user's word), and never pauses, deletes or changes the budget of anything already in the account.
 - The AI disclosure is the user's call: ask, never assume.
-- Ad words must be true: no invented reviews, results, prices or deadlines.
 - Menus move. Without the connector, if their screen doesn't match, find the setting by what it does.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

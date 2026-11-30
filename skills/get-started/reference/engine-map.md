@@ -12,7 +12,7 @@
 | F | `launch-build` | 2 Set-up | What exactly do I click and type in Ads Manager? |
 | G | `ready-to-launch` | 2 Set-up | Is what I built safe to switch on? |
 | H | `competitor-ads` | 3 Creative | Which ads in my market have been running longest, and why? |
-| I | `idea-sheet` | 3 Creative | What should my next five ads be about? |
+| I | `idea-sheet` | 3 Creative | What should my next ads be about, and how many can I afford to test? |
 | J | `hooks-and-scripts` | 3 Creative | What do I say in the first 3 seconds, and after that? |
 | K | `ad-check` | 3 Creative | Will this ad work, and is it allowed? |
 | L | `creative-brief` | 3 Creative | What do I hand to whoever films, designs or generates it? |
@@ -39,4 +39,4 @@
 Anyone who hasn't done B `numbers-first` gets sent there before Parts 4 and 5, because "is this ad winning?" has no answer without a target.
 
 ## The loop once you're running
-Make 5 ads (Part 3) → launch them (Part 2) → read them every 2–3 days (Part 4) → switch off losers, iterate winners → when 4–6 ads hit target, scale (Part 5) → keep feeding new ads into the test. The weekly readout (U) runs the reading part for you.
+Make as many ads as the budget can test fairly (Part 3) → launch them (Part 2) → read them every 2–3 days (Part 4) → switch off losers, iterate winners → when 4–6 ads hit target, scale (Part 5) → keep feeding new ads into the test. The weekly readout (U) runs the reading part for you.

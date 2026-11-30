@@ -1,6 +1,6 @@
 ---
 name: ready-to-launch
-description: Checks a built but unpublished (or paused) Meta campaign against its build sheet before any money is spent - settings, event, dataset on every ad, budgets, one ad per ad set, locations, special ad category, both ad sizes, links and URL parameters, ad-to-page match, Meta policy and honest claims, names, columns, payment - and says go, or exactly what to fix. Publishes the campaign only if the user then asks it to. Reads the campaign through the Meta Ads connector if attached. Use when someone says "check my campaign before I launch", "is it ready to go", "can I publish", "publish it", "check my settings", "pre-launch check", "did I set it up right", or after building from a build sheet.
+description: Checks a built but unpublished (or paused) Meta campaign against its build sheet before any money is spent - settings, event, dataset on every ad, budgets, one ad per ad set, locations, special ad category, both ad sizes, links and URL parameters, ad-to-page match, Meta policy, names, columns, payment - and says go, or exactly what to fix. Publishes the campaign only if the user then asks it to. Reads the campaign through the Meta Ads connector if attached. Use when someone says "check my campaign before I launch", "is it ready to go", "can I publish", "publish it", "check my settings", "pre-launch check", "did I set it up right", or after building from a build sheet.
 ---
 
 # Is what I built safe to switch on?
@@ -37,7 +37,7 @@ Read `my-ads-profile.md` and the build sheet first.
 ## Decision rules
 - Any blocker open → not ready. No "it's probably fine".
 - `needs_data` on a blocking check counts as a blocker until it's seen.
-- The page-match and honesty checks are judged on what the page and ad actually say, not on what they intend.
+- The page-match and policy checks are judged on what the page and ad actually say, not on what they intend.
 - If the live settings differ from the sheet on purpose, record it under "Changes made after build" on the sheet rather than calling it a fault.
 
 ## Output
@@ -50,7 +50,6 @@ Statuses: `pass` · `fix` · `needs_data`.
 
 ## Guardrails
 - Publishes only when the user asks for it in so many words, after every blocker is clear; never on a guess, a "looks good" or as a next step. Never edits or changes budgets. Reads the ad account freely. Only F `launch-build` creates anything, as an unpublished draft after the user says "build it"; only G `ready-to-launch` publishes, and only when the user asks for it in so many words. Never pauses, deletes or changes a budget.
-- Don't approve claims that can't be backed up, however good the ad is.
 - Policy calls are a best read, not Meta's decision: say so, and that Meta's review has the last word.
 - If it publishes: end with a run report (what was published, its status, anything that failed and why).
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

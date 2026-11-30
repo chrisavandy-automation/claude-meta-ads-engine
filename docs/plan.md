@@ -39,7 +39,7 @@ A Get started (interview, profile) → B Numbers → C Account → D Pixel and e
 | R | `why-not-working` | 5 | Fix order: tracking → creative → audience → offer, with evidence | Yes |
 | S | `retargeting` | 5 | Audiences, one ad per objection, budget | Yes |
 | T | `optimise-for-the-goal` | 5 | When to switch optimisation from leads to the real result | Yes |
-| U | `weekly-readout` | — | Runs M, N, O, Q on the live account; one page | Yes |
+| U | `weekly-readout` | — | Runs M, N, O, Q, T on the live account; one page; schedulable; acts only under standing permissions | Yes |
 
 ## Shared pieces
 - `shared/profile-template.md` → each user's `my-ads-profile.md` (written by A, read by all)

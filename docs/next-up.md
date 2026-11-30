@@ -13,7 +13,9 @@
 - Part 3 (H `market-research`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`) built on `draft/part-3`, waiting for sign-off. Added section 5 (making ads) to `shared/rules-of-thumb.md`. All hooks, script shapes and checklists are our own. Chris, 30 Nov: AI (presenters, UGC) is the user's call, so no rules against it; honesty items are heads-ups, never blockers; Meta's policy still blocks. Part 3 numbers scale with budget and offer (rules of thumb section 5).
 - Part 3 signed off and merged, 30 Nov.
 - Part 4 (M `tracking-sheet`, N `kill-or-keep`, O `where-its-breaking`, P `next-iterations`) built on `draft/part-4`, waiting for sign-off. Chris, 30 Nov: kill-or-keep may switch ads off on the user's word or a standing permission in the profile (for routines); get-started asks for customer data (calls, CRM/sales, reviews); H renamed `market-research` (customer voice + competitor ads in one batch); tracking-sheet pulls calls and sales from connected tools.
-- Then Part 5: Q `scale-check`, R `why-not-working`, S `retargeting`, T `optimise-for-the-goal`, and U `weekly-readout`.
+- Part 4 signed off and merged, 30 Nov.
+- Part 5 (Q `scale-check`, R `why-not-working`, S `retargeting`, T `optimise-for-the-goal`, U `weekly-readout`) built on `draft/part-5`, waiting for sign-off. Scale-check may raise the scaling budget on the user's word or standing permission (same pattern as switch-off). Rules of thumb section 4 now scales with budget.
+- After Part 5: packaging (plugin test install, claude.ai zips, README final pass), then a full end-to-end run on a real account, then launch.
 
 ## Gotchas
 - Source notes live in Chris's private brain repo (`sources/` folder there). Read them for the method; never copy their wording, names or examples into this repo.

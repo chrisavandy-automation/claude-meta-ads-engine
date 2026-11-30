@@ -52,7 +52,7 @@ Read `my-ads-profile.md` first.
 Statuses: `pass` (plan ready) · `fix` (event not proven, or fewer than 3 ads) · `needs_data` (no target or budget).
 
 ## Guardrails
-- This plans; building is F `launch-build`. Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off (when the user asks, or under a standing permission they set in their profile). Never deletes or changes a budget.
+- This plans; building is F `launch-build`. Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off and only Q `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Starting points, not laws: say that the per-ad budget and the 5-ad round are where to start, and their results will move them.
 - Special ad categories are Meta's rule, not a suggestion; when in doubt, check Meta's current list with them.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

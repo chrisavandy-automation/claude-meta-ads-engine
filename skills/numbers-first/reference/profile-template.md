@@ -43,6 +43,7 @@ Last updated: <date>
 
 ## Standing permissions (only you set these)
 - Switch off ads past the switch-off line without asking (e.g. when a routine runs kill-or-keep): <no / yes>
+- Raise the scaling campaign's budget by the schedule (~20% every 2–3 days while on target) without asking: <no / yes>
 
 ## My numbers (filled in by the engine as results come in; these beat `rules-of-thumb.md`)
 - Target cost per result: <amount, from `numbers-first`>

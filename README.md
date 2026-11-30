@@ -4,7 +4,7 @@ Free Claude skills that walk you through running Meta (Facebook and Instagram) a
 
 Never run an ad? It starts with what you can afford to pay for a customer and takes you through set-up, making the ads, launching a fair test, reading the results and scaling what works. Already running ads? It reads your account and tells you what to switch off, what to change and what to scale.
 
-**Nothing goes live without you.** Claude reads your ad account and can build a campaign for you as an unpublished draft. After it checks the draft, it publishes only if you tell it to ("publish it"), or you press Publish yourself. It never publishes on its own. It switches ads off only when you tell it to (or when you've given it standing permission in your profile, say for a routine), and never deletes anything or changes a budget.
+**Nothing goes live without you.** Claude reads your ad account and can build a campaign for you as an unpublished draft. After it checks the draft, it publishes only if you tell it to ("publish it"), or you press Publish yourself. It never publishes on its own. It switches ads off or raises a scaling budget only when you tell it to (or when you've given it standing permission in your profile, say for a weekly routine), and never deletes anything.
 
 ## Install
 

@@ -44,13 +44,13 @@ Decide with the result that pays (cost per lead, per call, per sale). Use these 
 ## 4. Scaling (Part 5)
 | Rule | Starting point | Used by |
 |---|---|---|
-| Ready to scale | 4–6 ads hitting your target, steady for 3 days in a row, and more ads already in production | `scale-check` |
+| Ready to scale | Ads hitting your target, steady for 3 days in a row, with more ads already in production. How many depends on budget: usually 3–6; on a small budget, 2 steady winners is enough to start | `scale-check` |
 | How the scaling campaign looks | The winners copied into a separate campaign where Meta spreads one budget across them; the test campaign keeps running beside it | `scale-check` |
 | How fast to raise budget | About 20% every 2–3 days while costs hold. Faster can knock Meta back into learning | `scale-check` |
 | When costs climb while scaling | Stop raising, add fresh winners from the test campaign | `scale-check` |
 | When nothing hits target, fix in this order | 1 tracking, 2 the ads, 3 who you're targeting, 4 the offer | `why-not-working` |
-| Switching what Meta optimises for | Once about 25 of your real result (calls, sales) have been tracked, try optimising for that instead of leads | `optimise-for-the-goal` |
-| Retargeting budget | Small: about 10 a day, rarely more than 20–30 until you spend thousands a month on cold ads | `retargeting` |
+| Switching what Meta optimises for | Once about 25 of your real result (calls, sales) have been tracked in the last month, and you'd get several a week at your budget, try optimising for that instead of leads. Meta needs roughly 50 results a week per ad set to settle fully; fewer still works, just more slowly | `optimise-for-the-goal` |
+| Retargeting budget | Small, and tied to cold spend: roughly 5–10% of it, and at least enough for a few results a week (about 5–10 a day). It only grows when cold spend (and so the audience) grows | `retargeting` |
 | Retargeting audience | People who visited the site in the last 180 days, minus anyone who already became a lead or customer | `retargeting` |
 
 ## 5. Making ads (Part 3)

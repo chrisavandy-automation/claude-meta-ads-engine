@@ -8,7 +8,7 @@ description: Turns a Meta ads test plan into a filled build sheet (every setting
 Step F of the engine (Part 2, Campaign set-up). Say "Step F.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After E `campaign-structure` (the test plan).
+- After E `campaign-structure` (the test plan), Q `scale-check` (scaling campaign), S `retargeting` (retargeting campaign and audiences) or T `optimise-for-the-goal` (a new ad set on a deeper event).
 - Any time they're about to build a campaign.
 Next skill: G `ready-to-launch`.
 

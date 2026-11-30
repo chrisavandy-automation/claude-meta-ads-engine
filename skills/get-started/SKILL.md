@@ -38,7 +38,7 @@ Other skills don't send users here when the profile is missing: each one asks th
 
 If they don't know their conversion rates, say the engine will use starting points (`reference/rules-of-thumb.md`, section 1) until real numbers come in. Don't let a "not sure" stop the interview.
 
-**C. Connect the account.** If the Meta Ads connector isn't connected, ask them to connect it now: "In Claude, open Settings → Connectors, add Meta Ads, and sign in with the Facebook profile that manages your ad account." Say in two lines why: Claude can then read your numbers directly and build campaigns for you as drafts; it only publishes when you tell it to, after checking, switches ads off only when you ask, and never changes a budget, so nothing spends until you say so. If they can't or won't, carry on: every skill also works from screenshots, exports and a click-by-click sheet.
+**C. Connect the account.** If the Meta Ads connector isn't connected, ask them to connect it now: "In Claude, open Settings → Connectors, add Meta Ads, and sign in with the Facebook profile that manages your ad account." Say in two lines why: Claude can then read your numbers directly and build campaigns for you as drafts; it only publishes when you tell it to, after checking, switches ads off or raises a budget only when you ask, so nothing spends until you say so. If they can't or won't, carry on: every skill also works from screenshots, exports and a click-by-click sheet.
 Once connected: list the ad accounts they can see and let them pick one; note whether it has spent before and whether a pixel or dataset exists. Don't analyse anything yet.
 
 **C2. Connect your customer data.** In one message, ask them to connect (Settings → Connectors) or point to whatever they have of these, and say why in one line: "Your customers' own words write better ads than anyone, and your sales data tells us which ads actually make money."
@@ -69,7 +69,7 @@ Whatever Claude has no connector for, a paste or export of the best 10–20 is p
 Statuses: `pass` (profile written) · `needs_data` (something needed to route is missing, e.g. no idea what a result is).
 
 ## Guardrails
-- Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off (when the user asks, or under a standing permission they set in their profile). Never deletes or changes a budget. Say this once, plainly, in step C.
+- Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off and only Q `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes. Say this once, plainly, in step C.
 - Don't judge their ads or account here; that's Part 4. Just find the starting point.
 - Never invent a number for them. "Not sure" stays "not sure" until a skill works it out.
 - Plain words. If a Meta term has to come up (pixel, ad set), explain it in one line the first time.

@@ -66,3 +66,4 @@ Statuses: `pass` (profile written) · `needs_data` (something needed to route is
 - Don't judge their ads or account here; that's Part 4. Just find the starting point.
 - Never invent a number for them. "Not sure" stays "not sure" until a skill works it out.
 - Plain words. If a Meta term has to come up (pixel, ad set), explain it in one line the first time.
+- Tool notes: read `my-tool-notes.md` before calling the connector; end with a run report (what each call did, skipped or failed, and why); write every failure and its fix to `my-tool-notes.md` (`reference/tool-notes-template.md`).

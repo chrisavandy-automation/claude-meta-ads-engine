@@ -21,6 +21,8 @@ Worked example: a sale is worth 3,000. 10% → 300 per customer. 25% close → 7
 | Ads per test round | 5 new ads. Expect about 2 to work and 1 to win | `campaign-structure`, `idea-sheet` |
 | Ad sets in a test campaign | One ad per ad set, so each ad gets its own budget and a fair read | `campaign-structure`, `launch-build` |
 | Daily budget per ad set | At least your target cost per lead, and no lower than about 15–20 a day | `campaign-structure` |
+| Too little budget for one ad per ad set | If 3 ads × the daily floor is more than you can spend, run one campaign where Meta spreads the budget across 3 ads, and judge each ad on what it actually spent | `campaign-structure` |
+| Ad sizes | Every image or video in a square or 4:5 version for feeds and a 9:16 version for Stories and Reels. Keep key words out of the top ~15% and bottom ~35% of the 9:16 version, where buttons and captions cover it | `launch-build`, `ready-to-launch` |
 | How often to look | Every 2–3 days. Don't touch anything in the first 48 hours | `kill-or-keep`, `weekly-readout` |
 | When to judge an ad | After 3–5 days | `kill-or-keep` |
 | Switch-off line | An ad that has spent 2× your target cost per result without getting a result at or under target goes off | `kill-or-keep` |

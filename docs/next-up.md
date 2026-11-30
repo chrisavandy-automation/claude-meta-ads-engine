@@ -2,8 +2,9 @@
 
 ## In flight
 - Part 0 (shared files + A `get-started`) signed off and merged, 30 Nov.
-- Part 1 (B `numbers-first`, C `account-setup`, D `pixel-and-events`) built on `draft/part-1`, waiting for Chris's sign-off.
-- Then Part 2: E `campaign-structure`, F `launch-build`, G `ready-to-launch`.
+- Part 1 (B `numbers-first`, C `account-setup`, D `pixel-and-events`) signed off and merged, 30 Nov.
+- Part 2 (E `campaign-structure`, F `launch-build`, G `ready-to-launch`) built on `draft/part-2`, waiting for Chris's sign-off. Added two rows to `shared/rules-of-thumb.md` section 2 (small-budget start, ad sizes).
+- Then Part 3: H `competitor-ads`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`.
 - Workflow (Chris, 30 Nov): one part at a time; show what each skill does; merge on sign-off. Not waiting for Dmitry's pack.
 
 ## Gotchas

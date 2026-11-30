@@ -42,15 +42,15 @@ A Start here (interview, profile) → B Numbers → C Account → D Pixel and ev
 | U | `weekly-readout` | — | Runs M, N, O, Q on the live account; one page | Yes |
 
 ## Shared pieces
-- `skills/_shared/profile-template.md` → each user's `my-ads-profile.md` (written by A, read by all)
-- `skills/_shared/rules-of-thumb.md`: every number, each labelled "starting point, adjust to your account"
+- `shared/profile-template.md` → each user's `my-ads-profile.md` (written by A, read by all)
+- `shared/rules-of-thumb.md`: every number, each labelled "starting point, adjust to your account"
 - Each skill's knowledge in its own `reference/` folder (the pack must travel without the brain)
 
 ## ARMS table
 | | Answer |
 |---|---|
 | Process | A to U above; each skill says its letter as it runs |
-| Skill | 21 database skills; knowledge in `reference/` and `_shared/`, not in SKILL.md |
+| Skill | 21 database skills; knowledge in `reference/` and `shared/`, not in SKILL.md |
 | Model | Data pulls and sheet updates: small model fine. Diagnosis, hooks, scripts: strong model |
 | Routine | U `weekly-readout` is the only routine candidate (user's own choice to schedule); passive, only flags kills, scales, tracking breaks |
 | Trigger | Every skill by phrase; U also on demand |
@@ -58,7 +58,7 @@ A Start here (interview, profile) → B Numbers → C Account → D Pixel and ev
 | Apps | Meta Ads connector (read tools only); fallback: screenshots or CSV export |
 
 ## Build order
-1. `_shared` files + A `start-here`
+1. `shared/` files + A `start-here`
 2. Part 1 (B, C, D)
 3. Part 4 + U (works on any running account; most value fast)
 4. Part 2 (E, F, G)
@@ -67,4 +67,4 @@ A Start here (interview, profile) → B Numbers → C Account → D Pixel and ev
 7. Package: plugin + claude.ai zip, launch post
 
 ## Open
-- Dissect Dmitry Chistov's SEO pack once Chris has it; adjust the template.
+- Not waiting on Dmitry Chistov's SEO pack (Chris, 30 Nov): build part by part with our own method.

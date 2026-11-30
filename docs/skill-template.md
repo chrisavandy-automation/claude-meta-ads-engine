@@ -21,7 +21,7 @@ A. …
 B. …
 
 ## Decision rules
-Each rule names its number from `skills/_shared/rules-of-thumb.md` ("starting point, adjust to your account").
+Each rule names its number from `reference/rules-of-thumb.md` (copied from `shared/`) ("starting point, adjust to your account").
 
 ## Output
 Fixed format: one-line verdict, the table, the next skill to run.

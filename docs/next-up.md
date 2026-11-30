@@ -1,11 +1,12 @@
 # Next up
 
 ## In flight
-- 30 Nov 2026: repo scaffolded (CLAUDE.md, README, plan, template, plugin manifest). No skills built yet.
-- Next: build `skills/_shared/rules-of-thumb.md` and `skills/_shared/profile-template.md`, then `start-here`, then Part 1 (see `docs/plan.md` build order).
-- Waiting on Chris: Dmitry Chistov's SEO skill pack (comment "Skills" on his LinkedIn post, drop the files in Drive) so we can take its structure apart and adjust `docs/skill-template.md`.
+- Part 0 (shared files + A `start-here`) built on `draft/part-0`, waiting for Chris's sign-off. On yes: merge to `main`, push.
+- Then Part 1: B `numbers-first`, C `account-setup`, D `pixel-and-events`.
+- Workflow (Chris, 30 Nov): one part at a time; show what each skill does; merge on sign-off. Not waiting for Dmitry's pack.
 
 ## Gotchas
 - Source notes live in Chris's private brain repo (`sources/` folder there). Read them for the method; never copy their wording, names or examples into this repo.
+- Shared files: edit `shared/`, then run `scripts/sync-shared.sh`. Never edit a skill's `reference/rules-of-thumb.md` or `reference/profile-template.md` directly.
 
 ## Parked notes

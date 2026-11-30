@@ -6,6 +6,7 @@ A free pack of Claude skills that walks anyone, in any industry, through running
 - Own words only. No course, author or framework names from the source material, no copied text, own examples. Never credit the source course.
 - No niche. Examples rotate across industries; "result" means whatever the user counts (sale, lead, booked call, enquiry).
 - Skills only read the ad account. They never publish, pause, or change budgets. Missing data → `needs_data`, never a guessed number.
-- Every number lives in `skills/_shared/rules-of-thumb.md`, labelled as a starting point to adjust.
+- Every number lives in `shared/rules-of-thumb.md`, labelled as a starting point to adjust. Edit `shared/` only, then run `scripts/sync-shared.sh` (copies it into each skill's `reference/`).
+- Workflow: build one part at a time on a `draft/part-<n>` branch, show Chris what each skill does, merge to `main` only on his sign-off.
 - Corrections: park in `docs/next-up.md` → "Parked notes"; fold into the skill on Chris's approval.
 - UK English, plain words. Commit and push after every change.

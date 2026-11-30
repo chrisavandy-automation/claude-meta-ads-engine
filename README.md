@@ -8,7 +8,7 @@ Status: being built. Plan in `docs/plan.md`.
 - `.claude-plugin/plugin.json`: makes the pack installable as a Claude Code plugin
 - `skills/start-here/`: the intro and interview; writes `my-ads-profile.md`
 - `skills/<name>/SKILL.md`: one job per skill; its knowledge in `skills/<name>/reference/`
-- `skills/_shared/`: the rules-of-thumb file and the profile template every skill reads
+- `shared/`: the rules-of-thumb file and the profile template (edit here, then `scripts/sync-shared.sh` copies them into every skill)
 - `docs/plan.md`: what we're building and in what order
 - `docs/skill-template.md`: the six-part template every skill follows
 - `docs/next-up.md`: handover between sessions

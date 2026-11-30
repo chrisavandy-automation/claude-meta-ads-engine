@@ -11,7 +11,9 @@
 
 - Part 2 signed off and merged, 30 Nov.
 - Part 3 (H `competitor-ads`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`) built on `draft/part-3`, waiting for sign-off. Added section 5 (making ads) to `shared/rules-of-thumb.md`. All hooks, script shapes and checklists are our own. Chris, 30 Nov: AI (presenters, UGC) is the user's call, so no rules against it; honesty items are heads-ups, never blockers; Meta's policy still blocks. Part 3 numbers scale with budget and offer (rules of thumb section 5).
-- Then Part 4: M `tracking-sheet`, N `kill-or-keep`, O `where-its-breaking`, P `next-iterations`.
+- Part 3 signed off and merged, 30 Nov.
+- Part 4 (M `tracking-sheet`, N `kill-or-keep`, O `where-its-breaking`, P `next-iterations`) built on `draft/part-4`, waiting for sign-off.
+- Then Part 5: Q `scale-check`, R `why-not-working`, S `retargeting`, T `optimise-for-the-goal`, and U `weekly-readout`.
 
 ## Gotchas
 - Source notes live in Chris's private brain repo (`sources/` folder there). Read them for the method; never copy their wording, names or examples into this repo.

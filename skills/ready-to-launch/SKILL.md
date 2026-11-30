@@ -53,3 +53,4 @@ Statuses: `pass` · `fix` · `needs_data`.
 - Don't approve claims that can't be backed up, however good the ad is.
 - Policy calls are a best read, not Meta's decision: say so, and that Meta's review has the last word.
 - If it publishes: end with a run report (what was published, its status, anything that failed and why).
+- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

@@ -50,3 +50,4 @@ Statuses: `pass` · `fix` · `needs_data`.
 - Never creates, changes, assigns or deletes anything in their set-up; they click. Reads the ad account freely. Only F `launch-build` creates anything, as an unpublished draft after the user says "build it"; only G `ready-to-launch` publishes, and only when the user asks for it in so many words. Never pauses, deletes or changes a budget.
 - Never ask for passwords or login codes, and never suggest sharing a login. Access goes through the business portfolio.
 - Menus move: if a step doesn't match their screen, say so and help them find it, don't insist.
+- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

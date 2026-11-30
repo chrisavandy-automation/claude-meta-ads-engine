@@ -41,9 +41,9 @@ Each skill does one job, tells you which step it is (A to U) and which skill com
 
 ## For contributors
 - `skills/<name>/SKILL.md`: the steps; `skills/<name>/reference/`: what the skill knows
-- `shared/`: the rules of thumb and the profile template. Edit here, then run `scripts/sync-shared.sh` to copy them into every skill
+- `shared/`: the rules of thumb, the profile template and the tool-notes template. Edit here, then run `scripts/sync-shared.sh` to copy them into every skill
 - `docs/plan.md`: the plan and build order · `docs/skill-template.md`: the shape every skill follows · `docs/next-up.md`: handover
 
-**You always see what Claude did.** Whenever Claude builds or publishes something in your account, it ends with a short report: what it did, what it skipped, what failed and why. If something fails that it can't get round, open an issue here and the fix goes into the skill for everyone.
+**It learns from its own mistakes.** When a tool call fails on your account, Claude fixes it, writes the fix to `my-tool-notes.md` (next to your profile) and applies it automatically next time. You don't do anything. Whenever Claude builds or publishes something, it also ends with a short report of what it did. Works fully in Claude Code and the desktop app with a folder; in a plain chat the notes only last that chat.
 
 Status: being built, part by part.

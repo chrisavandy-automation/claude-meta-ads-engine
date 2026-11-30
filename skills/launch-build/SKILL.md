@@ -59,3 +59,4 @@ Statuses: `pass` (built as draft, or sheet ready to build by hand) · `fix` (blo
 - The AI disclosure is the user's call: ask, never assume.
 - Ad words must be true: no invented reviews, results, prices or deadlines.
 - Menus move. Without the connector, if their screen doesn't match, find the setting by what it does.
+- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

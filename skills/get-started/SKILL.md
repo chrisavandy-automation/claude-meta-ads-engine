@@ -66,3 +66,4 @@ Statuses: `pass` (profile written) · `needs_data` (something needed to route is
 - Don't judge their ads or account here; that's Part 4. Just find the starting point.
 - Never invent a number for them. "Not sure" stays "not sure" until a skill works it out.
 - Plain words. If a Meta term has to come up (pixel, ad set), explain it in one line the first time.
+- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

@@ -55,3 +55,4 @@ Statuses: `pass` (plan ready) Â· `fix` (event not proven, or fewer than 3 ads) Â
 - This plans; building is F `launch-build`. Reads the ad account freely. Only F `launch-build` creates anything, as an unpublished draft after the user says "build it"; only G `ready-to-launch` publishes, and only when the user asks for it in so many words. Never pauses, deletes or changes a budget.
 - Starting points, not laws: say that the per-ad budget and the 5-ad round are where to start, and their results will move them.
 - Special ad categories are Meta's rule, not a suggestion; when in doubt, check Meta's current list with them.
+- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

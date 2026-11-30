@@ -1,0 +1,45 @@
+# My ads profile
+
+Written by `get-started`. Every skill reads this first so you never answer the same question twice. Change anything at any time; just tell Claude "update my ads profile".
+
+Last updated: <date>
+
+## The business
+- What I sell: <product or service, one line>
+- Industry: <e.g. dental clinic, online course, roofing, e-commerce skincare>
+- Where customers are: <country / towns / online everywhere>
+- Price of one sale: <amount + currency>
+- What a sale is worth to me after costs: <amount, or "not sure">
+- Repeat buyers?: <no / yes, roughly <n> times or <amount> over a year>
+
+## What counts as a result
+- The result I want from ads: <sale / lead / booked call / enquiry / sign-up>
+- What happens after someone clicks: <shop page / form / booking page / quiz / call>
+- Lead → conversation rate: <% or "not sure">
+- Conversation → sale rate: <% or "not sure">
+
+## Who buys
+- My best customer, in one line: <who they are and what they want>
+- What they're afraid of / their main objection: <one line, or "not sure yet">
+
+## Ads so far
+- Situation: <never run ads / running, not working / running, working, want more / just want insights / need ads made>
+- What I've tried: <one or two lines, or "nothing yet">
+- Monthly budget I'm comfortable with: <amount>
+- Who makes the ads: <me on my phone / a designer or editor / AI tools / nobody yet>
+
+## Set-up
+- Meta Ads connector attached to Claude: <yes / no>
+- Ad account ID: <act_… or "not sure">
+- Pixel or dataset installed: <yes / no / not sure>
+- Website or landing page: <URL or "none yet">
+- Where leads go: <email / spreadsheet / CRM name>
+
+## My numbers (filled in by the engine as results come in; these beat `rules-of-thumb.md`)
+- Target cost per result: <amount, from `numbers-first`>
+- Switch-off line: <amount>
+- Other numbers I've proved: <e.g. "my hook rate floor is 25%">
+
+## Where I am
+- Current step: <letter + skill name>
+- Next step: <letter + skill name>

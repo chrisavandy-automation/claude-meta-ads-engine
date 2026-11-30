@@ -29,7 +29,7 @@ In your own words, for example:
 - "Look at my ad account and tell me what to do"
 - "Write me five new ads"
 
-The first time, Claude asks a few quick questions (what you sell, what a sale is worth to you, what counts as a result, your budget), saves the answers to `my-ads-profile.md`, and tells you where to start. You can also type `/get-started`.
+The first time, Claude asks a few quick questions (what you sell, what a sale is worth to you, what counts as a result, your budget), saves the answers to `my-ads-profile.md`, and tells you where to start. There's nothing to type first: the questions start by themselves the first time you ask about ads. (In Claude Code you can also run it directly with `/meta-ads-engine:get-started`.)
 
 ## What Claude can and can't do in your account
 

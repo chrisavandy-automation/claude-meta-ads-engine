@@ -16,7 +16,7 @@ Next skill: E `campaign-structure`.
 
 ## Inputs
 Read `my-ads-profile.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What happens after someone clicks your ad, step by step (page, form, booking, checkout)?
   2. What's the website or funnel built with?
   3. What's the result you want from ads?

@@ -16,7 +16,7 @@ Next skill: L `creative-brief` (new ads), or back to the skill that sent them he
 ## Inputs
 Read `my-ads-profile.md` first.
 - The ad: a script, the primary text and headline, the image or video (or a description of it), and the link. With the connector, an ad ID or name is enough.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Who's the ad for, and what should they do after seeing it?
   2. What's the link it sends people to?
   3. Is every review, number and offer in it real and current?

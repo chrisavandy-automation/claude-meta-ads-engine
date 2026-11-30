@@ -15,7 +15,7 @@ Next skill: O `where-its-breaking` for losers and tired ads, P `next-iterations`
 ## Inputs
 Read `my-ads-profile.md` ("My numbers": target and switch-off line) and `ads-tracker.md` first.
 - **No target?** Run B `numbers-first` first; there's nothing to judge against.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What's the result you want, and the most you'll pay for it?
   2. Which campaign should I look at?
   3. Is the Meta Ads connector connected? (If not, an export of the ads with spend, results and cost per result.)

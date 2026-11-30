@@ -15,7 +15,7 @@ Next skill: C `account-setup` (new to ads) or back to whichever skill sent them 
 
 ## Inputs
 Read `my-ads-profile.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, what does one sale cost the customer, and what's left after costs?
   2. What's the result you want from an ad (sale, lead, booked call, enquiry)?
   3. Out of 10 leads, how many usually turn into a conversation, and how many of those buy? ("Not sure" is fine.)

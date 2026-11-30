@@ -14,7 +14,7 @@ Phrases, situations, and which skill usually comes before and after.
 
 ## Inputs
 Read `my-ads-profile.md` first.
-- **No profile?** Don't send the user away. Ask only the questions this skill needs (list them here, 3–4 at most), save the answers to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on.
+- **No profile?** Don't send the user away. Ask only the questions this skill needs (list them here, 3–4 at most), save the answers to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on.
 - Required: … Optional: …
 - Missing and can't be asked (e.g. no data yet) → status `needs_data`.
 

@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Sets up the Meta ads engine for a business. Asks a few questions (what you sell, what a sale is worth, what counts as a result, whether you've run ads, budget), asks them to connect Meta Ads plus their customer data (sales calls, CRM and sales, reviews), saves the answers to my-ads-profile.md, and sends you to the right step. Use the first time someone asks for help with Meta, Facebook or Instagram ads ("help me run my Meta ads", "help me with Facebook ads", "I've never run ads", "my ads aren't working", "where do I start", "can you look at my ad account"), when they type /get-started, or when they say "update my ads profile".
+description: Sets up the Meta ads engine for a business. Asks a few questions (what you sell, what a sale is worth, what counts as a result, whether you've run ads, budget), asks them to connect Meta Ads plus their customer data (sales calls, CRM and sales, reviews), saves the answers to my-ads-profile.md, and sends you to the right step. Use the first time someone asks for help with Meta, Facebook or Instagram ads ("help me run my Meta ads", "help me with Facebook ads", "I've never run ads", "my ads aren't working", "where do I start", "can you look at my ad account"), when they say "get started with my ads" or run it directly, or when they say "update my ads profile".
 ---
 
 # Get started
@@ -9,7 +9,7 @@ Step A of the engine. Say "Step A.<letter>: <name>" as each step below runs, so 
 
 ## When it runs
 - The user's first request about Meta ads, whatever words they use. If they asked a specific question ("why is my cost per lead so high?"), say in one line that you'll ask a few quick questions first so the answer fits their business, then come back to their question in step F.
-- They type `/get-started`.
+- They run it directly (`/meta-ads-engine:get-started` in Claude Code) or say "get started with my ads".
 - They say "update my ads profile" (go to step C for the parts that changed, then D).
 
 Other skills don't send users here when the profile is missing: each one asks the few questions it needs itself (see `docs/skill-template.md`, Inputs). This skill is the full version.

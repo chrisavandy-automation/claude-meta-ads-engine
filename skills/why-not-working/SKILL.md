@@ -15,7 +15,7 @@ Next skill: whichever skill the first broken check points to.
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` (if they exist) first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, and what does a sale bring in after costs?
   2. What result do you want, and what has it been costing?
   3. How many real leads and sales did you get in the same period (from your own records)?

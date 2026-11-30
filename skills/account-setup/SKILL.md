@@ -16,7 +16,7 @@ Next skill: D `pixel-and-events`.
 
 ## Inputs
 Read `my-ads-profile.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Have you run Meta ads before on this business?
   2. Is the Meta Ads connector attached? If not, can you send a screenshot of Business settings?
   3. Where are customers (for time zone and currency)?

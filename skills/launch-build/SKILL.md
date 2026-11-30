@@ -15,7 +15,7 @@ Next skill: G `ready-to-launch`.
 ## Inputs
 Read `my-ads-profile.md` and the latest `test-plan-<yyyy-mm>.md` first.
 - **No test plan?** Run E `campaign-structure` first (quickly, if they're in a hurry); the build comes from it.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. The page and Instagram account the ads run under
   2. The dataset ID and the event
   3. The link each ad sends people to

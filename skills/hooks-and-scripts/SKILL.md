@@ -15,7 +15,7 @@ Next skill: K `ad-check`.
 ## Inputs
 Read `my-ads-profile.md` and the latest `idea-sheet-round-*.md` first.
 - **No idea sheet?** Ask for the angle and format of each ad they want, or run I `idea-sheet` quickly.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, to whom, and what's the next step?
   2. What proof do you have (reviews, numbers, results, credentials)?
   3. How do you talk: formal, friendly, blunt? Any words you'd never use?

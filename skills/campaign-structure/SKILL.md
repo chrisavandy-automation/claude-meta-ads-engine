@@ -15,7 +15,7 @@ Next skill: F `launch-build`.
 
 ## Inputs
 Read `my-ads-profile.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What happens after someone clicks (buy, form on your site, booking, instant form, call, message)?
   2. Where can you sell: one town, a region, a country, anywhere?
   3. What can you spend a day on this test, and what's your target cost per result? ("Not sure" → run B `numbers-first` quickly first.)

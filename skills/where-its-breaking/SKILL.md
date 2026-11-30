@@ -14,7 +14,7 @@ Next skill: P `next-iterations` (ad-level fixes), K `ad-check` (rewrite), D `pix
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Which ads (or campaign) should I look at?
   2. What's the result you want, and what happens after the click?
   3. Of the leads you got, roughly how many became customers?

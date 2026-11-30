@@ -15,7 +15,7 @@ Next skill: F `launch-build` (the new ad set, as a draft), then N `kill-or-keep`
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What does the campaign optimise for now, and what's the result that pays?
   2. How many of those (calls, sales) did you get in the last month?
   3. Do your sales or bookings get sent back to Meta, or only recorded in your CRM?

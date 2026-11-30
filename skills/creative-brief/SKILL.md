@@ -15,7 +15,7 @@ Next skill: E `campaign-structure` (first launch) or F `launch-build` (a new rou
 ## Inputs
 Read `my-ads-profile.md` and the latest `scripts-round-*.md` first.
 - **No scripts?** Run J `hooks-and-scripts` first; a brief without words is a guess.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Who's making the ads: you on a phone, an editor, a designer, or an AI tool?
   2. Brand colours, font and logo (or "none yet")?
   3. What can be filmed or photographed for real (the work, the product, the place, people)?

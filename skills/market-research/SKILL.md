@@ -14,7 +14,7 @@ Next skill: I `idea-sheet`.
 
 ## Inputs
 Read `my-ads-profile.md` first, especially "My data sources".
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, and where (country, towns)?
   2. Who are 3–5 competitors (names or websites)? "Not sure" → search by keyword.
   3. What customer material do you have: sales calls, CRM or sales data, reviews, emails? Connect it or paste the best 10–20.

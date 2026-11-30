@@ -15,7 +15,7 @@ Next skill: N `kill-or-keep`.
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` (if it exists) first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What's the result you want from ads, and what's your target cost for it?
   2. Which campaign(s) should the sheet follow?
   3. Where do you keep track of calls and sales (calendar, CRM, spreadsheet, memory)?

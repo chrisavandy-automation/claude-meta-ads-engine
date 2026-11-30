@@ -14,7 +14,7 @@ Next skill: F `launch-build` (builds it as a draft), then G `ready-to-launch`.
 
 ## Inputs
 Read `my-ads-profile.md` and the latest `market-research-*.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What's the result you want, and what happens after the click?
   2. Why do people usually not buy first time (price, trust, timing, questions)?
   3. Roughly how many people visit the site a month?

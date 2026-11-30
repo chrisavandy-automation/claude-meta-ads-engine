@@ -15,7 +15,7 @@ Next skill: N `kill-or-keep` on the first review day (day 3–5). Until then, M 
 ## Inputs
 Read `my-ads-profile.md` and the build sheet first.
 - **No build sheet?** Check against the defaults in F `launch-build`'s `reference/build-sheet.md` instead, and say the check is weaker without one.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Which campaign (name), and is the Meta Ads connector attached?
   2. What result do you want, and what's your target cost for it?
   3. Where can you sell?

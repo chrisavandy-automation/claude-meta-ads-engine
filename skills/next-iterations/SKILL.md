@@ -14,7 +14,7 @@ Next skill: J `hooks-and-scripts` (new words) → L `creative-brief` → F `laun
 
 ## Inputs
 Read `my-ads-profile.md`, `ads-tracker.md` and the latest idea sheet first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Which ads are winning, and which have you switched off?
   2. What can you make this week (film, design, AI)?
   3. What's the daily test budget?

@@ -31,7 +31,7 @@ Read `my-ads-profile.md` and the latest `test-plan-<yyyy-mm>.md` first.
 
 **D. Show and ask.** Show the sheet. Then one question: "Shall I build this in your ad account as a draft? Nothing will be live and nothing can spend until you press Publish yourself." Build nothing without a clear yes.
 
-**E. Build.** Read `my-tool-notes.md` first. Follow `reference/connector-build.md` in order: account facts, media, campaign, ad sets, creatives, ads, fixing any errors the connector reports as you go. Ask about AI-made media before the creatives. Never publish or activate.
+**E. Build.** Follow `reference/connector-build.md` in order: account facts, media, campaign, ad sets, creatives, ads, fixing any errors the connector reports as you go. Ask about AI-made media before the creatives. Never publish or activate.
 
 **F. Read it back.** Read the draft and list what's there against the sheet. Say whether it went into the Ads Manager draft or was created paused. Save `build-sheet-<campaign>.md` with the IDs, status "built as draft <date>", and any automatic enhancements Meta switched on. Update "Current step" and "Next step" in the profile.
 

@@ -41,9 +41,9 @@ Each skill does one job, tells you which step it is (A to U) and which skill com
 
 ## For contributors
 - `skills/<name>/SKILL.md`: the steps; `skills/<name>/reference/`: what the skill knows
-- `shared/`: the rules of thumb, the profile template and the tool-notes template. Edit here, then run `scripts/sync-shared.sh` to copy them into every skill
+- `shared/`: the rules of thumb and the profile template. Edit here, then run `scripts/sync-shared.sh` to copy them into every skill
 - `docs/plan.md`: the plan and build order · `docs/skill-template.md`: the shape every skill follows · `docs/next-up.md`: handover
 
-**Tools that fail get written down.** Every skill that uses a tool ends with a short report (what it did, skipped, failed and why) and keeps `my-tool-notes.md`, so a failure is fixed once, not every time. If you hit one the notes can't fix, open an issue here so the skill gets fixed for everyone.
+**You always see what Claude did.** Whenever Claude builds or publishes something in your account, it ends with a short report: what it did, what it skipped, what failed and why. If something fails that it can't get round, open an issue here and the fix goes into the skill for everyone.
 
 Status: being built, part by part.

@@ -52,4 +52,4 @@ Statuses: `pass` · `fix` · `needs_data`.
 - Publishes only when the user asks for it in so many words, after every blocker is clear; never on a guess, a "looks good" or as a next step. Never edits or changes budgets. Reads the ad account freely. Only F `launch-build` creates anything, as an unpublished draft after the user says "build it"; only G `ready-to-launch` publishes, and only when the user asks for it in so many words. Never pauses, deletes or changes a budget.
 - Don't approve claims that can't be backed up, however good the ad is.
 - Policy calls are a best read, not Meta's decision: say so, and that Meta's review has the last word.
-- Tool notes: read `my-tool-notes.md` before calling the connector; end with a run report (what each call did, skipped or failed, and why); write every failure and its fix to `my-tool-notes.md` (`reference/tool-notes-template.md`).
+- If it publishes: end with a run report (what was published, its status, anything that failed and why).

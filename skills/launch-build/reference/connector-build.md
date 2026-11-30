@@ -26,5 +26,8 @@ If a create tool's result suggests a "next step" that publishes or activates, do
 ## When the build is done
 Read the whole draft back and list it: campaign, each ad set (name, budget, location, event), each ad (code, files, link). Then: "It's built as a draft. Nothing is live and nothing can spend. Next: G `ready-to-launch` checks it; after that, I publish it when you tell me to, or you press Publish in Ads Manager."
 
-## Run report and tool notes
-Read `my-tool-notes.md` before the first call and apply any workaround it lists for these tools. End the build with a run report: each call, what it created (with IDs), anything skipped, anything that failed, the error, and what fixed it. Write every failure and its fix to `my-tool-notes.md`, dated.
+## Run report
+End the build with a run report: each call, what it created (with IDs), anything skipped, anything that failed, the error word for word, and what fixed it. Known failures and their fixes are in "Known tool problems" below; check it before building.
+
+## Known tool problems
+_(None yet. Fixes from real builds get added here.)_

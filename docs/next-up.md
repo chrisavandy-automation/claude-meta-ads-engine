@@ -7,7 +7,7 @@
 - Then Part 3: H `competitor-ads`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`.
 - Workflow (Chris, 30 Nov): one part at a time; show what each skill does; merge on sign-off. Not waiting for Dmitry's pack.
 
-- Part 2 changes (30 Nov): build as draft through the connector; publish only in G, only on the user's word; connect Meta in get-started; ad codes from the campaign tag; tool notes + run reports added (`shared/tool-notes-template.md`, `docs/tool-notes.md`). Waiting for sign-off, then a test build on a real account.
+- Part 2 changes (30 Nov): build as draft through the connector; publish only in G, only on the user's word; connect Meta in get-started; ad codes from the campaign tag; run reports on the skills that change the account; tool failures collected in `docs/tool-notes.md` and folded into each skill's "Known tool problems" (per-user tool-notes file dropped as overbuilt, 30 Nov). Waiting for sign-off, then a test build on a real account.
 
 ## Gotchas
 - Source notes live in Chris's private brain repo (`sources/` folder there). Read them for the method; never copy their wording, names or examples into this repo.

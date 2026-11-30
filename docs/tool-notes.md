@@ -5,6 +5,8 @@ Failures and fixes found while building and testing the engine itself (test buil
 | Date | Skill | Tool / action | What went wrong | Fix | Status |
 |---|---|---|---|---|---|
 
-## Not yet tested against a real account
-- F `launch-build`: the whole connector build (draft mode v paused, budgets with the currency offset, media upload, creatives with URL parameters, one ad per ad set).
-- G `ready-to-launch`: reading a draft back; publishing on request.
+## Tested
+- 30 Nov 2026: Chris built and ran campaigns through the Meta Ads connector on a real account (his construction lead business). The connector works.
+
+## Not yet run end to end
+- The engine's own F `launch-build` → G `ready-to-launch` steps, as written, on a fresh account. First run: log anything that trips here.

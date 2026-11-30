@@ -1,7 +1,7 @@
 # Next up
 
 ## In flight
-- Part 0 (shared files + A `start-here`) built on `draft/part-0`, waiting for Chris's sign-off. On yes: merge to `main`, push.
+- Part 0 (shared files + A `get-started`) built on `draft/part-0`, waiting for Chris's sign-off. On yes: merge to `main`, push.
 - Then Part 1: B `numbers-first`, C `account-setup`, D `pixel-and-events`.
 - Workflow (Chris, 30 Nov): one part at a time; show what each skill does; merge on sign-off. Not waiting for Dmitry's pack.
 

@@ -5,9 +5,9 @@
 **Structure model:** one job per skill, grouped, each with the same six parts (`docs/skill-template.md`); numbers labelled as starting points; `needs_data` instead of guessing.
 
 ## The process, lettered (arms rule 0)
-A Start here (interview, profile) → B Numbers → C Account → D Pixel and events → E Campaign structure → F Launch build → G Ready-to-launch check → H Competitor ads → I Idea sheet → J Hooks and scripts → K Ad check → L Creative brief → M Tracking sheet → N Kill or keep → O Where it's breaking → P Next versions → Q Scale check → R Why it's not working → S Retargeting → T Optimise for the real result → U Weekly readout.
+A Get started (interview, profile) → B Numbers → C Account → D Pixel and events → E Campaign structure → F Launch build → G Ready-to-launch check → H Competitor ads → I Idea sheet → J Hooks and scripts → K Ad check → L Creative brief → M Tracking sheet → N Kill or keep → O Where it's breaking → P Next versions → Q Scale check → R Why it's not working → S Retargeting → T Optimise for the real result → U Weekly readout.
 
-## Who starts where (start-here decides)
+## Who starts where (get-started decides)
 | Situation | Start at |
 |---|---|
 | Never run ads | Part 1 |
@@ -19,7 +19,7 @@ A Start here (interview, profile) → B Numbers → C Account → D Pixel and ev
 ## The skills (21)
 | Step | Skill | Part | One job | Live data (read-only) |
 |---|---|---|---|---|
-| A | `start-here` | — | Explain the pack; interview (what you sell, price, what a result is, who buys, past ads, budget, connector?); write `my-ads-profile.md`; route | Optional: list ad accounts |
+| A | `get-started` | — | Explain the pack; interview (what you sell, price, what a result is, who buys, past ads, budget, connector?); write `my-ads-profile.md`; route | Optional: list ad accounts |
 | B | `numbers-first` | 1 Foundations | What you can afford per result, worked back from price, margin and conversion rates; target and switch-off line | No |
 | C | `account-setup` | 1 | Walk through business account → page → Instagram → ad account → payment → dataset, in order; check what exists | Yes |
 | D | `pixel-and-events` | 1 | Pick events for the funnel, install, test, server-side events, event quality | Yes |
@@ -58,7 +58,7 @@ A Start here (interview, profile) → B Numbers → C Account → D Pixel and ev
 | Apps | Meta Ads connector (read tools only); fallback: screenshots or CSV export |
 
 ## Build order
-1. `shared/` files + A `start-here`
+1. `shared/` files + A `get-started`
 2. Part 1 (B, C, D)
 3. Part 4 + U (works on any running account; most value fast)
 4. Part 2 (E, F, G)

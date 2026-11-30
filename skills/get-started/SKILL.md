@@ -1,0 +1,67 @@
+---
+name: get-started
+description: Sets up the Meta ads engine for a business. Asks a few questions (what you sell, what a sale is worth, what counts as a result, whether you've run ads, budget, whether the Meta Ads connector is attached), saves the answers to my-ads-profile.md, and sends you to the right step. Use the first time someone asks for help with Meta, Facebook or Instagram ads ("help me run my Meta ads", "help me with Facebook ads", "I've never run ads", "my ads aren't working", "where do I start", "can you look at my ad account"), when they type /get-started, or when they say "update my ads profile".
+---
+
+# Get started
+
+Step A of the engine. Say "Step A.<letter>: <name>" as each step below runs, so the user always knows where they are.
+
+## When it runs
+- The user's first request about Meta ads, whatever words they use. If they asked a specific question ("why is my cost per lead so high?"), say in one line that you'll ask a few quick questions first so the answer fits their business, then come back to their question in step F.
+- They type `/get-started`.
+- They say "update my ads profile" (go to step C for the parts that changed, then D).
+
+Other skills don't send users here when the profile is missing: each one asks the few questions it needs itself (see `docs/skill-template.md`, Inputs). This skill is the full version.
+
+## Inputs
+- Nothing required. If `my-ads-profile.md` already exists, read it and only ask about what's missing or changed.
+- Optional: the Meta Ads connector, read-only.
+
+## Steps
+**A. Situation.** One line on what's about to happen ("Six quick questions so every step fits your business. I only ever read your ad account, never change it."), then one question with these options:
+1. I've never run ads
+2. I run ads, but the results are poor
+3. My ads work and I want more from them
+4. I just want to understand what's going on in my account
+5. I need new ads made
+6. I've got ads ready and want to launch them
+
+**B. Interview.** Ask in small batches (2–3 questions at a time, never a wall), and accept "not sure" for anything:
+1. What do you sell, and roughly what does one sale cost the customer? What's left for you after costs?
+2. What do you want from an ad: a sale, a lead, a booked call, an enquiry, a sign-up? What happens after someone clicks?
+3. Who's your best customer, in a sentence? What usually stops people buying?
+4. Where are your customers (a town, a country, anywhere online)?
+5. What have you tried with ads so far, and what happened? (Skip for situation 1.)
+6. What could you comfortably spend a month? Who'll make the ads?
+7. Is the Meta Ads connector attached to Claude? Do you know your ad account ID and whether a pixel is installed? ("Not sure" is fine; step C of the engine checks.)
+
+If they don't know their conversion rates, say the engine will use starting points (`reference/rules-of-thumb.md`, section 1) until real numbers come in. Don't let a "not sure" stop the interview.
+
+**C. Look at the account (only if the connector is attached).** Read-only: list the ad accounts they can see and let them pick one; note whether it has spent before and whether a pixel or dataset exists. Don't analyse anything yet. If the connector isn't attached, explain in one line that it's optional: with it, the engine reads their numbers directly; without it, they paste screenshots or exports when asked.
+
+**D. Write the profile.** Fill `reference/profile-template.md` with their answers. Write "not sure" rather than guess, and leave "My numbers" empty (`numbers-first` fills it).
+- In Claude Code or any app that can save files: save it as `my-ads-profile.md` in their working folder.
+- In a chat with no files: show the whole profile in one block and tell them to keep it (a Claude Project's knowledge, or a note) and paste it at the start of future chats.
+
+**E. Route.** Use the "Where to start" table in `reference/engine-map.md`. Tell them, in two or three lines: where they're starting, why, and the next two steps after it. If they haven't worked out their numbers and they're heading for Part 4 or 5, send them to B `numbers-first` first and say why: without a target you can't tell a winner from a loser.
+
+**F. Hand over.** Write "Current step" and "Next step" into the profile. If they came in with a specific question, answer it now by running the skill that owns it. Otherwise ask: "Shall I start <skill> now?" On yes, run it.
+
+## Decision rules
+- Situation → starting skill: the "Where to start" table in `reference/engine-map.md`.
+- No target cost per result yet and heading to Part 4 or 5 → B `numbers-first` first.
+- Connector says the account has never spent and they picked situation 2 or 3 → check with them (wrong account, or they ran ads somewhere else); don't route on a guess.
+
+## Output
+1. The saved (or shown) `my-ads-profile.md`.
+2. Three lines: "You're starting at <letter> <skill> because <reason>. After that: <next>, then <next>."
+3. One question: "Shall I start <skill> now?" (or the answer to the question they came in with).
+
+Statuses: `pass` (profile written) · `needs_data` (something needed to route is missing, e.g. no idea what a result is).
+
+## Guardrails
+- Read-only on the ad account. Never publish, pause, edit or change budgets. The engine advises; the user clicks.
+- Don't judge their ads or account here; that's Part 4. Just find the starting point.
+- Never invent a number for them. "Not sure" stays "not sure" until a skill works it out.
+- Plain words. If a Meta term has to come up (pixel, ad set), explain it in one line the first time.

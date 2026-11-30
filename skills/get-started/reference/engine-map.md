@@ -4,7 +4,7 @@
 
 | Step | Skill | Part | The question it answers |
 |---|---|---|---|
-| A | `start-here` | Start | Where am I, and where should I begin? |
+| A | `get-started` | Start | Where am I, and where should I begin? |
 | B | `numbers-first` | 1 Foundations | What can I afford to pay for a lead, and when do I switch an ad off? |
 | C | `account-setup` | 1 Foundations | Is my Meta account built properly, in the right order? |
 | D | `pixel-and-events` | 1 Foundations | Is Meta being told when someone becomes a lead or a customer? |

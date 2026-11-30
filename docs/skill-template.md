@@ -13,8 +13,10 @@ Step <letter> of the engine (Part <n>). Say "Step <letter>.<sub-step>: <name>" a
 Phrases, situations, and which skill usually comes before and after.
 
 ## Inputs
-Read `my-ads-profile.md` first (if missing, run `start-here`).
-Required: … Optional: … Missing → status `needs_data`; ask only for what's missing.
+Read `my-ads-profile.md` first.
+- **No profile?** Don't send the user away. Ask only the questions this skill needs (list them here, 3–4 at most), save the answers to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that `/get-started` fills in the rest, and carry on.
+- Required: … Optional: …
+- Missing and can't be asked (e.g. no data yet) → status `needs_data`.
 
 ## Steps
 A. …

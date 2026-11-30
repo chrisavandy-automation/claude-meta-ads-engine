@@ -52,3 +52,14 @@ Decide with the result that pays (cost per lead, per call, per sale). Use these 
 | Switching what Meta optimises for | Once about 25 of your real result (calls, sales) have been tracked, try optimising for that instead of leads | `optimise-for-the-goal` |
 | Retargeting budget | Small: about 10 a day, rarely more than 20–30 until you spend thousands a month on cold ads | `retargeting` |
 | Retargeting audience | People who visited the site in the last 180 days, minus anyone who already became a lead or customer | `retargeting` |
+
+## 5. Making ads (Part 3)
+| Rule | Starting point | Used by |
+|---|---|---|
+| New ads per round | 5, each with a different angle or hook, so the test tells you something | `idea-sheet` |
+| Hooks per script | 3 different openings for every script; the body and ending stay the same, so you can film once and make 3 ads | `hooks-and-scripts`, `creative-brief` |
+| Video length | Most first tests: 20–60 seconds. Longer is fine if people keep watching (check hold rate in Part 4) | `hooks-and-scripts` |
+| First words of the primary text | Only about the first 125 characters show before "See more": the hook goes there | `hooks-and-scripts`, `ad-check` |
+| Fresh ads | Add new ads every 1–2 weeks while testing; image ads tend to tire faster than videos | `idea-sheet`, `next-iterations` |
+| Competitor ads worth studying | Running 30+ days. Advertisers usually switch off ads that lose money, so a long run is the best public sign that an ad works (not proof) | `competitor-ads` |
+| First ads | Keep production simple (phone, good sound, captions) until a message has won; spend on polish after | `creative-brief` |

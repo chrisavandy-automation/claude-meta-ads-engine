@@ -1,6 +1,18 @@
 {
   "name": "meta-ads-engine",
   "description": "Free Claude skills that walk you through running Meta ads end to end, for any business: numbers, set-up, creative, analysis and scaling.",
-  "version": "0.1.0",
-  "author": { "name": "Chris Vandy" }
+  "version": "0.9.0",
+  "author": {
+    "name": "Chris Vandy"
+  },
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/chrisavandy-automation/claude-meta-ads-engine",
+  "keywords": [
+    "meta ads",
+    "facebook ads",
+    "instagram ads",
+    "advertising",
+    "marketing"
+  ]
 }

@@ -10,6 +10,7 @@ A free pack of Claude skills that walks anyone, in any industry, through running
 - Self-improving tool calls, on the user's side, silently: every skill that calls a tool reads the user's `my-tool-notes.md` first and applies known fixes; every failed call is fixed where possible and written there by Claude, without asking; a fix seen twice becomes an `always` rule (`shared/tool-notes-template.md`). Skills that change the account also end with a run report. Separately, fixes Chris finds in his own runs (`docs/tool-notes.md`) ship to everyone in the skill's "Known tool problems" on his yes. Missing data → `needs_data`, never a guessed number.
 - Users are told to connect the Meta Ads connector; every skill still works without it (screenshots, exports, a click-by-click sheet).
 - Every number lives in `shared/rules-of-thumb.md`, labelled as a starting point to adjust. Edit `shared/` only, then run `scripts/sync-shared.sh` (copies it into each skill's `reference/`).
+- Packaging: `scripts/package.sh` rebuilds the claude.ai zips in `dist/`; run it and `claude plugin validate .` before any release.
 - Workflow: build one part at a time on a `draft/part-<n>` branch, show Chris what each skill does, merge to `main` only on his sign-off.
 - Corrections: park in `docs/next-up.md` → "Parked notes"; fold into the skill on Chris's approval.
 - UK English, plain words. Commit and push after every change.

@@ -15,7 +15,9 @@
 - Part 4 (M `tracking-sheet`, N `kill-or-keep`, O `where-its-breaking`, P `next-iterations`) built on `draft/part-4`, waiting for sign-off. Chris, 30 Nov: kill-or-keep may switch ads off on the user's word or a standing permission in the profile (for routines); get-started asks for customer data (calls, CRM/sales, reviews); H renamed `market-research` (customer voice + competitor ads in one batch); tracking-sheet pulls calls and sales from connected tools.
 - Part 4 signed off and merged, 30 Nov.
 - Part 5 (Q `scale-check`, R `why-not-working`, S `retargeting`, T `optimise-for-the-goal`, U `weekly-readout`) built on `draft/part-5`, waiting for sign-off. Scale-check may raise the scaling budget on the user's word or standing permission (same pattern as switch-off). Rules of thumb section 4 now scales with budget.
-- After Part 5: packaging (plugin test install, claude.ai zips, README final pass), then a full end-to-end run on a real account, then launch.
+- Part 5 signed off and merged, 30 Nov.
+- Packaging on `draft/packaging` (30 Nov): MIT licence, placeholder icon, plugin.json 0.9.0, marketplace description, `scripts/package.sh` → `dist/` (21 skill zips + all-in-one), README rewritten. `claude plugin validate .` passes (only warning: root CLAUDE.md isn't shipped as context, which is intended). Local install tested: 21 skills load; always-on cost ~4.9k tokens (skill descriptions).
+- Next: Chris signs off packaging → merge → full end-to-end run on a real account → make the repo public → launch post (comment-to-get-it).
 
 ## Gotchas
 - Source notes live in Chris's private brain repo (`sources/` folder there). Read them for the method; never copy their wording, names or examples into this repo.

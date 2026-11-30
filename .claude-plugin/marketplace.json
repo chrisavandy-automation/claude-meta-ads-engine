@@ -1,11 +1,17 @@
 {
   "name": "meta-ads-engine",
-  "owner": { "name": "Chris Vandy" },
+  "owner": {
+    "name": "Chris Vandy"
+  },
   "plugins": [
     {
       "name": "meta-ads-engine",
       "source": "./",
-      "description": "Free Claude skills that walk you through running Meta ads end to end, for any business: numbers, set-up, creative, analysis and scaling."
+      "description": "Free Claude skills that walk you through running Meta ads end to end, for any business: numbers, set-up, creative, analysis and scaling.",
+      "version": "0.9.0"
     }
-  ]
+  ],
+  "metadata": {
+    "description": "The Meta Ads Engine: free Claude skills for running Meta (Facebook and Instagram) ads end to end, for any business."
+  }
 }

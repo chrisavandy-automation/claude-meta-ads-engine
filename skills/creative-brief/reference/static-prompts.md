@@ -45,7 +45,7 @@ Photo-realistic, no extra text, no made-up logos, spell every word exactly as gi
 ```
 
 ## With Treg: Claude makes the image
-If Treg's tools are available (Claude Code with the treg plugin signed in):
+Only in Claude Code, and only if Treg's tools are available (the treg plugin installed and signed in). In the Claude app, skip this section entirely and don't suggest installing Treg: hand over the prompts.
 1. Find an image model in Treg's catalog that takes a reference photo and renders text well (search "generate an ad image from a photo"; Gemini Image and GPT Image are the usual picks). Read the price per image.
 2. Before generating, say the cost once for the batch: "That's <n> images at about <price> each from your Treg balance. Go?" Generate only on a yes.
 3. Send the same prompt as above, with the real job photo attached. Save each result to `creative/` named by ad code and size (`FQ12-S01-4x5.png`, `FQ12-S01-9x16.png`).

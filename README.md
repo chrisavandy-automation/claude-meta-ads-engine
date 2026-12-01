@@ -24,7 +24,7 @@ Never run an ad? It starts with what you can afford to pay for a customer and th
    /plugin marketplace add superdesigndev/treg
    /plugin install treg@treg
    ```
-   Then run `/mcp`, pick treg and sign in. New accounts get $1 free; after that, $5–10 of credit covers plenty of ad images. (Treg's connector for the Claude app doesn't include image generation, so in the Claude app you get a prompt to paste into Gemini or ChatGPT instead.) Want AI UGC videos too? Treg's own `make-ugc` skill does presenters and talking-head clips: `/plugin install make-ugc@treg`.
+   Then run `/mcp`, pick treg and sign in. New accounts get $1 free; after that, $5–10 of credit covers plenty of ad images. (Treg's connector for the Claude app doesn't include image generation, so in the Claude app you get a prompt to paste into Gemini or ChatGPT instead.) Want AI UGC videos too? They come in two parts: Treg's own `make-ugc` skill makes the **presenter hook clip** (`/plugin install make-ugc@treg`), and the **rest of the video** (voiceover, job photos, motion cards, captions) is edited by Claude with HyperFrames, in a separate skill coming soon. Both read the scripts this pack writes.
 
 Without either, everything still works: you paste screenshots, and Claude writes you a click-by-click sheet for Ads Manager.
 

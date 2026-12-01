@@ -19,6 +19,14 @@
 - Packaging on `draft/packaging` (30 Nov): MIT licence, placeholder icon, plugin.json 0.9.0, marketplace description, `scripts/package.sh` → `dist/` (21 skill zips + all-in-one), README rewritten. `claude plugin validate .` passes (only warning: root CLAUDE.md isn't shipped as context, which is intended). Local install tested: 21 skills load; always-on cost ~4.9k tokens (skill descriptions).
 - Next: Chris signs off packaging → merge → full end-to-end run on a real account → make the repo public → launch post (comment-to-get-it).
 
+- 1 Dec: going local (Chris). Working through a local ads toolkit (Agency Club, free) section by section. Decided so far:
+  - Ads Manager columns: the connector can't create them. Skills calculate hook rate, hold rate and conversion rate; `tracking-sheet` builds a dashboard; the Ads Manager columns step is optional.
+  - Test budgets drop to £5–6 per ad set per day (testing section, not done yet).
+  - Free pack gets a simple single-business folder layout (profile, research, scripts, creative, reports). The multi-client agency Drive stays Chris's.
+  - Agency Club material that's given away free (format library, funnel template) can be used **with credit**. The no-credit rule is only for the paid course the method came from.
+  - Still open: the funnel. Chris unsure; many users have no CRM. Likely: Meta's own form as the default path, the booking funnel as an optional, separate add-on (linked and credited, not part of the main flow).
+  - Still to do: Section 3 offers (`offer-check`), Section 5 formats, Section 6 testing numbers, Section 7 AI, local positioning pass.
+
 ## Gotchas
 - Source notes live in Chris's private brain repo (`sources/` folder there). Read them for the method; never copy their wording, names or examples into this repo.
 - Shared files: edit `shared/`, then run `scripts/sync-shared.sh`. Never edit a skill's `reference/rules-of-thumb.md` or `reference/profile-template.md` directly.

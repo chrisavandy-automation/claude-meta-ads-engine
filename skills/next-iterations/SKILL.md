@@ -1,6 +1,6 @@
 ---
 name: next-iterations
-description: Plans the next new Meta ads from the results - versions of winners that change one thing (hook, first frame or thumbnail, body, ending, colours, headline, format, or a best-hook-plus-best-body pair) and replacements for ads switched off - sized to the free slots in the test, named from the winner's code, and handed to the script, brief and build skills. Use when someone says "what do I change on my winning ad", "make variations", "iterate on my winner", "replace the losing ads", "my winning ad is getting tired", "new versions of this ad", "what should I test next", or after kill-or-keep and where-its-breaking.
+description: Plans new versions of winning Meta ads (one change each) and replacements for losers. Use when someone says "what do I change on my winning ad", "make variations", "iterate on my winner", "replace the losing ads", "my winning ad is getting tired", "new versions of this ad", "what should I test next", or after kill-or-keep.
 ---
 
 # What do I change on my winners, and what replaces my losers?

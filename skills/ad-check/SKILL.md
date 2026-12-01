@@ -1,6 +1,6 @@
 ---
 name: ad-check
-description: Checks any Meta ad, draft script or image before it runs (or a live ad that's struggling) on three things - will it work (seven checks scored out of 14: stops the scroll, clear who it's for, clear problem, something new, believable, easy next step, easy to take in), is it allowed (Meta's advertising rules), plus heads-ups the user can ignore (fake-review risk, price or page mismatch) - then rewrites the weakest part. Reads live ads through the Meta Ads connector when connected. Use when someone says "check my ad", "is this ad any good", "will this ad work", "will Meta approve this", "my ad got rejected", "review my script", "score my ad", "improve this ad", or after writing scripts.
+description: Scores a Meta ad or script on whether it will work and whether Meta will allow it, then rewrites the weakest part. Use when someone says "check my ad", "is this ad any good", "will this ad work", "will Meta approve this", "my ad got rejected", "review my script", "score my ad", "improve this ad", or after writing scripts.
 ---
 
 # Will this ad work, and is it allowed?

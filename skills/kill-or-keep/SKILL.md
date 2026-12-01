@@ -1,6 +1,6 @@
 ---
 name: kill-or-keep
-description: Decides, ad by ad, which Meta ads to keep, switch off, wait on or mark as tired - judged on the result that pays (cost per lead, call or sale) against the business's target and switch-off line, after a fair amount of spend and time - and counts the winners towards scaling. Reads every ad's results through the Meta Ads connector. Switches the losers off through the connector when the user says so (or under a standing permission in their profile, e.g. for a routine); otherwise lists exactly what to switch off. Use when someone says "which ads should I turn off", "kill or keep", "which ads are working", "should I pause this ad", "analyse my ads", "how are my ads doing", "which ad is winning", or on each review day.
+description: Decides which Meta ads to keep, switch off or wait on, judged on cost per result against target; switches losers off when told to. Use when someone says "which ads should I turn off", "kill or keep", "which ads are working", "should I pause this ad", "analyse my ads", "how are my ads doing", "which ad is winning", or on each review day.
 ---
 
 # Which ads stay on, and which go off?

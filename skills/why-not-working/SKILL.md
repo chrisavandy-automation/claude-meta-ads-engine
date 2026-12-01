@@ -1,6 +1,6 @@
 ---
 name: why-not-working
-description: For when Meta ads aren't hitting target at all. Works down a fixed order - tracking, set-up, the ads, the page, who it reaches, the offer, the follow-up - with evidence from the account and the business's own records, stops at the first thing that's broken, and sends the user to the skill that fixes it. Also checks whether the target is realistic and whether the account is healthy. Use when someone says "my ads aren't working", "nothing is working", "I'm getting no leads", "my cost per lead is too high", "Facebook ads don't work for my business", "I've spent money and got nothing", "why are my ads failing", or when every ad is weak at once.
+description: Finds the first thing to fix when Meta ads aren't hitting target at all (tracking, set-up, ads, page, audience, offer, follow-up). Use when someone says "my ads aren't working", "nothing is working", "I'm getting no leads", "my cost per lead is too high", "Facebook ads don't work for my business", "I've spent money and got nothing", "why are my ads failing", or when every ad is weak at once.
 ---
 
 # Nothing is hitting target. What do I fix first?

@@ -1,6 +1,6 @@
 ---
 name: pixel-and-events
-description: Gets Meta told the truth about what happens after the click. Picks the right events for the business's funnel (Purchase, Lead, Schedule and so on), shows how to install the pixel/dataset on their platform, sets up server-side events (Conversions API) and deduplication, walks through testing every step, and reads event health if the Meta Ads connector is attached. Use when someone says "install the pixel", "set up tracking", "set up conversions", "Conversions API", "CAPI", "my leads aren't showing in Ads Manager", "Meta says 0 results but I got leads", "which event should I optimise for", "test my pixel", "event match quality", or before any campaign launches.
+description: Sets up and tests Meta tracking: pixel, events, Conversions API, for the business's funnel. Use when someone says "install the pixel", "set up tracking", "set up conversions", "Conversions API", "CAPI", "my leads aren't showing in Ads Manager", "Meta says 0 results but I got leads", "which event should I optimise for", "test my pixel", "event match quality", or before any campaign launches.
 ---
 
 # Is Meta being told when someone becomes a lead or a customer?

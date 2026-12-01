@@ -1,6 +1,6 @@
 ---
 name: ready-to-launch
-description: Checks a built but unpublished (or paused) Meta campaign against its build sheet before any money is spent - settings, event, dataset on every ad, budgets, one ad per ad set, locations, special ad category, both ad sizes, links and URL parameters, ad-to-page match, Meta policy, names, columns, payment - and says go, or exactly what to fix. Publishes the campaign only if the user then asks it to. Reads the campaign through the Meta Ads connector if attached. Use when someone says "check my campaign before I launch", "is it ready to go", "can I publish", "publish it", "check my settings", "pre-launch check", "did I set it up right", or after building from a build sheet.
+description: Checks a built Meta campaign before any money is spent, says go or what to fix, and publishes it only when the user asks. Use when someone says "check my campaign before I launch", "is it ready to go", "can I publish", "publish it", "check my settings", "pre-launch check", "did I set it up right", or after a campaign is built.
 ---
 
 # Is what I built safe to switch on?

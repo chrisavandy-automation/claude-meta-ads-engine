@@ -1,6 +1,6 @@
 ---
 name: account-setup
-description: Walks through setting up, or checking, everything Meta needs before an ad can run - personal profile, business portfolio (Business Manager), Facebook page, Instagram, ad account, payment, dataset (pixel), domain and people - in the right order, and gives a pass/fix list. Reads the live account if the Meta Ads connector is attached. Use when someone says "set up my ad account", "set up Business Manager", "business portfolio", "I can't select my pixel", "I can't select my page", "my ad account is restricted", "check my Meta set-up", "give my freelancer access", or is about to run ads for the first time.
+description: Sets up or checks everything Meta needs before an ad can run (business portfolio, page, Instagram, ad account, payment, pixel, domain, access), in order. Use when someone says "set up my ad account", "set up Business Manager", "business portfolio", "I can't select my pixel", "I can't select my page", "my ad account is restricted", "check my Meta set-up", "give my freelancer access", or is about to run ads for the first time.
 ---
 
 # Is my Meta account built properly?

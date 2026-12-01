@@ -1,6 +1,6 @@
 ---
 name: campaign-structure
-description: Lays out a Meta ads test campaign for the business - the objective, the shape (one ad per ad set with its own budget, or a small-budget start where Meta spreads one budget across a few ads), the event to optimise for, locations, audience, placements, special ad category, budget per ad and names that match the tracking sheet - and saves it as a test plan. Use when someone says "how should I set up my campaign", "ABO or CBO", "how many ad sets", "how much per ad", "which objective", "leads or sales objective", "how should I name my ads", "do I need a special ad category", "should I use interests", or has ads ready and wants to launch.
+description: Plans the layout of a Meta ads test campaign: objective, structure, budget per ad, audience, locations and names. Use when someone says "how should I set up my campaign", "ABO or CBO", "how many ad sets", "how much per ad", "which objective", "leads or sales objective", "how should I name my ads", "do I need a special ad category", "should I use interests", or has ads ready and wants to launch.
 ---
 
 # How should the test campaign be laid out?

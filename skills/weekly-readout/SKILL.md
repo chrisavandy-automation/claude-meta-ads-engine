@@ -1,6 +1,6 @@
 ---
 name: weekly-readout
-description: One page a week on the Meta ads - spend, results and cost per result against target, real calls and sales, winners, ads to switch off, tired ads, whether to scale, and the three things to do next - by running tracking-sheet, kill-or-keep, where-its-breaking (on losers only), scale-check and a quick optimise-for-the-goal check in order. Can run on a schedule; acts on its own only where the profile's standing permissions allow, otherwise asks. Use when someone says "weekly readout", "weekly report", "how did my ads do this week", "ads summary", "what should I do with my ads this week", "check my ads", or when a scheduled task runs it.
+description: One page a week on the Meta ads: on target or not, what to switch off or scale, and the three things to do next. Can run on a schedule. Use when someone says "weekly readout", "weekly report", "how did my ads do this week", "ads summary", "what should I do with my ads this week", "check my ads", or when a scheduled task runs it.
 ---
 
 # What happened this week, and what do I do next?

@@ -1,6 +1,6 @@
 ---
 name: scale-check
-description: Decides whether a Meta ads account is ready to spend more (enough steady winners, real results, new ads coming, capacity to handle more) and, if so, plans the scaling: a separate scaling campaign where Meta spreads one budget across the winners, its starting budget, and a raise of about 20% every 2-3 days while costs hold. Builds the scaling campaign as a draft through launch-build, and raises the budget only when the user asks or under a standing permission in their profile. Use when someone says "can I scale", "should I spend more", "increase my budget", "how do I scale my ads", "scaling campaign", "my ads are working, what now", or when kill-or-keep counts enough winners.
+description: Decides whether Meta ads are ready to spend more and plans the scaling campaign and budget raises. Use when someone says "can I scale", "should I spend more", "increase my budget", "how do I scale my ads", "scaling campaign", "my ads are working, what now", or when there are enough winners.
 ---
 
 # Am I ready to spend more, and how fast?

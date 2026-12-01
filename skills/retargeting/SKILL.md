@@ -1,6 +1,6 @@
 ---
 name: retargeting
-description: Plans a Meta retargeting campaign to win back people who visited the site, watched a video, engaged with the page or opened a form but didn't act - the custom audiences to use (and to exclude buyers), the campaign settings, a small budget tied to cold spend, and one ad for each reason people didn't buy, drawn from the business's own objections and reviews. Builds it as a draft through launch-build. Use when someone says "retargeting", "remarketing", "show ads to people who visited my site", "custom audience", "win back visitors", "people who didn't book", "abandoned checkout ads", or once cold ads are running.
+description: Plans a Meta retargeting campaign for people who visited, watched or engaged but didn't act. Use when someone says "retargeting", "remarketing", "show ads to people who visited my site", "custom audience", "win back visitors", "people who didn't book", "abandoned checkout ads", or once cold ads are running.
 ---
 
 # How do I win back people who looked but didn't act?

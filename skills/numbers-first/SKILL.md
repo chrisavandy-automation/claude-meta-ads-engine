@@ -1,6 +1,6 @@
 ---
 name: numbers-first
-description: Works out what a business can afford to pay for a lead, call or sale on Meta ads, working back from what a sale is worth, and sets the switch-off line, the smallest useful test and the daily budget. Saves the numbers to my-ads-profile.md so every other skill judges ads against them. Use when someone says "what should my cost per lead be", "what can I afford per lead", "how much should I spend on Facebook ads", "what's a good CPA", "what ROAS do I need", "set my targets", "how much budget do I need to test", or before judging any ad without a target.
+description: Works out what a business can afford to pay per lead, call or sale on Meta ads, the switch-off line and the test budget. Use when someone says "what should my cost per lead be", "what can I afford per lead", "how much should I spend on Facebook ads", "what's a good CPA", "what ROAS do I need", "set my targets", "how much budget do I need to test", or before judging any ad without a target.
 ---
 
 # What can I afford to pay for a result?

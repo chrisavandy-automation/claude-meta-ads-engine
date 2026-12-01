@@ -1,6 +1,6 @@
 ---
 name: idea-sheet
-description: Plans the next round of Meta ads - as many as the budget can test fairly - by choosing each ad's angle (want, fear, objection, myth, proof), format (talking to camera, voiceover, text on screen, image, carousel and so on) and offer from customers' own words, competitor research and past winners, and keeps the test to one thing at a time. Saves an idea sheet that the script and brief skills build from. Use when someone says "what ads should I make", "ad ideas", "I need new ads", "creative ideas", "plan the next ads", "what angles should I test", "my ads are getting tired", or after competitor research.
+description: Plans the next round of Meta ads (angle, format and offer for each) from customer words, research and past winners. Use when someone says "what ads should I make", "ad ideas", "I need new ads", "creative ideas", "plan the next ads", "what angles should I test", "my ads are getting tired", or after market research.
 ---
 
 # What should my next ads be about?

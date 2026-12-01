@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Sets up the Meta ads engine for a business. Asks a few questions (what you sell, what a sale is worth, what counts as a result, whether you've run ads, budget), asks them to connect Meta Ads plus their customer data (sales calls, CRM and sales, reviews), saves the answers to my-ads-profile.md, and sends you to the right step. Use the first time someone asks for help with Meta, Facebook or Instagram ads ("help me run my Meta ads", "help me with Facebook ads", "I've never run ads", "my ads aren't working", "where do I start", "can you look at my ad account"), when they say "get started with my ads" or run it directly, or when they say "update my ads profile".
+description: Sets up the Meta ads engine: a few questions about the business, connecting Meta and customer data, a saved profile, and where to start. Use the first time someone asks for help with Meta, Facebook or Instagram ads ("help me run my Meta ads", "help me with Facebook ads", "I've never run ads", "my ads aren't working", "where do I start", "can you look at my ad account"), when they say "get started with my ads", or "update my ads profile".
 ---
 
 # Get started

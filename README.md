@@ -80,6 +80,7 @@ Found a problem it can't fix? Open an issue on this repo.
 - `skills/<name>/SKILL.md`: the steps; `skills/<name>/reference/`: what the skill knows
 - `shared/`: the rules of thumb, the profile template and the tool-notes template. Edit here, then run `scripts/sync-shared.sh`
 - `scripts/package.sh`: rebuilds the claude.ai zips in `dist/`
+- `tests/run-triggers.sh <label>`: with the plugin installed, sends 21 everyday requests to Claude and records which skill starts for each (all 21 should match)
 - `docs/plan.md`: the plan · `docs/skill-template.md`: the shape every skill follows · `docs/next-up.md`: handover · `docs/tool-notes.md`: tool problems found while building
 
 MIT licence. Version 0.9.0.

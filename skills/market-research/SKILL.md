@@ -1,6 +1,6 @@
 ---
 name: market-research
-description: One research batch before making ads. Mines the business's own customer data - sales call transcripts, CRM and sales records, reviews (theirs and competitors'), emails and DMs - for wants, fears, objections, myths, proof, buying triggers and words to borrow, plus what actually sells; then researches competitors' ads in the Meta Ad Library (longest-running first) for angles, hooks, formats, offers and gaps. Saves one research file every creative skill draws on. Uses connected tools where they exist, pasted material where not. Use when someone says "research my market", "look at my competitors' ads", "Ad Library", "what are my competitors running", "mine my reviews", "use my sales calls", "what do my customers say", "swipe file", "find ad angles", or before writing new ads.
+description: One research batch before making ads: customers' own words from sales calls, CRM, sales data and reviews, plus competitors' longest-running Meta ads. Use when someone says "research my market", "look at my competitors' ads", "Ad Library", "what are my competitors running", "mine my reviews", "use my sales calls", "what do my customers say", "swipe file", "find ad angles", or before writing new ads.
 ---
 
 # What do my customers say, and what's working in my market?

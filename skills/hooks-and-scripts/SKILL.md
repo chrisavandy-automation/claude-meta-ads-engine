@@ -1,6 +1,6 @@
 ---
 name: hooks-and-scripts
-description: Writes the words for Meta ads - 1–3 hooks per idea (by budget) from twelve kinds of hook, then a script on the right shape (full shape, problem-fix, the thing you tried, proof first, myth-truth, list, customer story, founder's why, offer card), plus the primary text, headline and button for each ad, for video, image or carousel. Builds from the idea sheet and the business's real proof. Use when someone says "write my ad", "write ad scripts", "write hooks", "ad copy", "what should I say in my ad", "primary text", "headline for my ad", "script for a video ad", or after the idea sheet.
+description: Writes Meta ad words: hooks, video scripts, primary text, headlines and buttons, for video, image or carousel. Use when someone says "write my ad", "write ad scripts", "write hooks", "ad copy", "what should I say in my ad", "primary text", "headline for my ad", "script for a video ad", or after the idea sheet.
 ---
 
 # What do I say in the first 3 seconds, and after that?

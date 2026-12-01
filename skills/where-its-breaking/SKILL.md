@@ -1,6 +1,6 @@
 ---
 name: where-its-breaking
-description: Finds the exact step where a Meta ad loses people - seen (CPM), stopped (hook rate), watched (hold rate), clicked (click-through rate), acted on the page (click to result) or became a customer (result to sale) - by comparing each ad with the starting points and with the other ads in the account, then says the one thing to change (hook, body, ending, offer, page or follow-up). Reads the numbers through the Meta Ads connector. Use when someone says "why is this ad not working", "my ad gets clicks but no leads", "my CPM is high", "hook rate", "hold rate", "low CTR", "lots of leads but no sales", "why did my ad stop working", "diagnose my ad", or after kill-or-keep flags losers or tired ads.
+description: Finds the step where a Meta ad loses people (scroll, watch, click, page, sale) and the one thing to change. Use when someone says "why is this ad not working", "my ad gets clicks but no leads", "my CPM is high", "hook rate", "hold rate", "low CTR", "lots of leads but no sales", "why did my ad stop working", "diagnose my ad", or after kill-or-keep flags losers.
 ---
 
 # Is a losing ad failing at the hook, the middle, the click or the page?

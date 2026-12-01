@@ -1,6 +1,6 @@
 ---
 name: launch-build
-description: Turns a Meta ads test plan into a filled build sheet (every setting at campaign, ad set and ad level, names and ad codes, budgets, locations, files in both sizes, links, URL parameters), then, once the user says "build it", builds the whole campaign through the Meta Ads connector as an unpublished draft that can't spend anything. Without the connector it gives the click-by-click path through Ads Manager instead. Doesn't publish (G ready-to-launch does that, only when asked). Use when someone says "build the campaign", "set up the campaign", "build it for me", "create the ads in my account", "walk me through Ads Manager", "what do I click", "build sheet", "what settings do I use", "URL parameters", "UTMs", or has a test plan and is ready to build.
+description: Turns a test plan into a build sheet, then builds the campaign in the Meta ad account as an unpublished draft when the user says "build it" (or gives click-by-click steps). Use when someone says "build the campaign", "set up the campaign", "build it for me", "create the ads in my account", "walk me through Ads Manager", "what do I click", "build sheet", "what settings do I use", "URL parameters", "UTMs", or has a test plan ready.
 ---
 
 # Build the campaign (as a draft)

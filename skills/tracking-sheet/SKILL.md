@@ -1,6 +1,6 @@
 ---
 name: tracking-sheet
-description: Sets up and keeps the business's Meta ads tracking sheet - target v actual for the month (spend, leads, conversations, sales, cost per each, return on ad spend), a daily log with a "what changed today" column, and an ad tracker listing every ad by code with its angle, hook, spend, results and status - pulling Meta's numbers through the Meta Ads connector and asking for the calls and sales Meta can't see. Use when someone says "set up a tracking sheet", "update my numbers", "track my ads", "am I on target", "how are my ads doing this month", "log today's numbers", "ROAS", "are my ads paying", or once a campaign goes live.
+description: Keeps the Meta ads tracking sheet: target v actual, daily log of changes, every ad's results, plus calls and sales Meta can't see. Use when someone says "set up a tracking sheet", "update my numbers", "track my ads", "am I on target", "how are my ads doing this month", "log today's numbers", "ROAS", "are my ads paying", or once a campaign goes live.
 ---
 
 # Am I on target?

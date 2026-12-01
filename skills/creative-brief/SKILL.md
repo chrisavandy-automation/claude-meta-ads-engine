@@ -1,6 +1,6 @@
 ---
 name: creative-brief
-description: Turns checked ad scripts into a brief for whoever makes the ads - the owner filming on a phone, a video editor, a designer or an AI tool - with the hooks and their first frames, the body line by line with what's on screen, end card, on-screen text, captions, music, sizes (9:16 and 4:5), file names that match the ad codes, things to avoid, plus simple filming and editing steps and the rules for AI-made media. Use when someone says "brief my editor", "creative brief", "brief for my designer", "how do I film this ad", "shot list", "what do I send my video editor", "make the ad with AI", or after the ad check.
+description: Turns ad scripts into a brief for whoever makes the ads (owner on a phone, editor, designer or AI tool). Use when someone says "brief my editor", "creative brief", "brief for my designer", "how do I film this ad", "shot list", "what do I send my video editor", "make the ad with AI", or after the ad check.
 ---
 
 # What do I hand to whoever makes the ads?

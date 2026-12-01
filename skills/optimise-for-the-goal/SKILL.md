@@ -1,6 +1,6 @@
 ---
 name: optimise-for-the-goal
-description: Decides when a Meta campaign should stop optimising for leads and start optimising for the result that pays (booked calls, qualified leads, purchases, sales sent back from the CRM) - checking there's enough of that result, that it's tracked reliably and that the campaign is steady - and plans a safe switch: a new draft ad set optimised for the deeper event, run beside the current one, judged on the result that pays. Use when someone says "should I optimise for purchases", "optimise for booked calls", "my leads are low quality", "change the conversion event", "Meta's sending me junk leads", "learning limited", "send sales back to Meta", or when the tracking sheet shows enough deeper results.
+description: Decides when Meta should optimise for booked calls, qualified leads or sales instead of leads, and plans a safe switch. Use when someone says "should I optimise for purchases", "optimise for booked calls", "my leads are low quality", "change the conversion event", "Meta's sending me junk leads", "learning limited", "send sales back to Meta", or when deeper results build up.
 ---
 
 # When should Meta chase sales or calls instead of leads?

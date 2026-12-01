@@ -5,12 +5,12 @@ description: Decides which Meta ads to keep, switch off or wait on, judged on co
 
 # Which ads stay on, and which go off?
 
-Step N of the engine (Part 4, Analyse). Say "Step N.<letter>: <name>" as each step runs.
+Step O of the engine (Part 4, Analyse). Say "Step O.<letter>: <name>" as each step runs.
 
 ## When it runs
 - Review days: every 2–3 days while testing, first decision at day 3–5 (rules of thumb, section 2).
-- After M `tracking-sheet`.
-Next skill: O `where-its-breaking` for losers and tired ads, P `next-iterations` for winners, Q `scale-check` once there are enough winners.
+- After N `tracking-sheet`.
+Next skill: P `where-its-breaking` for losers and tired ads, Q `next-iterations` for winners, R `scale-check` once there are enough winners.
 
 ## Inputs
 Read `my-ads-profile.md` ("My numbers": target and switch-off line) and `ads-tracker.md` first.
@@ -28,9 +28,9 @@ Read `my-ads-profile.md` ("My numbers": target and switch-off line) and `ads-tra
 
 **C. Check the edge cases:** small-budget spread ("Small-budget campaigns"), new account ("A brand-new account").
 
-**D. Count winners** and say what that means ("How many winners").
+**D. Count winners** and say what that means ("How many winners"). Then group results by HOME hook code and recipe: which hooks are winning across ads, which are losing.
 
-**E. Switch off, or list.** Show what should go off and what goes into each empty slot (a version of a winner, a spare idea, or P `next-iterations`). Then:
+**E. Switch off, or list.** Show what should go off and what goes into each empty slot (a version of a winner, a spare idea, or Q `next-iterations`). Then:
 - Profile "Standing permissions" says yes to switching off ads past the switch-off line → switch those off (only those, only that rule), read them back, and report.
 - Otherwise ask: "Shall I switch these <n> off?" On a clear yes, switch them off and read them back. On no, list where each is in Ads Manager.
 - Only ever ads with a `switch off` verdict; never winners, `wait` or `watch` ads, never whole campaigns unless the user names one.
@@ -48,11 +48,12 @@ Read `my-ads-profile.md` ("My numbers": target and switch-off line) and `ads-tra
 2. The verdict table: ad code, spend, results, cost per result, verdict, the rule that decided it.
 3. What was switched off (read back from the account), or the list of what to switch off and where.
 4. The run report if anything was switched off: each call, what it did, anything that failed and why.
-5. Next: O `where-its-breaking` for the losers, P `next-iterations` for the winners.
+5. Next: P `where-its-breaking` for the losers, Q `next-iterations` for the winners.
 
 Statuses: `pass` · `needs_data` (no target, or no results yet).
 
 ## Guardrails
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Switches off only `switch off` verdicts, only on the user's word or their standing permission; never changes budgets, never deletes.
 - Says when an ad hasn't had a fair test, rather than calling it.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

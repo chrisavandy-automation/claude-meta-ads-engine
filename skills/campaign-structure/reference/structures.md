@@ -12,7 +12,7 @@
 |---|---|---|---|
 | They buy on your site | Sales | Website | Purchase |
 | They fill a form on your site (quote, enquiry, sign-up, registration) | Leads | Website | Lead (or CompleteRegistration) |
-| They book on your site | Leads | Website | Lead at first; the booking event once enough bookings come in (T `optimise-for-the-goal`) |
+| They book on your site | Leads | Website | Lead at first; the booking event once enough bookings come in (U `optimise-for-the-goal`) |
 | They fill a form inside Facebook/Instagram (no website) | Leads | Instant forms | Leads; switch on the "higher intent" form type to cut junk |
 | They call you | Leads (or Engagement, depending on the menu) | Calls | Calls |
 | They message you (WhatsApp, Messenger, Instagram DM) | Engagement or Leads | Messaging apps | Conversations or leads |
@@ -22,9 +22,9 @@ Not Awareness, Traffic or Engagement "to get cheap clicks": Meta finds people wh
 ## Pick the shape from the budget
 | Budget | Shape | Why |
 |---|---|---|
-| Enough for at least 3 ads × the daily floor per ad (rules of thumb, section 2) | **Fair test:** one campaign, one ad per ad set, each ad set with its own daily budget | Every ad gets the same chance, so a win means the ad won, not that Meta favoured it early |
+| Enough for at least 2 ads × the daily floor per ad set (about 5–6 a day each, rules of thumb, section 2) | **Fair test:** one campaign, one ad per ad set, each ad set with its own daily budget | Every ad gets the same chance, so a win means the ad won, not that Meta favoured it early |
 | Less than that | **Small-budget start:** one campaign, Meta spreads one budget across 3 ads in one ad set | You can't fund separate budgets; accept that Meta will pick favourites, and judge each ad on what it actually spent |
-| Already have 4–6 proven winners | **Scaling campaign** | Not built here: that's Q `scale-check` |
+| Already have 4–6 proven winners | **Scaling campaign** | Not built here: that's R `scale-check` |
 
 Small-budget start, the catch: one ad can take most of the money in a day. An ad that has spent a fraction of the target cost hasn't been tested yet; say so rather than calling it a loser.
 

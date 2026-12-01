@@ -12,9 +12,16 @@ Last updated: <date>
 - What a sale is worth to me after costs: <amount, or "not sure">
 - Repeat buyers?: <no / yes, roughly <n> times or <amount> over a year>
 
+## My offer (from offer-check)
+- Offer line: <e.g. Free 3D design of your extension, drawings included>
+- Believability: <e.g. fixed price in writing · no salesmen>
+- What happens next: <e.g. answer 4 questions, we text you a time within the hour>
+
 ## What counts as a result
 - The result I want from ads: <sale / lead / booked call / enquiry / sign-up>
 - What happens after someone clicks: <shop page / form / booking page / quiz / call>
+- Lead path: <Meta's own form (default: nothing to build) / my own page or funnel>
+- How fast we reply to a new lead: <minutes / hours / next day>
 - Lead → conversation rate: <% or "not sure">
 - Conversation → sale rate: <% or "not sure">
 
@@ -33,6 +40,8 @@ Last updated: <date>
 - Ad account ID: <act_… or "not sure">
 - Pixel or dataset installed: <yes / no / not sure>
 - Website or landing page: <URL or "none yet">
+- Brand: <colours as hex, font style; logo in brand/>
+- Job photos: <in photos/, one folder per job / none yet>
 - Where leads go: <email / spreadsheet / CRM name>
 
 ## My data sources (what Claude can learn from)

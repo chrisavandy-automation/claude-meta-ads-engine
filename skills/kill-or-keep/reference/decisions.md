@@ -10,7 +10,7 @@ Judge each ad on **the result that pays** (cost per lead, per call, per sale), a
 | Cost per result at or under target, after 3–5 days | **Keep: winner** | It's doing the job |
 | Cost per result above target, but under the switch-off line, with results | **Keep: watch** | Might settle; look again in 2–3 days |
 | Has spent the switch-off line (2× target) with no result at or under target | **Switch off** | Rules of thumb, section 2 |
-| Was a winner, and its last 3–5 days are above target while earlier days were under | **Tired** | Ads wear out; replace it with a new version (P `next-iterations`) |
+| Was a winner, and its last 3–5 days are above target while earlier days were under | **Tired** | Ads wear out; replace it with a new version (Q `next-iterations`) |
 
 ## Small-budget campaigns (Meta spreads one budget)
 Meta often gives most of the money to one ad. Judge each ad on **what it actually spent**: an ad that's spent a fraction of its target cost hasn't been tested, so it's **Wait**, not a loser. If one ad takes nearly everything for a week and the others sit untested, say so: either accept Meta's pick, or test the others in their own ad sets when budget allows.
@@ -19,7 +19,7 @@ Meta often gives most of the money to one ad. Judge each ad on **what it actuall
 Costs often start high and fall over the first week as Meta learns. In the first 5 days, compare ads with each other more than with the target, and don't switch off everything at once.
 
 ## How many winners
-Count the winners. 4–6 steady winners (rules of thumb, section 4) → Q `scale-check`. Fewer → keep testing new ads in the slots the switched-off ads leave.
+Count the winners. 4–6 steady winners (rules of thumb, section 4) → R `scale-check`. Fewer → keep testing new ads in the slots the switched-off ads leave.
 
 ## Switching off
 Only ads with a `switch off` verdict. The engine switches them off through the connector when the user says so, or under a standing permission in their profile (for routines). Otherwise the user does it: Ads Manager → the campaign → the ad set (fair test) or ad (small-budget) → the toggle. Every switch-off is logged in the tracking sheet's "What changed today".

@@ -64,12 +64,12 @@ Same for every ad:
 ## Click by click (without the connector)
 1. **Ads Manager → Create.** Pick the objective from the plan. If asked, choose manual set-up. Name the campaign.
 2. **Campaign level:** special ad category (only if the plan says so), A/B test off, campaign budget on or off as the plan says, bid strategy highest volume. Next.
-3. **Ad set level:** name it; where the result happens; performance goal; pick the dataset and event (a brand-new event can show as "inactive" until it fires for real; that's fine if it passed the test in D `pixel-and-events`); budget (fair test only) and start date; locations, age; automatic audience on; placements automatic. Next.
+3. **Ad set level:** name it; where the result happens; performance goal; pick the dataset and event (a brand-new event can show as "inactive" until it fires for real; that's fine if it passed the test in E `pixel-and-events`); budget (fair test only) and start date; locations, age; automatic audience on; placements automatic. Next.
 4. **Ad level:** name it with its code; pick the page and Instagram account; format (single image or video / carousel); upload the square or 4:5 file, then swap in the 9:16 file for Stories and Reels (look for "edit placements" or the crop options per placement); primary text, headline, button; the link; URL parameters; check website events are ticked with the right dataset. Look at every placement preview.
 5. **More ads (fair test):** duplicate the whole ad set, rename it, swap the ad's files, copy and name. **Re-check the settings on every duplicate**: budgets, events and placements can shift when copied.
-6. **Don't publish yet.** Leave it as a draft and run G `ready-to-launch` first.
+6. **Don't publish yet.** Leave it as a draft and run H `ready-to-launch` first.
 
-## Before Publish (G `ready-to-launch` checks all of these)
+## Before Publish (H `ready-to-launch` checks all of these)
 1. The event was proven firing, once, on the right page
 2. The dataset is connected to this ad account and ticked on every ad
 3. Every ad has both sizes, with key words clear of the covered areas of the 9:16 version
@@ -79,4 +79,4 @@ Same for every ad:
 7. The page after the click says the same thing as the ad (same offer, same price, same area)
 8. URL parameters on every ad
 9. Switch-off line and first review day written down
-10. Columns saved in Ads Manager to show the result, its cost, and the measures in rules of thumb section 3 (N `kill-or-keep` and M `tracking-sheet` use them)
+10. Columns saved in Ads Manager to show the result, its cost, and the measures in rules of thumb section 3 (O `kill-or-keep` and N `tracking-sheet` use them)

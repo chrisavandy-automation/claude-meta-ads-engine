@@ -28,7 +28,7 @@ Examples to look at: <links to ads with the feel you want>
 Files back: <ad code>-A-9x16.mp4, <ad code>-A-4x5.mp4, and the same for B and C
 ```
 
-## Image or carousel brief
+## Image or carousel brief (for a designer; for an image tool use `static-prompts.md`)
 ```
 ## <ad code> · <angle> · <single image | carousel>
 Made by: <owner | designer | AI tool>
@@ -60,4 +60,4 @@ Files back: <ad code>-4x5.jpg, <ad code>-9x16.jpg
 
 ## AI tools
 - Use them for anything: backgrounds, b-roll, voiceovers, AI presenters and UGC-style creators, whole ads. The brief works the same way; put the prompts or the tool's settings where the shot list would go.
-- Note on the brief which assets are AI-made: Meta asks advertisers to declare AI-made or AI-edited media in some regions, and F `launch-build` sets it from this note.
+- Note on the brief which assets are AI-made: Meta asks advertisers to declare AI-made or AI-edited media in some regions, and G `launch-build` sets it from this note.

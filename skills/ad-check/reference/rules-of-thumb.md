@@ -20,11 +20,13 @@ Worked example: a sale is worth 3,000. 10% → 300 per customer. 25% close → 7
 |---|---|---|
 | Ads per test round | As many as the budget can test fairly (section 5). Expect roughly 2 in 5 to work and 1 in 5 to win | `campaign-structure`, `idea-sheet` |
 | Ad sets in a test campaign | One ad per ad set, so each ad gets its own budget and a fair read | `campaign-structure`, `launch-build` |
-| Daily budget per ad set | At least your target cost per lead, and no lower than about 15–20 a day | `campaign-structure` |
-| Too little budget for one ad per ad set | If 3 ads × the daily floor is more than you can spend, run one campaign where Meta spreads the budget across 3 ads, and judge each ad on what it actually spent | `campaign-structure` |
+| Daily budget per ad set | About 5–6 a day per ad set is enough for local ads (raise it on ads that are clearly winning to speed the test up) | `campaign-structure` |
+| Most ad sets in one test | 8. More than that spreads the budget too thin to read | `campaign-structure`, `idea-sheet` |
+| Copy while testing | One core ad text across the test; change the creative, angle or hook first, the copy once you know what's working | `hooks-and-scripts`, `campaign-structure` |
+| Too little budget for one ad per ad set | If 2 ads × the daily floor is more than you can spend, run one campaign where Meta spreads the budget across 3 ads, and judge each ad on what it actually spent | `campaign-structure` |
 | Ad sizes | Every image or video in a square or 4:5 version for feeds and a 9:16 version for Stories and Reels. Keep key words out of the top ~15% and bottom ~35% of the 9:16 version, where buttons and captions cover it | `launch-build`, `ready-to-launch` |
 | How often to look | Every 2–3 days. Don't touch anything in the first 48 hours | `kill-or-keep`, `weekly-readout` |
-| When to judge an ad | After 3–5 days | `kill-or-keep` |
+| When to judge an ad | When it has spent about 2× your target cost per lead (at 5–6 a day that can take a week or more), and never before 3 days. Judge the whole test after about 100–150 spent in total | `kill-or-keep` |
 | Switch-off line | An ad that has spent 2× your target cost per result without getting a result at or under target goes off | `kill-or-keep` |
 | A brand-new account | Costs often start high and fall as Meta learns. Don't kill the whole test on day 1 or 2 | `kill-or-keep` |
 | Iterating a winner | Change one thing at a time (the first 3 seconds, the thumbnail, the headline, the CTA) so you know what moved | `next-iterations` |
@@ -44,7 +46,8 @@ Decide with the result that pays (cost per lead, per call, per sale). Use these 
 ## 4. Scaling (Part 5)
 | Rule | Starting point | Used by |
 |---|---|---|
-| Ready to scale | Ads hitting your target, steady for 3 days in a row, with more ads already in production. How many depends on budget: usually 3–6; on a small budget, 2 steady winners is enough to start | `scale-check` |
+| Ready to scale | About 20–30 leads from the test, and ads hitting your target steady for 3 days in a row, with more ads in production. How many winners depends on budget: usually 4–5; on a small budget, 2 steady winners is enough to start | `scale-check` |
+| How long winners last | Good local ads can run for months. Refresh with versions of the winners (new image, same headline; new headline, same image) rather than starting from scratch | `next-iterations` |
 | How the scaling campaign looks | The winners copied into a separate campaign where Meta spreads one budget across them; the test campaign keeps running beside it | `scale-check` |
 | How fast to raise budget | About 20% every 2–3 days while costs hold. Faster can knock Meta back into learning | `scale-check` |
 | When costs climb while scaling | Stop raising, add fresh winners from the test campaign | `scale-check` |
@@ -58,7 +61,7 @@ Most of these depend on the budget and the offer, so they're worked out per busi
 
 | Rule | How to work it out | Used by |
 |---|---|---|
-| New ads per round | **As many as the budget can test fairly:** daily test budget ÷ the daily budget per ad (section 2), rounded down. Under 2: test 2–3 in one ad set and accept a rougher read (section 2, small-budget start). Big budgets: still no more than you can judge in 3–5 days, usually 5–10 | `idea-sheet` |
+| New ads per round | **As many as the budget can test fairly:** daily test budget ÷ the daily budget per ad set (section 2), rounded down, and no more than 8. Under 2: test 2 in one ad set and accept a rougher read | `idea-sheet` |
 | Hooks per script | **1–3.** 3 when the owner films (one session, three ads) and the budget funds 3+ ads; 1 when the budget only funds a few ads, or each ad is made separately (AI, designer) | `hooks-and-scripts`, `creative-brief` |
 | Video length | **Set by what the offer needs explaining:** a simple, cheap or well-known offer 15–30 seconds; a big-ticket or unfamiliar one can run 60–120 seconds if people keep watching (hold rate, section 3). Retargeting: short | `hooks-and-scripts` |
 | First words of the primary text | Fixed by Meta: only about the first 125 characters show before "See more", so the hook goes there | `hooks-and-scripts`, `ad-check` |

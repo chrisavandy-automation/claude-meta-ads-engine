@@ -2,19 +2,19 @@
 
 ## In flight
 - Part 0 (shared files + A `get-started`) signed off and merged, 30 Nov.
-- Part 1 (B `numbers-first`, C `account-setup`, D `pixel-and-events`) signed off and merged, 30 Nov.
-- Part 2 (E `campaign-structure`, F `launch-build`, G `ready-to-launch`) built on `draft/part-2`, waiting for Chris's sign-off. Added two rows to `shared/rules-of-thumb.md` section 2 (small-budget start, ad sizes).
-- Then Part 3: H `market-research`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`.
+- Part 1 (B `numbers-first`, D `account-setup`, E `pixel-and-events`) signed off and merged, 30 Nov.
+- Part 2 (F `campaign-structure`, G `launch-build`, H `ready-to-launch`) built on `draft/part-2`, waiting for Chris's sign-off. Added two rows to `shared/rules-of-thumb.md` section 2 (small-budget start, ad sizes).
+- Then Part 3: I `market-research`, J `idea-sheet`, K `hooks-and-scripts`, L `ad-check`, M `creative-brief`.
 - Workflow (Chris, 30 Nov): one part at a time; show what each skill does; merge on sign-off. Not waiting for Dmitry's pack.
 
 - Part 2 changes (30 Nov): build as draft through the connector; publish only in G, only on the user's word; connect Meta in get-started; ad codes from the campaign tag; run reports on the skills that change the account; silent self-improving tool notes on the user's side (`shared/tool-notes-template.md` → their `my-tool-notes.md`, Chris 30 Nov: "it should just run in the background"); Chris's own fixes ship in each skill's "Known tool problems". Waiting for sign-off, then a test build on a real account.
 
 - Part 2 signed off and merged, 30 Nov.
-- Part 3 (H `market-research`, I `idea-sheet`, J `hooks-and-scripts`, K `ad-check`, L `creative-brief`) built on `draft/part-3`, waiting for sign-off. Added section 5 (making ads) to `shared/rules-of-thumb.md`. All hooks, script shapes and checklists are our own. Chris, 30 Nov: AI (presenters, UGC) is the user's call, so no rules against it; honesty items are heads-ups, never blockers; Meta's policy still blocks. Part 3 numbers scale with budget and offer (rules of thumb section 5).
+- Part 3 (I `market-research`, J `idea-sheet`, K `hooks-and-scripts`, L `ad-check`, M `creative-brief`) built on `draft/part-3`, waiting for sign-off. Added section 5 (making ads) to `shared/rules-of-thumb.md`. All hooks, script shapes and checklists are our own. Chris, 30 Nov: AI (presenters, UGC) is the user's call, so no rules against it; honesty items are heads-ups, never blockers; Meta's policy still blocks. Part 3 numbers scale with budget and offer (rules of thumb section 5).
 - Part 3 signed off and merged, 30 Nov.
-- Part 4 (M `tracking-sheet`, N `kill-or-keep`, O `where-its-breaking`, P `next-iterations`) built on `draft/part-4`, waiting for sign-off. Chris, 30 Nov: kill-or-keep may switch ads off on the user's word or a standing permission in the profile (for routines); get-started asks for customer data (calls, CRM/sales, reviews); H renamed `market-research` (customer voice + competitor ads in one batch); tracking-sheet pulls calls and sales from connected tools.
+- Part 4 (N `tracking-sheet`, O `kill-or-keep`, P `where-its-breaking`, Q `next-iterations`) built on `draft/part-4`, waiting for sign-off. Chris, 30 Nov: kill-or-keep may switch ads off on the user's word or a standing permission in the profile (for routines); get-started asks for customer data (calls, CRM/sales, reviews); H renamed `market-research` (customer voice + competitor ads in one batch); tracking-sheet pulls calls and sales from connected tools.
 - Part 4 signed off and merged, 30 Nov.
-- Part 5 (Q `scale-check`, R `why-not-working`, S `retargeting`, T `optimise-for-the-goal`, U `weekly-readout`) built on `draft/part-5`, waiting for sign-off. Scale-check may raise the scaling budget on the user's word or standing permission (same pattern as switch-off). Rules of thumb section 4 now scales with budget.
+- Part 5 (R `scale-check`, S `why-not-working`, T `retargeting`, U `optimise-for-the-goal`, V `weekly-readout`) built on `draft/part-5`, waiting for sign-off. Scale-check may raise the scaling budget on the user's word or standing permission (same pattern as switch-off). Rules of thumb section 4 now scales with budget.
 - Part 5 signed off and merged, 30 Nov.
 - Packaging on `draft/packaging` (30 Nov): MIT licence, placeholder icon, plugin.json 0.9.0, marketplace description, `scripts/package.sh` → `dist/` (21 skill zips + all-in-one), README rewritten. `claude plugin validate .` passes (only warning: root CLAUDE.md isn't shipped as context, which is intended). Local install tested: 21 skills load; always-on cost ~4.9k tokens (skill descriptions).
 - Next: Chris signs off packaging → merge → full end-to-end run on a real account → make the repo public → launch post (comment-to-get-it).
@@ -26,6 +26,8 @@
   - Agency Club material that's given away free (format library, funnel template) can be used **with credit**. The no-credit rule is only for the paid course the method came from.
   - Still open: the funnel. Chris unsure; many users have no CRM. Likely: Meta's own form as the default path, the booking funnel as an optional, separate add-on (linked and credited, not part of the main flow).
   - Still to do: Section 3 offers (`offer-check`), Section 5 formats, Section 6 testing numbers, Section 7 AI, local positioning pass.
+
+- 1 Dec: local pass built on `draft/local-pass`: C `offer-check` (letters now A–V, 22 skills), HOME in `hooks-and-scripts` (+ examples linked to the free format library), static image prompts in `creative-brief`, £5–6 per ad set and 20–30 leads before scaling, Meta's lead form as the default path (`reference/lead-path.md`), `my-ads/` folder layout (`shared/folders.md`), brand/photos/reply-speed in `get-started`, dashboard + optional columns in `tracking-sheet`, home-improvement examples. Waiting for sign-off.
 
 ## Gotchas
 - Source notes live in Chris's private brain repo (`sources/` folder there). Read them for the method; never copy their wording, names or examples into this repo.

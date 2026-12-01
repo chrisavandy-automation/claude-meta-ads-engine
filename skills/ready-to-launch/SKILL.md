@@ -5,16 +5,16 @@ description: Checks a built Meta campaign before any money is spent, says go or 
 
 # Is what I built safe to switch on?
 
-Step G of the engine (Part 2, Campaign set-up). Say "Step G.<letter>: <name>" as each step runs.
+Step H of the engine (Part 2, Campaign set-up). Say "Step H.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After F `launch-build` builds the draft (or they build it by hand), before they press Publish.
+- After G `launch-build` builds the draft (or they build it by hand), before they press Publish.
 - Any campaign someone built themselves and wants checked before spending.
-Next skill: N `kill-or-keep` on the first review day (day 3–5). Until then, M `tracking-sheet` to set up the sheet.
+Next skill: O `kill-or-keep` on the first review day (day 3–5). Until then, N `tracking-sheet` to set up the sheet.
 
 ## Inputs
 Read `my-ads-profile.md` and the build sheet first.
-- **No build sheet?** Check against the defaults in F `launch-build`'s `reference/build-sheet.md` instead, and say the check is weaker without one.
+- **No build sheet?** Check against the defaults in G `launch-build`'s `reference/build-sheet.md` instead, and say the check is weaker without one.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Which campaign (name), and is the Meta Ads connector attached?
   2. What result do you want, and what's your target cost for it?
@@ -44,12 +44,13 @@ Read `my-ads-profile.md` and the build sheet first.
 1. One line: "Ready to publish." or "<n> blockers before publishing. First: <fix>."
 2. The 14-check table with each status.
 3. Fix steps for the blockers; the "fix today" list underneath.
-4. When it's a go: the first review date and "Next: M `tracking-sheet` to set up your sheet, then N `kill-or-keep` on <date>."
+4. When it's a go: the first review date and "Next: N `tracking-sheet` to set up your sheet, then O `kill-or-keep` on <date>."
 
 Statuses: `pass` · `fix` · `needs_data`.
 
 ## Guardrails
-- Publishes only when the user asks for it in so many words, after every blocker is clear; never on a guess, a "looks good" or as a next step. Never edits or changes budgets. Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off and only Q `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
+- Publishes only when the user asks for it in so many words, after every blocker is clear; never on a guess, a "looks good" or as a next step. Never edits or changes budgets. Reads the ad account freely. Only G `launch-build` creates (unpublished drafts, after the user's yes); only H `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Policy calls are a best read, not Meta's decision: say so, and that Meta's review has the last word.
 - If it publishes: end with a run report (what was published, its status, anything that failed and why).
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

@@ -5,12 +5,12 @@ description: One research batch before making ads: customers' own words from sal
 
 # What do my customers say, and what's working in my market?
 
-Step H of the engine (Part 3, Creative). Say "Step H.<letter>: <name>" as each step runs.
+Step I of the engine (Part 3, Creative). Say "Step I.<letter>: <name>" as each step runs.
 
 ## When it runs
 - Once, before the first round of ads, as one batch.
 - Again when ideas run dry, a new offer is coming, or a lot of new calls and reviews have come in (it adds to the file rather than starting again).
-Next skill: I `idea-sheet`.
+Next skill: J `idea-sheet`.
 
 ## Inputs
 Read `my-ads-profile.md` first, especially "My data sources".
@@ -31,7 +31,7 @@ Read `my-ads-profile.md` first, especially "My data sources".
 
 **E. Put the two together.** Where customers' words and competitors' ads overlap (what the market says), where competitors say things customers don't care about, and where customers care about something nobody advertises (the gap).
 
-**F. Save** `market-research-<yyyy-mm>.md`: customer voice (by kind, quoted), what sells, competitor ad table, the pattern, and 3–5 angles worth testing, each with its evidence. Update "Current step" and "Next step" in the profile.
+**F. Save** `research/market-research-<yyyy-mm>.md`: customer voice (by kind, quoted), what sells, competitor ad table, the pattern, and 3–5 angles worth testing, each with its evidence. Update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - Customer words beat competitor words beat ours.
@@ -44,11 +44,12 @@ Read `my-ads-profile.md` first, especially "My data sources".
 2. The customer voice, by kind, quoted.
 3. The competitor table and the pattern.
 4. 3–5 angles to test, each with its evidence.
-5. Next: "Next is I `idea-sheet`. Shall I start it?"
+5. Next: "Next is J `idea-sheet`. Shall I start it?"
 
 Statuses: `pass` · `hypothesis` (no customer material, competitors only) · `needs_data` (nothing to research: no material, no competitors found).
 
 ## Guardrails
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Learn from competitors' angles, structure and offers; never copy their wording, images or logos.
 - No customer names or personal details in the research file or ads unless they agreed to be named.
 - Reads connected tools and the Ad Library; changes nothing in them.

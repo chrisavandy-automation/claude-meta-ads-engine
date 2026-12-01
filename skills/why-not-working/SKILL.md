@@ -5,11 +5,11 @@ description: Finds the first thing to fix when Meta ads aren't hitting target at
 
 # Nothing is hitting target. What do I fix first?
 
-Step R of the engine (Part 5, Scale). Say "Step R.<letter>: <name>" as each step runs.
+Step S of the engine (Part 5, Scale). Say "Step S.<letter>: <name>" as each step runs.
 
 ## When it runs
 - An account with poor results across the board (the "results are poor" start in `get-started`).
-- O `where-its-breaking` finds every ad weak at the same step.
+- P `where-its-breaking` finds every ad weak at the same step.
 - Costs climbed while scaling and adding winners didn't help.
 Next skill: whichever skill the first broken check points to.
 
@@ -46,6 +46,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` (if they exist) first.
 Statuses: `pass` (nothing broken: give it more time or more ads) · `fix` · `needs_data`.
 
 ## Guardrails
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Reads the ad account and connected tools; changes nothing here (the fixing skills do that under their own rules).
 - No blaming Meta or the market before checks 1–6 are done.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

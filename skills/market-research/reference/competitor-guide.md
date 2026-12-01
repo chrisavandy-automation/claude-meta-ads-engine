@@ -12,7 +12,8 @@
 | Days running (from the start date) | The best public sign it works: advertisers switch off losers |
 | Number of versions | Many versions of the same ad = they're scaling something that works |
 | Format | Video, single image, carousel |
-| The hook | The first line of the text and the first 3 seconds or headline on the image, word for word |
+| The hook | The first line of the text and the first 3 seconds or headline on the image, word for word, plus its HOME hook code (H1–H11, K `hooks-and-scripts`) |
+| The offer, believability and what happens next | Their free first step, any "why believe it" line, and whether the ad says what happens after the tap (most don't: a gap) |
 | The angle | The one idea it sells on (see below) |
 | The offer | What the next step is (free quote, discount, guide, call) |
 | Proof used | Reviews, numbers, before/after, credentials |
@@ -32,6 +33,8 @@ Name each ad's angle in a few words. Common ones:
 
 ## Reading the pattern
 After 15–30 ads, look for:
+- which HOME hook codes everyone uses, and which nobody does
+- whether anyone names your area, gives a reason to believe the offer, or says what happens next
 - angles **everyone** uses → the market expects them; you'll need a sharper version or a different angle to stand out
 - angles **nobody** uses → a gap worth testing (or a sign it doesn't work; test small)
 - formats that run longest

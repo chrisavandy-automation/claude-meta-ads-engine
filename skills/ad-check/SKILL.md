@@ -5,13 +5,13 @@ description: Scores a Meta ad or script on whether it will work and whether Meta
 
 # Will this ad work, and is it allowed?
 
-Step K of the engine (Part 3, Creative). Say "Step K.<letter>: <name>" as each step runs.
+Step L of the engine (Part 3, Creative). Say "Step L.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After J `hooks-and-scripts`, on every ad in the round.
+- After K `hooks-and-scripts`, on every ad in the round.
 - An ad was rejected by Meta.
-- O `where-its-breaking` points at the ad itself.
-Next skill: L `creative-brief` (new ads), or back to the skill that sent them here.
+- P `where-its-breaking` points at the ad itself.
+Next skill: M `creative-brief` (new ads), or back to the skill that sent them here.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -32,22 +32,23 @@ Read `my-ads-profile.md` first.
 
 **E. Rewrite the weakest part.** The lowest-scoring check (or the first allowed fix), rewritten in their voice. Show before and after. Don't rewrite what already scores 2.
 
-**F. Save** the scores and rewrites into the script file (or `ad-check-<date>.md`). Update "Current step" and "Next step" in the profile.
+**F. Save** the scores and rewrites into the script file (or `scripts/ad-check-<date>.md`). Update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - Allowed comes before score: a 14/14 ad that breaks Meta's rules won't run. Heads-ups are the user's call.
-- 12+ and no fixes → ready. 9–11 → fix the lowest check. Under 9 → back to J `hooks-and-scripts` or I `idea-sheet`.
+- 12+ and no fixes → ready. 9–11 → fix the lowest check. Under 9 → back to K `hooks-and-scripts` or J `idea-sheet`.
 - A policy call is a best read, not Meta's decision; say so.
 
 ## Output
 1. One line per ad: "<code>: <score>/14, allowed: <pass|fix>. <ready | fix: …>" plus any heads-ups
 2. The check table for each ad.
 3. The rewrite (before → after).
-4. Next: "Next is L `creative-brief`. Shall I start?"
+4. Next: "Next is M `creative-brief`. Shall I start?"
 
 Statuses: `pass` (ready) · `fix` · `needs_data` (can't see the image, video or page).
 
 ## Guardrails
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Never help get round Meta's rules; fix the ad so it follows them.
 - Reads the ad account freely; edits nothing.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

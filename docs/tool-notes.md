@@ -9,4 +9,4 @@ Failures and fixes found while building and testing the engine itself (test buil
 - 30 Nov 2026: Chris built and ran campaigns through the Meta Ads connector on a real account (his construction lead business). The connector works.
 
 ## Not yet run end to end
-- The engine's own F `launch-build` → G `ready-to-launch` steps, as written, on a fresh account. First run: log anything that trips here.
+- The engine's own G `launch-build` → H `ready-to-launch` steps, as written, on a fresh account. First run: log anything that trips here.

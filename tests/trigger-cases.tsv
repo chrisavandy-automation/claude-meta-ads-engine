@@ -9,7 +9,7 @@ market-research	Can you look at what ads my competitors are running on Facebook?
 idea-sheet	I need new ad ideas, my current ads are getting tired
 hooks-and-scripts	Write me a script for a 30 second video ad for my physio clinic
 ad-check	Will Meta approve this ad? "Struggling with back pain? Book a free assessment today"
-creative-brief	What do I send my video editor so they can make these ads?
+creative-brief	Make me a static ad image prompt I can paste into Gemini for my roofing offer
 tracking-sheet	Am I on target this month with my Meta ads?
 kill-or-keep	Which of my Facebook ads should I turn off?
 where-its-breaking	My ad gets loads of clicks but no leads, why?
@@ -19,3 +19,4 @@ why-not-working	I've spent £800 on Facebook ads and got nothing
 retargeting	How do I show ads to people who visited my site but didn't book?
 optimise-for-the-goal	Meta keeps sending me junk leads, should I optimise for booked calls instead?
 weekly-readout	Give me a weekly report on how my ads did
+offer-check	What offer should I put in my ads? We just say free quote at the moment

@@ -30,7 +30,8 @@ Fixed format: one-line verdict, the table, the next skill to run.
 Statuses: `pass` · `fix` · `needs_data` · `hypothesis`.
 
 ## Guardrails
-- The account rule (CLAUDE.md): read freely. Only F `launch-build` creates (drafts, after the user's yes); only G `ready-to-launch` publishes (after its checks, when the user asks in so many words). Only N `kill-or-keep` switches ads off and only Q `scale-check` raises the scaling budget (on the user's word or standing permission). Never delete.
+- Files go in `my-ads/` in the folders listed in `reference/folders.md` (copied from `shared/`).
+- The account rule (CLAUDE.md): read freely. Only G `launch-build` creates (drafts, after the user's yes); only H `ready-to-launch` publishes (after its checks, when the user asks in so many words). Only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (on the user's word or standing permission). Never delete.
 - Tool notes (silent): read `my-tool-notes.md` before any tool call and apply `always` fixes; on a failure, fix it if possible and write the row without asking (`reference/tool-notes-template.md`).
 - If the skill changes anything in the account: end with a run report (what each tool call did, skipped or failed, and why).
 - No invented results, reviews or urgency; Meta policy.

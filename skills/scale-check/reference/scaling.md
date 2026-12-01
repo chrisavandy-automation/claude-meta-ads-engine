@@ -25,5 +25,5 @@ The winners' combined daily spend in the test, or a little more. Don't start far
 - Costs climbing: stop raising (don't cut sharply), add fresh winners from the test, look again in 2–3 days.
 - Write every raise in the tracking sheet's "What changed today".
 
-## Example (a meal-prep delivery business)
-Target 12 per order. Test: 3 ads at 15 a day each hit 9–11 per order for 4 days. Scaling campaign starts at 50 a day across the 3 winners. Day 3: 10.40 per order → 60. Day 6: 11.10 → 72. Day 9: 13.20 (above target) → hold, add the newest test winner. Day 12: 11.50 → 86.
+## Example (a landscaping company)
+Target 25 per lead. Test: 6 ad sets at 6 a day for three weeks, 28 leads; 4 ads steady at 17–22 per lead. Scaling campaign starts at 30 a day across the 4 winners. Day 3: 21 per lead → 36. Day 6: 23 → 43. Day 9: 28 (above target) → hold, add the newest test winner. Day 12: 22 → 52.

@@ -13,13 +13,23 @@
 
 **Score out of 14.** 12+ ready · 9–11 fix the lowest-scoring check first · under 9 rethink the angle or hook.
 
+## Part 1b: the HOME checks (local ads)
+| Check | Pass when |
+|---|---|
+| Hook says who + problem | The first line names the area or audience and the problem (HOME H) |
+| Offer early | The locked offer is said by about 5 seconds, or is in the headline or on the image (HOME O) |
+| A reason to believe | At least one true believability line: fixed price in writing, no salesmen, guarantee, real review score |
+| What happens next | The ad (or the form's thank-you screen) says what happens after the tap (HOME E) |
+| Body proves the fix | The body shows what they get and proves it, rather than re-explaining the problem (HOME M) |
+A miss on any of these lowers the score on the matching Part 1 check (2, 3, 5 or 6).
+
 ## Part 2: is it allowed? (pass or fix)
 Meta's advertising rules change; these are the usual reasons ads get rejected or accounts restricted. When unsure, check Meta's current Advertising Standards.
 | Check | Fix if… |
 |---|---|
 | **Personal attributes** | The ad implies it knows something personal about the viewer: health, weight, money troubles, age, religion, sexuality, ethnicity ("Are you diabetic?", "Your debt is…"). Talk about the situation, not the person |
 | **Before-and-after** | Body or health before/after images, or results that imply everyone gets them |
-| **Health, money, jobs** | Promises of cures, guaranteed income, "get rich", or anything needing a special ad category that hasn't been set (E `campaign-structure`) |
+| **Health, money, jobs** | Promises of cures, guaranteed income, "get rich", or anything needing a special ad category that hasn't been set (F `campaign-structure`) |
 | **Guarantees** | Guaranteed results the business doesn't actually offer in writing |
 | **Fake buttons or notices** | Images of play buttons, close buttons, notifications or system messages that aren't real |
 | **Shock or sensational** | Graphic, scary or exaggerated content to grab attention |

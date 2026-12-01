@@ -13,18 +13,18 @@ Changing one thing means that if the new version wins, you know why.
 | Colour, border or layout (images) | Image winners | Same words and picture, a bold border or a different background |
 | A new headline or primary text | The creative wins but clicks lag | Lead with the result, or the offer |
 | The same message in another format | A winning angle | A winning video's message as an image or carousel |
-| A superpair | Two ads each strong at a different step | Best hook + best body (O `where-its-breaking`) |
+| A superpair | Two ads each strong at a different step | Best hook + best body (P `where-its-breaking`) |
 
-Naming: a version keeps the winner's code and adds a letter: `FQ12-V01` → `FQ12-V01b`, `FQ12-V01c` (E `campaign-structure`, "Naming").
+Naming: a version keeps the winner's code and adds a letter: `FQ12-V01` → `FQ12-V01b`, `FQ12-V01c` (F `campaign-structure`, "Naming").
 
 ## Replacements for losers
 - Don't revive a loser: ads that died rarely come back.
 - First choice: a version of a winner (above).
 - Second: a spare from the idea sheet, ideally the next-best angle kind that hasn't been tried.
-- Third: a new idea round (I `idea-sheet`), when the spares are used up or every angle so far has lost.
+- Third: a new idea round (J `idea-sheet`), when the spares are used up or every angle so far has lost.
 
 ## How many, how often
 As many new ads as there are free slots in the test, so the budget per ad stays fair (rules of thumb, section 5). Add them on a review day, not in between, and log them in "What changed today".
 
 ## Where they go
-New ads are built by F `launch-build` into the **test** campaign, as new ad sets (fair test) or new ads in the existing ad set (small-budget). Winners only move to a scaling campaign through Q `scale-check`.
+New ads are built by G `launch-build` into the **test** campaign, as new ad sets (fair test) or new ads in the existing ad set (small-budget). Winners only move to a scaling campaign through R `scale-check`.

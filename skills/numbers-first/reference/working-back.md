@@ -29,11 +29,13 @@ Not sure of costs? Use the price and say the target will be on the generous side
 - Online shops think in ROAS (sales ÷ ad spend). Break-even ROAS = 1 ÷ margin. A 40% margin needs at least 2.5× just to break even. Show both: target cost per sale and the ROAS it implies.
 
 ## Worked examples (different industries on purpose)
-**Online course, sold on a call.** Sale 2,000, almost no delivery cost. They're happy to spend 20% → 400 per customer. Close 25% → 100 per call. Booking 30% → 30 per lead. Switch-off line: 60 spent on an ad with no lead at or under 30. Leads per sale: 1 ÷ (0.30 × 0.25) ≈ 13. Smallest useful test ≈ 13 × 30 = 390.
+**Roofer (repairs and replacements).** Average job 4,500, keeps about 1,500 after materials and labour. 10% of what's left → 150 per job. Quotes won 35% → 52 per survey. Enquiry → survey 60% → about 31 per lead. Switch-off line: 62 spent on an ad with no lead at or under 31. Leads per job ≈ 5. Smallest useful test ≈ 5 × 31 = 155.
+
+**Extension builder.** Job 45,000, keeps 9,000 after materials and labour. 5% of what's left → 450 per job (big jobs, so a smaller share still buys plenty). Quotes won 20% → 90 per design visit. Enquiry → visit 40% → 36 per enquiry. Switch-off line: 72. Leads per job ≈ 13. Smallest useful test ≈ 470.
 
 **Kitchen fitter.** Job 12,000, keeps 3,000 after materials and labour. 10% of what's left → 300 per job. Quotes won 30% → 90 per home visit. Enquiry → visit 50% → 45 per enquiry. Switch-off line: 90. Leads per job ≈ 7. Smallest useful test ≈ 315.
 
-**Skincare shop.** Order 45, margin 60% → 27 left. Break-even ROAS 1.7×. Aiming for 15 per purchase (a 3× ROAS). The result is the purchase, so the switch-off line is 30 spent with no purchase at or under 15. Smallest useful test: enough for about 10 purchases, 150, to see a pattern.
+**Driveway cleaning (small jobs).** Job 249, keeps 160. 15% of what's left → 24 per job. Quote → booked 60% (people mostly book on the spot). Enquiry → quote 70% → about 10 per lead. Switch-off line: 20. Leads per job ≈ 2.4. Smallest useful test ≈ 25, so the test is limited by the 5–6 a day per ad set, not by the maths.
 
 ## The budget check
 Daily test budget = ads in the test × daily budget per ad set (rules of thumb, section 2).

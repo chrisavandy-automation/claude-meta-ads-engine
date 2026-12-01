@@ -5,12 +5,12 @@ description: Finds the step where a Meta ad loses people (scroll, watch, click, 
 
 # Is a losing ad failing at the hook, the middle, the click or the page?
 
-Step O of the engine (Part 4, Analyse). Say "Step O.<letter>: <name>" as each step runs.
+Step P of the engine (Part 4, Analyse). Say "Step P.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After N `kill-or-keep`, for ads switched off, watched or tired.
+- After O `kill-or-keep`, for ads switched off, watched or tired.
 - Any time an ad or the whole account is underperforming and they want to know why.
-Next skill: P `next-iterations` (ad-level fixes), K `ad-check` (rewrite), D `pixel-and-events` (numbers don't add up), or R `why-not-working` (every ad weak at once).
+Next skill: Q `next-iterations` (ad-level fixes), L `ad-check` (rewrite), E `pixel-and-events` (numbers don't add up), or S `why-not-working` (every ad weak at once).
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` first.
@@ -39,18 +39,19 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 - Compare with the account's own ads first, the starting points second.
 - The earliest broken step is the one to fix; fixing a later step won't help if people never get there.
 - Under ~1,000 impressions: `hypothesis`, not a verdict.
-- Every ad broken at the same step → it's not the ads; send to R `why-not-working`.
-- Results Meta reports far below real enquiries (or above) → tracking first (D `pixel-and-events`).
+- Every ad broken at the same step → it's not the ads; send to S `why-not-working`.
+- Results Meta reports far below real enquiries (or above) → tracking first (E `pixel-and-events`).
 
 ## Output
 1. One line per ad: "<code>: breaks at <step> (<measure> <value> v <account average>). Change: <one thing>."
 2. The table of rates per ad, with the break marked.
 3. The pattern in one or two lines, and any superpair.
-4. Next: P `next-iterations` with the changes.
+4. Next: Q `next-iterations` with the changes.
 
 Statuses: `pass` · `hypothesis` (too little data) · `needs_data`.
 
 ## Guardrails
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Reads the ad account freely; changes nothing.
 - Says what it can't see (sales, the follow-up) rather than guessing.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

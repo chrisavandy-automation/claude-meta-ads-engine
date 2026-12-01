@@ -5,13 +5,13 @@ description: Plans the layout of a Meta ads test campaign: objective, structure,
 
 # How should the test campaign be laid out?
 
-Step E of the engine (Part 2, Campaign set-up). Say "Step E.<letter>: <name>" as each step runs.
+Step F of the engine (Part 2, Campaign set-up). Say "Step F.<letter>: <name>" as each step runs.
 
 ## When it runs
-- New to ads, after D `pixel-and-events`.
+- New to ads, after E `pixel-and-events`.
 - Ads are made (Part 3) and about to go live.
 - Starting a fresh test round on an account that's already running.
-Next skill: F `launch-build`.
+Next skill: G `launch-build`.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -23,7 +23,9 @@ Read `my-ads-profile.md` first.
 - Optional: the Meta Ads connector, to see existing campaigns and avoid clashing with them.
 
 ## Steps
-**A. Objective and event.** Match their funnel to a row in "Pick the objective from the funnel" (`reference/structures.md`). Check the event was proven in D `pixel-and-events`; if not, stop and send them back (an unproven event means Meta learns from nothing).
+**A. Lead path.** Meta's own form or their own page (`reference/lead-path.md`). Default to Meta's form unless they already have a page that converts; write the choice to the profile.
+
+**A2. Objective and event.** Match the lead path to a row in "Pick the objective from the funnel" (`reference/structures.md`). Website path: check the event was proven in E `pixel-and-events`; if not, stop and send them back. Meta's form: plan the form (`reference/lead-path.md`, "Setting up the form well") and how the leads will reach them.
 
 **B. Shape.** Daily budget ÷ the per-ad floor (rules of thumb, section 2) = how many ads it can fund fairly. 3 or more → fair test. Fewer → small-budget start. Write the reason in one line.
 
@@ -35,7 +37,7 @@ Read `my-ads-profile.md` first.
 
 **F. Names.** Pick the campaign tag, then build the campaign, ad set and ad names and every ad code from it, using "Naming". The same codes go in the tracking sheet.
 
-**G. Save the plan.** Save `test-plan-<yyyy-mm>.md` (or show it, if files can't be saved) with everything above plus the switch-off line and the first review day (day 3–5). Update "Current step" and "Next step" in the profile.
+**G. Save the plan.** Save `campaigns/test-plan-<yyyy-mm>.md` (or show it, if files can't be saved) with everything above plus the switch-off line and the first review day (day 3–5). Update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - Objective follows where the result happens, never "cheapest clicks".
@@ -47,12 +49,13 @@ Read `my-ads-profile.md` first.
 ## Output
 1. One line: "<Objective> campaign, <shape>, <n> ads at <budget> a day, optimising for <event>."
 2. The test plan: campaign, ad sets (name, location, budget, ad code), settings, switch-off line, review day.
-3. Next: "Next is F `launch-build`, the click-by-click sheet. Shall I start it?"
+3. Next: "Next is G `launch-build`, the click-by-click sheet. Shall I start it?"
 
 Statuses: `pass` (plan ready) · `fix` (event not proven, or fewer than 3 ads) · `needs_data` (no target or budget).
 
 ## Guardrails
-- This plans; building is F `launch-build`. Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off and only Q `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
+- This plans; building is G `launch-build`. Reads the ad account freely. Only G `launch-build` creates (unpublished drafts, after the user's yes); only H `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Starting points, not laws: say that the per-ad budget and the 5-ad round are where to start, and their results will move them.
 - Special ad categories are Meta's rule, not a suggestion; when in doubt, check Meta's current list with them.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

@@ -5,12 +5,12 @@ description: Plans the next round of Meta ads (angle, format and offer for each)
 
 # What should my next ads be about?
 
-Step I of the engine (Part 3, Creative). Say "Step I.<letter>: <name>" as each step runs.
+Step J of the engine (Part 3, Creative). Say "Step J.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After H `market-research`, or straight away if they know their market.
-- Every new test round, including when P `next-iterations` asks for replacements.
-Next skill: J `hooks-and-scripts`.
+- After I `market-research`, or straight away if they know their market.
+- Every new test round, including when Q `next-iterations` asks for replacements.
+Next skill: K `hooks-and-scripts`.
 
 ## Inputs
 Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer voice + competitor ads) and any past results.
@@ -18,7 +18,7 @@ Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer
   1. What do you sell, to whom, and what's the next step you want people to take?
   2. What do customers say they love, and what nearly stopped them buying?
   3. What can you film or photograph (you on camera, the work, the product, nothing)?
-- No research file? Run H `market-research` first; customer words are what this sheet is built from.
+- No research file? Run I `market-research` first; customer words are what this sheet is built from.
 
 ## Steps
 **A. Gather angles.** From the sources in order (`reference/idea-grid.md`, "Where angles come from"). Write each as a kind + one line. Quote customer words where you have them.
@@ -29,9 +29,9 @@ Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer
 
 **D. Fit the formats to what they can make.** Only formats they can actually produce this week. No one on camera → text on screen, voiceover, images.
 
-**E. One offer.** The same next step for every ad in the round, so the angles are compared fairly.
+**E. One offer.** The locked offer from the profile (C `offer-check`) for every ad in the round, so the hooks and formats are compared fairly. No offer yet → run C `offer-check` first.
 
-**F. Save.** `idea-sheet-round-<n>.md`, with spares listed for next round. Update "Current step" and "Next step" in the profile.
+**F. Save.** `scripts/idea-sheet-round-<n>.md`, with spares listed for next round. Update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - Customer words beat clever words.
@@ -41,9 +41,10 @@ Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer
 ## Output
 1. One line: "Round <n>: <n> ads (what <budget>/day can test fairly), testing <angles|formats> with <offer>."
 2. The idea sheet (one row per ad + spares).
-3. Next: "Next is J `hooks-and-scripts`, to write these. Shall I start?"
+3. Next: "Next is K `hooks-and-scripts`, to write these. Shall I start?"
 
 Statuses: `pass` · `needs_data` (no idea what customers want or object to; ask for reviews or a call note).
 
 ## Guardrails
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Ideas only: nothing is published or created.

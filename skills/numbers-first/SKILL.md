@@ -11,7 +11,7 @@ Step B of the engine (Part 1, Foundations). Say "Step B.<letter>: <name>" as eac
 - After `get-started` for anyone new to ads.
 - Any time a skill in Part 4 or 5 needs a target and the profile has none.
 - When prices, margins or conversion rates change ("my close rate went up, redo my numbers").
-Next skill: C `account-setup` (new to ads) or back to whichever skill sent them here.
+Next skill: C `offer-check` (new to ads) or back to whichever skill sent them here.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -38,7 +38,7 @@ Read `my-ads-profile.md` first.
 **G. Save.** Write into "My numbers" in `my-ads-profile.md`: target cost per result, switch-off line, the rates used and where each came from, daily test budget. Update "Current step" and "Next step".
 
 ## Decision rules
-- Judge ads on the deepest result that happens often enough to count: usually the lead. A sale or call only if they'd get several a week (see T `optimise-for-the-goal`).
+- Judge ads on the deepest result that happens often enough to count: usually the lead. A sale or call only if they'd get several a week (see U `optimise-for-the-goal`).
 - Never let the target cost per customer go above what's left after costs (that loses money on every sale).
 - Starting-point rates are replaced as soon as real ones exist; say so in the output.
 - If the target is so high the budget buys under 5 results a month, say the test can't be read in a month and offer options; don't pretend.
@@ -47,12 +47,13 @@ Read `my-ads-profile.md` first.
 1. One line: "Aim for <target> per <result>. Switch an ad off once it has spent <line> without hitting that."
 2. The chain as a short table (each step, the number, and where the number came from).
 3. The budget: daily test budget, monthly, and whether it fits.
-4. Next: "Next is C `account-setup`. Shall I start it?" (or back to the skill that sent them).
+4. Next: "Next is C `offer-check`. Shall I start it?" (or back to the skill that sent them).
 
 Statuses: `pass` (targets set) · `hypothesis` (targets set on starting-point rates; will tighten once results come in) · `needs_data` (no idea what a sale is worth; can't set a target).
 
 ## Guardrails
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - These are targets, not promises. Say once that real results will move them, and that Part 4 updates them.
 - Never invent a rate or a price. If the user doesn't know, use the labelled starting point.
-- Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off and only Q `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
+- Reads the ad account freely. Only G `launch-build` creates (unpublished drafts, after the user's yes); only H `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

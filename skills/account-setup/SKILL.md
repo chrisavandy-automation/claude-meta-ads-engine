@@ -5,14 +5,14 @@ description: Sets up or checks everything Meta needs before an ad can run (busin
 
 # Is my Meta account built properly?
 
-Step C of the engine (Part 1, Foundations). Say "Step C.<letter>: <name>" as each step runs.
+Step D of the engine (Part 1, Foundations). Say "Step D.<letter>: <name>" as each step runs.
 
 ## When it runs
 - New to ads, after B `numbers-first`.
 - Anything on launch day refuses to connect (pixel, page, Instagram, payment).
 - An ad account is restricted.
 - Giving someone else access.
-Next skill: D `pixel-and-events`.
+Next skill: E `pixel-and-events`.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -40,14 +40,15 @@ Read `my-ads-profile.md` first.
 - Currency or time zone wrong and the account has never spent: suggest a new ad account in the same portfolio now, before it has history.
 
 ## Output
-1. One line: "<n> of 9 done. Next fix: <piece>." or "All set. Next is D `pixel-and-events`."
+1. One line: "<n> of 9 done. Next fix: <piece>." or "All set. Next is E `pixel-and-events`."
 2. The checklist table: piece, status, what's wrong (if anything).
 3. Steps for the one current fix.
 
 Statuses: `pass` · `fix` · `needs_data`.
 
 ## Guardrails
-- Never creates, changes, assigns or deletes anything in their set-up; they click. Reads the ad account freely. Only F `launch-build` creates (unpublished drafts, after the user's yes); only G `ready-to-launch` publishes (when the user asks); only N `kill-or-keep` switches ads off and only Q `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
+- Never creates, changes, assigns or deletes anything in their set-up; they click. Reads the ad account freely. Only G `launch-build` creates (unpublished drafts, after the user's yes); only H `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Never ask for passwords or login codes, and never suggest sharing a login. Access goes through the business portfolio.
 - Menus move: if a step doesn't match their screen, say so and help them find it, don't insist.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

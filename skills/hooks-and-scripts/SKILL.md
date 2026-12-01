@@ -1,53 +1,58 @@
 ---
 name: hooks-and-scripts
-description: Writes Meta ad words: hooks, video scripts, primary text, headlines and buttons, for video, image or carousel. Use when someone says "write my ad", "write ad scripts", "write hooks", "ad copy", "what should I say in my ad", "primary text", "headline for my ad", "script for a video ad", or after the idea sheet.
+description: Writes Meta ad words with HOME (Hook, Offer, Make it real, Easy yes): hooks, video scripts, static ad words, primary text, headlines and buttons. Use when someone says "write my ad", "write ad scripts", "write hooks", "ad copy", "what should I say in my ad", "primary text", "headline for my ad", "script for a video ad", or after the idea sheet.
 ---
 
 # What do I say in the first 3 seconds, and after that?
 
-Step J of the engine (Part 3, Creative). Say "Step J.<letter>: <name>" as each step runs.
+Step K of the engine (Part 3, Creative). Say "Step K.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After I `idea-sheet`.
+- After J `idea-sheet`.
 - Any time someone needs ad words written or rewritten.
-Next skill: K `ad-check`.
+Next skill: L `ad-check`.
 
 ## Inputs
-Read `my-ads-profile.md` and the latest `idea-sheet-round-*.md` first.
-- **No idea sheet?** Ask for the angle and format of each ad they want, or run I `idea-sheet` quickly.
+Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-round-*.md` first.
+- **No offer locked?** Run C `offer-check` first; HOME needs one fixed offer.
+- **No idea sheet?** Ask for the angle and format of each ad, or run J `idea-sheet` quickly.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
-  1. What do you sell, to whom, and what's the next step?
-  2. What proof do you have (reviews, numbers, results, credentials)?
+  1. What do you sell, where, and what's the first step you offer?
+  2. What proof do you have (reviews, numbers, finished jobs, years, guarantee)?
   3. How do you talk: formal, friendly, blunt? Any words you'd never use?
 
 ## Steps
-**A. Read the idea sheet** and the proof available.
+**A. Read the idea sheet**, the offer and the proof available.
 
-**B. Pick a shape** for each ad (`reference/script-shapes.md`), matched to its angle.
+**B. Pick a recipe** for each ad from `reference/home.md` ("The 10 recipes"): R1–R5 for video, R6–R10 for statics, matched to its angle.
 
-**C. Write the hooks** for each ad (`reference/hooks.md`): 1–3, by the rule in rules of thumb section 5; when more than one, each a different kind, each saying who it's for or what they get.
+**C. Write the hooks** (HOME H): 1–3 per ad by the rule in rules of thumb section 5, each a different hook code, each ticking who + problem (and often the offer).
 
-**D. Write the body and next step** in the shape, in the business's voice, with [visual notes] for video. Fit the length to the format (rules of thumb, section 5).
+**D. Write the body** (HOME M) as the recipe's chain, in the business's voice, with [what's on screen] notes. The offer (O) by about 5 seconds.
 
-**E. Write the ad text:** primary text (hook in the first ~125 characters), headline, button, for each ad.
+**E. Write the close** (HOME E): what to tap, what happens next, one risk-reversal line, the end card.
 
-**F. Self-check** each against the writing rules and the hook rules (no personal-attribute questions, numbers from the user). Fix before showing.
+**F. Write the ad text:** primary text (hook in the first ~125 characters), headline, button.
 
-**G. Save.** `scripts-round-<n>.md`, one block per ad in the "What the script file looks like" format, with the ad codes from the test plan if one exists. Update "Current step" and "Next step" in the profile.
+**G. Self-check** against the hook rules and the writing rules (no personal-attribute questions, numbers from the user). Point to one or two matching real ads in `reference/examples.md` for inspiration.
+
+**H. Save** `scripts/scripts-round-<n>.md` in the format in `reference/script-file.md`, each ad tagged with its code, hook code and recipe. Update "Current step" and "Next step" in the profile.
 
 ## Decision rules
-- Hooks per script and video length come from their budget and offer (rules of thumb, section 5), not a fixed number.
-- Note where each number or claim came from, so a comment asking "where's that from?" can be answered.
-- The same next step across the round.
-- Their voice over ours: if they gave sample words, match them.
+- The offer stays fixed across the round; the hooks are what's tested.
+- Same body across an ad's hooks, so the test reads clean.
+- Hooks per script and video length come from their budget and offer (rules of thumb, section 5).
+- Note where each number or claim came from.
+- Their voice over ours.
 
 ## Output
-1. One line: "<n> scripts written, <n> hooks. Next: check them."
+1. One line: "<n> scripts, <n> hooks, recipes <list>. Next: check them."
 2. The script file.
-3. Next: "Next is K `ad-check`. Shall I run it on all of them?"
+3. Next: "Next is L `ad-check`. Shall I run it on all of them?"
 
-Statuses: `pass` · `needs_data` (no offer or no idea what they sell).
+Statuses: `pass` · `needs_data` (no offer, or no idea what they sell).
 
 ## Guardrails
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Claude doesn't make up numbers, prices or results it hasn't been given: it uses the user's, or leaves a [blank] to fill.
 - Nothing is published or created.

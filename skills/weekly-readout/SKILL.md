@@ -5,7 +5,7 @@ description: One page a week on the Meta ads: on target or not, what to switch o
 
 # What happened this week, and what do I do next?
 
-Step U of the engine (Readout). Say "Step U.<letter>: <name>" as each step runs.
+Step V of the engine (Readout). Say "Step V.<letter>: <name>" as each step runs.
 
 ## When it runs
 - Once a week, by hand or on a schedule the user sets up.
@@ -26,7 +26,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 
 **D. Write the page** ("The page"), or the two-line "nothing to report" version.
 
-**E. Save** `readouts/<yyyy-mm-dd>.md` and update the profile's "Current step" and "Next step".
+**E. Save** `reports/readouts/<yyyy-mm-dd>.md` and update the profile's "Current step" and "Next step".
 
 ## Decision rules
 - One page; detail stays in the tracking sheet.
@@ -41,6 +41,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 Statuses: `pass` · `needs_data` (no target or no account access).
 
 ## Guardrails
+- Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Acts only within the standing permissions in the profile; everything else is a recommendation.
 - Never creates, publishes, deletes or changes anything except under those permissions.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

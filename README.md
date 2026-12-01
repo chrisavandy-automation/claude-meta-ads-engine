@@ -19,6 +19,13 @@ Never run an ad? It starts with what you can afford to pay for a customer and th
 1. **Your Meta ad account.** In Claude: Settings → Connectors → add **Meta Ads**, and sign in with the Facebook profile that manages your ad account. Claude can then read your numbers and build campaigns for you as drafts.
 2. **Your customer data, whatever you have:** your sales call recorder, your CRM or shop, and wherever your reviews live. Your customers' own words write better ads than anyone, and your sales data shows which ads actually make money. No connector for something? Paste the best 10–20 when Claude asks.
 
+3. **Optional: Treg, so Claude can make your ad images (and AI videos) right in the chat.** [Treg](https://github.com/superdesigndev/treg) gives Claude pay-per-use image and video tools with no extra subscriptions. In Claude Code:
+   ```
+   /plugin marketplace add superdesigndev/treg
+   /plugin install treg@treg
+   ```
+   Then run `/mcp`, pick treg and sign in. New accounts get $1 free; after that, $5–10 of credit covers plenty of ad images. (Treg's connector for the Claude app doesn't include image generation, so in the Claude app you get a prompt to paste into Gemini or ChatGPT instead.) Want AI UGC videos too? Treg's own `make-ugc` skill does presenters and talking-head clips: `/plugin install make-ugc@treg`.
+
 Without either, everything still works: you paste screenshots, and Claude writes you a click-by-click sheet for Ads Manager.
 
 ## Then just ask

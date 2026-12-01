@@ -44,6 +44,14 @@ Keep every word inside the middle 70% of the image.
 Photo-realistic, no extra text, no made-up logos, spell every word exactly as given.
 ```
 
+## With Treg: Claude makes the image
+If Treg's tools are available (Claude Code with the treg plugin signed in):
+1. Find an image model in Treg's catalog that takes a reference photo and renders text well (search "generate an ad image from a photo"; Gemini Image and GPT Image are the usual picks). Read the price per image.
+2. Before generating, say the cost once for the batch: "That's <n> images at about <price> each from your Treg balance. Go?" Generate only on a yes.
+3. Send the same prompt as above, with the real job photo attached. Save each result to `creative/` named by ad code and size (`FQ12-S01-4x5.png`, `FQ12-S01-9x16.png`).
+4. Run the check below on each image; re-run with "fix only <the problem>" if needed (that's another small charge: say so).
+Out of balance or no Treg: hand over the prompts instead.
+
 ## Check the result
 Image tools still misspell and invent. Before using it: every word spelled right, no extra text, no fake logos or badges, the house looks like a house in their area, nothing promised that the business doesn't offer. Re-run with "fix only <the problem>" rather than starting again.
 

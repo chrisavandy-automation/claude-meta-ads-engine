@@ -24,7 +24,7 @@ Read `my-ads-profile.md` and the latest `scripts-round-*.md` first.
 **A. Who's making it.** Statics → the image prompt (`reference/static-prompts.md`). Video → the video brief (`reference/brief-template.md`); owner filming → add "Filming on a phone" and "Editing". Read `brand/` and `photos/` (and the profile's brand line) for colours, logo and real job photos.
 
 **B. Fill one brief per ad** from the script.
-- **Static:** ask "real photo or generated?", pick the photo from `photos/` or describe the scene, then fill the prompt for the static recipe (R6–R10), one per size (4:5 and 9:16), with the worked example as the model.
+- **Static:** ask "real photo or generated?", pick the photo from `photos/` or describe the scene, then fill the prompt for the static recipe (R6–R10), one per size (4:5 and 9:16), with the worked example as the model. If Treg is connected, offer to make the images in the chat ("With Treg" in `reference/static-prompts.md`): say the cost first, generate on a yes.
 - **Video:** hooks with first frames, the body line by line with what's on screen, end card, on-screen text, captions, music, sizes, file names from the ad codes. Point to the matching format in the free Ad Format Library by Agency Club for the look.
 
 **C. Real or AI.** Ask how each asset will be made (filmed, photographed, designed, or AI: images, video, presenters, UGC-style creators) and write it on the brief. Note the AI-made ones so Meta's AI disclosure can be set at build time.
@@ -53,3 +53,4 @@ Statuses: `pass` · `needs_data` (no scripts, or nothing that can be filmed or s
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Nothing is published or created in the ad account.
 - The user decides how the ads are made, AI included.
+- Treg generations spend the user's balance: say the cost before each batch and generate only on a yes.

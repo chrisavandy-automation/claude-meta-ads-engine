@@ -37,6 +37,7 @@ Last updated: <date>
 
 ## Set-up
 - Meta Ads connector connected: <yes / no / can't (reason)>
+- Treg connected (makes ad images in the chat): <yes / no>
 - Ad account ID: <act_… or "not sure">
 - Pixel or dataset installed: <yes / no / not sure>
 - Website or landing page: <URL or "none yet">

@@ -5,14 +5,14 @@ description: Sets up or checks everything Meta needs before an ad can run (busin
 
 # Is my Meta account built properly?
 
-Step D of the engine (Part 1, Foundations). Say "Step D.<letter>: <name>" as each step runs.
+Step I of the engine (Part 3, Campaign set-up). Say "Step I.<letter>: <name>" as each step runs.
 
 ## When it runs
 - New to ads, after B `numbers-first`.
 - Anything on launch day refuses to connect (pixel, page, Instagram, payment).
 - An ad account is restricted.
 - Giving someone else access.
-Next skill: E `pixel-and-events`.
+Next skill: J `pixel-and-events`.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -40,7 +40,7 @@ Read `my-ads-profile.md` first.
 - Currency or time zone wrong and the account has never spent: suggest a new ad account in the same portfolio now, before it has history.
 
 ## Output
-1. One line: "<n> of 9 done. Next fix: <piece>." or "All set. Next is E `pixel-and-events`."
+1. One line: "<n> of 9 done. Next fix: <piece>." or "All set. Next is J `pixel-and-events`."
 2. The checklist table: piece, status, what's wrong (if anything).
 3. Steps for the one current fix.
 

@@ -10,7 +10,7 @@ Step Q of the engine (Part 4, Analyse). Say "Step Q.<letter>: <name>" as each st
 ## When it runs
 - After O `kill-or-keep` and P `where-its-breaking`, on a review day.
 - A winner is tiring.
-Next skill: H `hooks-and-scripts` (new words) → J `creative-brief` → L `launch-build` (into the test campaign).
+Next skill: F `hooks-and-scripts` (new words) → H `creative-brief` → L `launch-build` (into the test campaign).
 
 ## Inputs
 Read `my-ads-profile.md`, `ads-tracker.md` and the latest idea sheet first.
@@ -29,7 +29,7 @@ Read `my-ads-profile.md`, `ads-tracker.md` and the latest idea sheet first.
 
 **D. Name each** from its parent's code (`FQ12-V01b`) or a new code for new ideas.
 
-**E. Hand over.** A short list of what to make: for each, the parent ad, the one change, and what's reused. Words to write → H `hooks-and-scripts`; making it → J `creative-brief`; putting it live → L `launch-build`.
+**E. Hand over.** A short list of what to make: for each, the parent ad, the one change, and what's reused. Words to write → F `hooks-and-scripts`; making it → H `creative-brief`; putting it live → L `launch-build`.
 
 **F. Save** the plan to `ads-tracker.md` (new rows, status `planned`) and update "Current step" and "Next step" in the profile.
 
@@ -42,7 +42,7 @@ Read `my-ads-profile.md`, `ads-tracker.md` and the latest idea sheet first.
 ## Output
 1. One line: "<n> new ads planned: <n> versions of winners, <n> replacements."
 2. The list: code, parent, the one change, what's reused, who makes it.
-3. Next: "Next is H `hooks-and-scripts` for the new words (or J `creative-brief` if only visuals change)."
+3. Next: "Next is F `hooks-and-scripts` for the new words (or H `creative-brief` if only visuals change)."
 
 Statuses: `pass` · `needs_data` (no winners or losers yet: wait for O `kill-or-keep`).
 

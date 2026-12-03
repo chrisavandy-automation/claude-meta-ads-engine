@@ -30,6 +30,6 @@ Pick one or two that are true for the business: **fixed price in writing** · **
 - **Say it early:** the offer appears by about 5 seconds into a video, and in the headline or on the image of a static.
 - **One offer per test round**, so the ads are compared on their hooks, not their offers.
 - **Values only if you can prove them:** "worth £350" only if that's what it normally costs.
-- **Urgency only if it's true.** A false deadline is a heads-up from I `ad-check`; most good local ads use none.
+- **Urgency only if it's true.** A false deadline is a heads-up from G `ad-check`; most good local ads use none.
 - **Say what happens next:** "Answer 4 questions, we'll text you a time." Most local ads never say it; saying it lifts results.
 - **Check it pays:** the first step must fit the numbers from B `numbers-first` (a free design that costs £200 of your time is fine on a £30,000 job, not on a £300 one).

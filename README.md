@@ -64,9 +64,9 @@ Whenever Claude builds, publishes, switches off or changes a budget, it ends wit
 | Part | Skills |
 |---|---|
 | Start | `get-started`: your profile, your data, where to begin |
-| 1. Foundations | `numbers-first` · `offer-check` · `account-setup` · `pixel-and-events` |
+| 1. Foundations | `numbers-first` · `offer-check` |
 | 2. Creative | `market-research` · `idea-sheet` · `hooks-and-scripts` · `ad-check` · `creative-brief` |
-| 3. Campaign set-up | `campaign-structure` · `launch-build` · `ready-to-launch` |
+| 3. Campaign set-up | `account-setup` · `pixel-and-events` · `campaign-structure` · `launch-build` · `ready-to-launch` |
 | 4. Analyse | `tracking-sheet` · `kill-or-keep` · `where-its-breaking` · `next-iterations` |
 | 5. Scale | `scale-check` · `why-not-working` · `retargeting` · `optimise-for-the-goal` |
 | Every week | `weekly-readout`: one page on your week, and the three things to do next |
@@ -88,7 +88,7 @@ Found a problem it can't fix? Open an issue on this repo.
 | Everything lives in `my-ads/` | `brand/`, `photos/`, `research/`, `scripts/`, `creative/`, `campaigns/`, `reports/` |
 | `my-ads-profile.md` | Your business, targets, offer, data sources, standing permissions and where you are |
 | `reports/ads-tracker.md` + dashboard | Target v actual, a daily log of changes, every ad you've run with its HOME hook, and a one-page dashboard |
-| `market-research-<month>.md` | Your customers' words and what competitors run |
+| `market-research-<month>.md` | The 6C research: your customers' words, what competitors run, forums and creators, 10 angles and the wedge |
 | `my-tool-notes.md` | Tool problems Claude has fixed on your account |
 | Plans, scripts, briefs, build sheets, readouts | One file per job, so nothing lives only in a chat |
 
@@ -99,4 +99,4 @@ Found a problem it can't fix? Open an issue on this repo.
 - `tests/run-triggers.sh <label>`: with the plugin installed, sends 22 everyday requests to Claude and records which skill starts for each (all 21 should match)
 - `docs/plan.md`: the plan · `docs/skill-template.md`: the shape every skill follows · `docs/next-up.md`: handover · `docs/tool-notes.md`: tool problems found while building
 
-MIT licence. Version 0.11.0.
+MIT licence. Version 0.12.0.

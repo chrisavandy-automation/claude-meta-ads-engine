@@ -7,13 +7,13 @@
 | A | `get-started` | Start | Where am I, and where should I begin? |
 | B | `numbers-first` | 1 Foundations | What can I afford to pay for a lead, and when do I switch an ad off? |
 | C | `offer-check` | 1 Foundations | What's the first step my ads ask for, and is it strong enough? |
-| D | `account-setup` | 1 Foundations | Is my Meta account built properly, in the right order? |
-| E | `pixel-and-events` | 1 Foundations | Is Meta being told when someone becomes a lead or a customer? |
-| F | `market-research` | 2 Creative | What do my customers say, and which ads in my market have run longest? (one batch) |
-| G | `idea-sheet` | 2 Creative | What should my next ads be about, and how many can I afford to test? |
-| H | `hooks-and-scripts` | 2 Creative | What do I say in the first 3 seconds, and after that? |
-| I | `ad-check` | 2 Creative | Will this ad work, and is it allowed? |
-| J | `creative-brief` | 2 Creative | What do I hand to whoever films, designs or generates it? |
+| D | `market-research` | 2 Creative | What do my customers say, what do they buy on, and which ads in my market have run longest? (the 6C research, one batch) |
+| E | `idea-sheet` | 2 Creative | What should my next ads be about, which hook and offer, and how many can I afford to test? |
+| F | `hooks-and-scripts` | 2 Creative | What do I say in the first 3 seconds, and after that? |
+| G | `ad-check` | 2 Creative | Will this ad work, and is it allowed? |
+| H | `creative-brief` | 2 Creative | What do I hand to whoever films, designs or generates it? |
+| I | `account-setup` | 3 Set-up | Is my Meta account built properly, in the right order? |
+| J | `pixel-and-events` | 3 Set-up | Is Meta being told when someone becomes a lead or a customer? |
 | K | `campaign-structure` | 3 Set-up | How should the test campaign be laid out, and how much goes on each ad? |
 | L | `launch-build` | 3 Set-up | What exactly do I click and type in Ads Manager? |
 | M | `ready-to-launch` | 3 Set-up | Is what I built safe to switch on? |
@@ -30,12 +30,12 @@
 ## Where to start
 | You are… | Start at | Then |
 |---|---|---|
-| Never run ads | B `numbers-first` | C → D → E (foundations), then Part 2 (F → J) to make the ads, then Part 3 (K → L → M) to launch |
+| Never run ads | B `numbers-first` | C (foundations), then Part 2 (D → H) to make the ads, then Part 3 (I → J → K → L → M) to set up and launch. A brand-new ad account can take days to verify, so start I `account-setup` early, alongside Part 2 |
 | Running ads, results are poor | S `why-not-working` | It sends you to the part that's broken |
 | Running ads, they work, you want more | V `weekly-readout` | R `scale-check` |
 | Just want to understand your account | V `weekly-readout` | Whatever it flags |
-| Need new ads made | F `market-research` (C `offer-check` first if there's no offer yet) | G → H → I → J, then K → L → M to launch |
-| Ads made, about to launch | K `campaign-structure` | L → M |
+| Need new ads made | D `market-research` (C `offer-check` first if there's no offer yet) | E → F → G → H, then I → M to set up and launch |
+| Ads made, about to launch | I `account-setup` (K `campaign-structure` if the account and pixel are done) | J → K → L → M |
 
 Anyone who hasn't done B `numbers-first` gets sent there before Parts 4 and 5, because "is this ad winning?" has no answer without a target.
 

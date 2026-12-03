@@ -22,7 +22,7 @@ Audiences need enough people to run: under about 1,000 people, Meta may not deli
 - Watch frequency: above about 3 a week, refresh the ads (rules of thumb, section 3).
 
 ## The ads: one for each reason people didn't act
-People who looked and didn't buy had a reason. Each retargeting ad answers one. Pull the reasons from F `market-research` (objections, fears, questions).
+People who looked and didn't buy had a reason. Each retargeting ad answers one. Pull the reasons from D `market-research` (objections, fears, questions).
 | Reason | Ad that answers it |
 |---|---|
 | "Is it any good?" | Proof: reviews, results, before/after, numbers |

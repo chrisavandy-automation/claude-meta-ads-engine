@@ -9,9 +9,9 @@ Step C of the engine (Part 1, Foundations). Say "Step C.<letter>: <name>" as eac
 
 ## When it runs
 - New to ads, after B `numbers-first`.
-- Before any new round of ads (G `idea-sheet` holds this offer fixed).
+- Before any new round of ads (E `idea-sheet` holds this offer fixed).
 - S `why-not-working` finds the offer is the problem.
-Next skill: D `account-setup` (new to ads), or back to the skill that sent them here.
+Next skill: D `market-research` (new to ads), or back to the skill that sent them here. A brand-new ad account can take days to verify: if there isn't one yet, start I `account-setup` now too.
 
 ## Inputs
 Read `my-ads-profile.md` and the latest `market-research-*.md` (competitor offers, customer objections) if they exist.
@@ -44,7 +44,7 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` (competitor offer
 1. One line: "Your offer: <offer line>. Believable because: <line>. What happens next: <line>."
 2. The five-part score for the old offer and the new one.
 3. The three options with what each costs, and why the chosen one won.
-4. Next: "Next is D `account-setup` (or G `idea-sheet` if your account's ready)."
+4. Next: "Next is D `market-research` (or E `idea-sheet` if the research is done). No ad account yet? Start I `account-setup` alongside, as it can take days."
 
 Statuses: `pass` · `fix` (current offer missing parts) · `needs_data` (don't know what they can give).
 

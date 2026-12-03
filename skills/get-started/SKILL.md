@@ -45,11 +45,12 @@ Once connected: list the ad accounts they can see and let them pick one; note wh
 **C2. Connect your customer data.** In one message, ask them to connect (Settings → Connectors) or point to whatever they have of these, and say why in one line: "Your customers' own words write better ads than anyone, and your sales data tells us which ads actually make money."
 - **Sales calls:** a call recorder or meeting tool with transcripts, or a folder of transcripts or notes
 - **Leads and sales:** their CRM, booking tool, shop or payments (whichever records who bought)
+- **Your best past marketing:** ads, posts or flyers that did well, and the website page most leads come from
 - **Reviews:** where their reviews live (Google, Trustpilot, their site, Facebook), connected or pasted
 - **Anything else in customers' words:** emails, DMs, survey answers, common questions
 - **Brand and photos:** "Got a logo, brand colours and photos of your work? Drop them in `my-ads/brand/` and `my-ads/photos/` (one folder per job), or tell me where they are. Nothing yet is fine."
 - **Optional, and only when running in Claude Code** (never offer it in the Claude app, where Treg can't make images): **Treg** for making ad images in the chat: "Want me to make your static ad images for you? Install Treg (two lines, `/plugin marketplace add superdesigndev/treg` then `/plugin install treg@treg`, then `/mcp` to sign in). $1 free to start; a few dollars covers plenty of images. Skip it and I'll give you prompts to paste into Gemini or ChatGPT."
-Whatever Claude has no connector for, a paste or export of the best 10–20 is plenty. Note in the profile's "My data sources" what's connected, what's pasted, what's missing. None at all is fine: F `market-research` works from competitors and their answers alone.
+Whatever Claude has no connector for, a paste or export of the best 10–20 is plenty. Note in the profile's "My data sources" what's connected, what's pasted, what's missing. None at all is fine: D `market-research` works from competitors and their answers alone.
 
 **D. Make the folder and write the profile.** Create `my-ads/` with the folders in `reference/folders.md`. Fill `reference/profile-template.md` with their answers (lead path defaults to Meta's own form; brand colours and font go in the profile). Write "not sure" rather than guess, and leave "My numbers" empty (`numbers-first` fills it).
 - In Claude Code or any app that can save files: save it as `my-ads/my-ads-profile.md`.

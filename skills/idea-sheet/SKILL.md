@@ -5,12 +5,12 @@ description: Plans the next round of Meta ads (angle, format and offer for each)
 
 # What should my next ads be about?
 
-Step G of the engine (Part 2, Creative). Say "Step G.<letter>: <name>" as each step runs.
+Step E of the engine (Part 2, Creative). Say "Step E.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After F `market-research`, or straight away if they know their market.
+- After D `market-research`, or straight away if they know their market.
 - Every new test round, including when Q `next-iterations` asks for replacements.
-Next skill: H `hooks-and-scripts`.
+Next skill: F `hooks-and-scripts`.
 
 ## Inputs
 Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer voice + competitor ads) and any past results.
@@ -18,18 +18,20 @@ Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer
   1. What do you sell, to whom, and what's the next step you want people to take?
   2. What do customers say they love, and what nearly stopped them buying?
   3. What can you film or photograph (you on camera, the work, the product, nothing)?
-- No research file? Run F `market-research` first; customer words are what this sheet is built from.
+- No research file? Run D `market-research` first; customer words are what this sheet is built from.
 
 ## Steps
 **A. Gather angles.** From the sources in order (`reference/idea-grid.md`, "Where angles come from"). Write each as a kind + one line. Quote customer words where you have them.
 
 **B. Pick the test.** Decide what this round tests ("One thing at a time"). First round, or no winners yet: test angles. A winning angle exists: test formats or new hooks on it.
 
-**C. How many ads.** Work out the number from their budget (rules of thumb, section 5, "New ads per round"); say the sum in one line. Then fill one row per ad: angle, format, hook idea, the proof it uses, where the idea came from. Cover different kinds of angle in an angle test.
+**C. How many ads.** Work out the number from their budget (rules of thumb, section 5, "New ads per round"); say the sum in one line. Then fill one row per ad: angle, hook type and hook idea, recipe, format, the proof it uses, where the idea came from. Cover different kinds of angle in an angle test.
+
+**C2. Pick the hook (HOME H).** For each ad, the hook type (H1–H11) and the recipe (R1–R10) that fits its angle and format (`reference/idea-grid.md`, "HOME H"). In an angle test, vary the angle and keep hook types comparable; in a hook test, keep the angle and vary the hook type.
 
 **D. Fit the formats to what they can make.** Only formats they can actually produce this week. No one on camera → text on screen, voiceover, images.
 
-**E. One offer.** The locked offer from the profile (C `offer-check`) for every ad in the round, so the hooks and formats are compared fairly. No offer yet → run C `offer-check` first.
+**E. One offer (HOME O).** The locked offer from the profile (C `offer-check`) for every ad in the round, word for word, plus the true believability lines, so the hooks and formats are compared fairly. No offer yet → run C `offer-check` first.
 
 **F. Save.** `scripts/idea-sheet-round-<n>.md`, with spares listed for next round. Update "Current step" and "Next step" in the profile.
 
@@ -39,9 +41,9 @@ Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer
 - Proof makes ads work: note the proof each ad uses.
 
 ## Output
-1. One line: "Round <n>: <n> ads (what <budget>/day can test fairly), testing <angles|formats> with <offer>."
+1. One line: "Round <n>: <n> ads (what <budget>/day can test fairly), testing <angles|formats|hooks> with <offer>; hook types <list>."
 2. The idea sheet (one row per ad + spares).
-3. Next: "Next is H `hooks-and-scripts`, to write these. Shall I start?"
+3. Next: "Next is F `hooks-and-scripts`, to write these. Shall I start?"
 
 Statuses: `pass` · `needs_data` (no idea what customers want or object to; ask for reviews or a call note).
 

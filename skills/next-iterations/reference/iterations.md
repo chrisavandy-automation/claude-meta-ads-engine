@@ -21,7 +21,7 @@ Naming: a version keeps the winner's code and adds a letter: `FQ12-V01` → `FQ1
 - Don't revive a loser: ads that died rarely come back.
 - First choice: a version of a winner (above).
 - Second: a spare from the idea sheet, ideally the next-best angle kind that hasn't been tried.
-- Third: a new idea round (G `idea-sheet`), when the spares are used up or every angle so far has lost.
+- Third: a new idea round (E `idea-sheet`), when the spares are used up or every angle so far has lost.
 
 ## How many, how often
 As many new ads as there are free slots in the test, so the budget per ad stays fair (rules of thumb, section 5). Add them on a review day, not in between, and log them in "What changed today".

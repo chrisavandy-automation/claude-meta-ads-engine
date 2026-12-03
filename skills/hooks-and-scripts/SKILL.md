@@ -5,28 +5,28 @@ description: Writes Meta ad words with HOME (Hook, Offer, Make it real, Easy yes
 
 # What do I say in the first 3 seconds, and after that?
 
-Step H of the engine (Part 2, Creative). Say "Step H.<letter>: <name>" as each step runs.
+Step F of the engine (Part 2, Creative). Say "Step F.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After G `idea-sheet`.
+- After E `idea-sheet`.
 - Any time someone needs ad words written or rewritten.
-Next skill: I `ad-check`.
+Next skill: G `ad-check`.
 
 ## Inputs
-Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-round-*.md` first.
+Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-round-*.md` first (it holds each ad's hook type, recipe and the offer).
 - **No offer locked?** Run C `offer-check` first; HOME needs one fixed offer.
-- **No idea sheet?** Ask for the angle and format of each ad, or run G `idea-sheet` quickly.
+- **No idea sheet?** Ask for the angle and format of each ad, or run E `idea-sheet` quickly.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, where, and what's the first step you offer?
   2. What proof do you have (reviews, numbers, finished jobs, years, guarantee)?
   3. How do you talk: formal, friendly, blunt? Any words you'd never use?
 
 ## Steps
-**A. Read the idea sheet**, the offer and the proof available.
+**A. Read the idea sheet**: each ad's hook type and recipe, the offer and the proof available. The idea sheet made HOME's decisions (H: hook type, O: offer); this skill writes the words.
 
-**B. Pick a recipe** for each ad from `reference/home.md` ("The 10 recipes"): R1–R5 for video, R6–R10 for statics, matched to its angle.
+**B. Check the recipe** each ad was given (`reference/home.md`, "The 10 recipes"). No hook type or recipe on the sheet: pick one here and say so.
 
-**C. Write the hooks** (HOME H): 1–3 per ad by the rule in rules of thumb section 5, each a different hook code, each ticking who + problem (and often the offer).
+**C. Write the hook lines** (HOME H): 1–3 per ad by the rule in rules of thumb section 5, in the hook type the idea sheet chose (extra hooks may try a second type), each ticking who + problem (and often the offer).
 
 **D. Write the body** (HOME M) as the recipe's chain, in the business's voice, with [what's on screen] notes. The offer (O) by about 5 seconds.
 
@@ -48,7 +48,7 @@ Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-roun
 ## Output
 1. One line: "<n> scripts, <n> hooks, recipes <list>. Next: check them."
 2. The script file.
-3. Next: "Next is I `ad-check`. Shall I run it on all of them?"
+3. Next: "Next is G `ad-check`. Shall I run it on all of them?"
 
 Statuses: `pass` · `needs_data` (no offer, or no idea what they sell).
 

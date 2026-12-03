@@ -64,7 +64,7 @@ Same for every ad:
 ## Click by click (without the connector)
 1. **Ads Manager → Create.** Pick the objective from the plan. If asked, choose manual set-up. Name the campaign.
 2. **Campaign level:** special ad category (only if the plan says so), A/B test off, campaign budget on or off as the plan says, bid strategy highest volume. Next.
-3. **Ad set level:** name it; where the result happens; performance goal; pick the dataset and event (a brand-new event can show as "inactive" until it fires for real; that's fine if it passed the test in E `pixel-and-events`); budget (fair test only) and start date; locations, age; automatic audience on; placements automatic. Next.
+3. **Ad set level:** name it; where the result happens; performance goal; pick the dataset and event (a brand-new event can show as "inactive" until it fires for real; that's fine if it passed the test in J `pixel-and-events`); budget (fair test only) and start date; locations, age; automatic audience on; placements automatic. Next.
 4. **Ad level:** name it with its code; pick the page and Instagram account; format (single image or video / carousel); upload the square or 4:5 file, then swap in the 9:16 file for Stories and Reels (look for "edit placements" or the crop options per placement); primary text, headline, button; the link; URL parameters; check website events are ticked with the right dataset. Look at every placement preview.
 5. **More ads (fair test):** duplicate the whole ad set, rename it, swap the ad's files, copy and name. **Re-check the settings on every duplicate**: budgets, events and placements can shift when copied.
 6. **Don't publish yet.** Leave it as a draft and run M `ready-to-launch` first.

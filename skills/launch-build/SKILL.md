@@ -19,7 +19,7 @@ Read `my-ads-profile.md` and the latest `campaigns/test-plan-<yyyy-mm>.md` first
   1. The page and Instagram account the ads run under
   2. The dataset ID and the event
   3. The link each ad sends people to
-- Also needed: the ad files in both sizes, the words for each ad (or "write them" → H `hooks-and-scripts`), the button for each ad.
+- Also needed: the ad files in both sizes, the words for each ad (or "write them" → F `hooks-and-scripts`), the button for each ad.
 - The Meta Ads connector. Not connected? Ask them to connect it (Settings → Connectors → Meta Ads). If they can't, the build is by hand from the sheet (step G).
 
 ## Steps

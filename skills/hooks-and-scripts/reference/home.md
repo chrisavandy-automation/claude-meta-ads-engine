@@ -30,7 +30,7 @@ Who it's for + the problem, and often the offer. On video, the hook is one uncut
 **Hint at the ending.** On video, one early line sets up what's coming and hints at the payoff ("By the end you'll know exactly what your extension costs"), so people stay to see it. Not yet proven on ads: test it like any hook.
 
 **What runs most:** on video, H1 (call them out) is the most widely used, then H2 and H4. On statics, H3 (result) and H5 (offer) lead, and H4 works across the most businesses.
-**Never:** a hook that implies you know something personal about the viewer (money troubles, health); Meta rejects it (I `ad-check`).
+**Never:** a hook that implies you know something personal about the viewer (money troubles, health); Meta rejects it (G `ad-check`).
 
 ## O: Offer
 The locked first step from C `offer-check`: what they get, said **by about 5 seconds** on video and in the headline or an offer bar on a static, plus one or two believability lines. Value only if provable; urgency only if true.

@@ -46,7 +46,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` (if it exists) first.
 - The sheet's sales and money in come from the user's records, not Meta's estimates; say when they're missing.
 - "On target" means cost per result at or under target, from the profile.
 - Month to date compares with the target pro rata (day 10 of 30 = a third of the month's target).
-- If Meta's lead count and the user's real lead count differ by more than a few, flag it: that's a tracking question for E `pixel-and-events`.
+- If Meta's lead count and the user's real lead count differ by more than a few, flag it: that's a tracking question for J `pixel-and-events`.
 
 ## Output
 1. One line: "<Month> so far: <spend> spent, <n> results at <cost> each (target <target>). <On|ahead of|behind> target."

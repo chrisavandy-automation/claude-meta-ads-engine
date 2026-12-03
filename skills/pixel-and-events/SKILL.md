@@ -5,10 +5,10 @@ description: Sets up and tests Meta tracking: pixel, events, Conversions API, fo
 
 # Is Meta being told when someone becomes a lead or a customer?
 
-Step E of the engine (Part 1, Foundations). Say "Step E.<letter>: <name>" as each step runs.
+Step J of the engine (Part 3, Campaign set-up). Say "Step J.<letter>: <name>" as each step runs.
 
 ## When it runs
-- New to ads, after D `account-setup`.
+- New to ads, after I `account-setup`.
 - Before any campaign launches (M `ready-to-launch` sends people back here if tracking fails).
 - Results in Ads Manager don't match real leads or sales.
 - S `why-not-working` suspects tracking.

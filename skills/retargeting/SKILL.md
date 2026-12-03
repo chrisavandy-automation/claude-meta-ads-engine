@@ -27,7 +27,7 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` first.
 
 **C. Campaign.** Settings from "The campaign", budget from rules of thumb section 4.
 
-**D. Ads.** One per reason people didn't act ("The ads"), using objections, reviews and proof from the research file. 3–6 ads. Hand the words to H `hooks-and-scripts` or write short ones here, then J `creative-brief` if they need making.
+**D. Ads.** One per reason people didn't act ("The ads"), using objections, reviews and proof from the research file. 3–6 ads. Hand the words to F `hooks-and-scripts` or write short ones here, then H `creative-brief` if they need making.
 
 **E. Plan and hand over.** Save `campaigns/retargeting-plan.md` (audiences, campaign, budget, ads). L `launch-build` builds the audiences and campaign as a draft, after the user's yes.
 

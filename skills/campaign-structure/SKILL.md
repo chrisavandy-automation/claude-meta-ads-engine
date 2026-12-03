@@ -8,7 +8,7 @@ description: Plans the layout of a Meta ads test campaign: objective, structure,
 Step K of the engine (Part 3, Campaign set-up). Say "Step K.<letter>: <name>" as each step runs.
 
 ## When it runs
-- New to ads, after E `pixel-and-events`.
+- New to ads, after J `pixel-and-events`.
 - Ads are made (Part 2) and about to go live.
 - Starting a fresh test round on an account that's already running.
 Next skill: L `launch-build`.
@@ -25,7 +25,7 @@ Read `my-ads-profile.md` first.
 ## Steps
 **A. Lead path.** Meta's own form or their own page (`reference/lead-path.md`). Default to Meta's form unless they already have a page that converts; write the choice to the profile.
 
-**A2. Objective and event.** Match the lead path to a row in "Pick the objective from the funnel" (`reference/structures.md`). Website path: check the event was proven in E `pixel-and-events`; if not, stop and send them back. Meta's form: plan the form (`reference/lead-path.md`, "Setting up the form well") and how the leads will reach them.
+**A2. Objective and event.** Match the lead path to a row in "Pick the objective from the funnel" (`reference/structures.md`). Website path: check the event was proven in J `pixel-and-events`; if not, stop and send them back. Meta's form: plan the form (`reference/lead-path.md`, "Setting up the form well") and how the leads will reach them.
 
 **B. Shape.** Daily budget ÷ the per-ad floor (rules of thumb, section 2) = how many ads it can fund fairly. 3 or more → fair test. Fewer → small-budget start. Write the reason in one line.
 

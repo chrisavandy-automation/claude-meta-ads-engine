@@ -10,7 +10,7 @@ Step P of the engine (Part 4, Analyse). Say "Step P.<letter>: <name>" as each st
 ## When it runs
 - After O `kill-or-keep`, for ads switched off, watched or tired.
 - Any time an ad or the whole account is underperforming and they want to know why.
-Next skill: Q `next-iterations` (ad-level fixes), I `ad-check` (rewrite), E `pixel-and-events` (numbers don't add up), or S `why-not-working` (every ad weak at once).
+Next skill: Q `next-iterations` (ad-level fixes), G `ad-check` (rewrite), J `pixel-and-events` (numbers don't add up), or S `why-not-working` (every ad weak at once).
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` first.
@@ -40,7 +40,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 - The earliest broken step is the one to fix; fixing a later step won't help if people never get there.
 - Under ~1,000 impressions: `hypothesis`, not a verdict.
 - Every ad broken at the same step → it's not the ads; send to S `why-not-working`.
-- Results Meta reports far below real enquiries (or above) → tracking first (E `pixel-and-events`).
+- Results Meta reports far below real enquiries (or above) → tracking first (J `pixel-and-events`).
 
 ## Output
 1. One line per ad: "<code>: breaks at <step> (<measure> <value> v <account average>). Change: <one thing>."

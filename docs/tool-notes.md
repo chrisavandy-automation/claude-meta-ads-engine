@@ -11,4 +11,4 @@ Failures and fixes found while building and testing the engine itself (test buil
 - 30 Nov 2026: Chris built and ran campaigns through the Meta Ads connector on a real account (his construction lead business). The connector works.
 
 ## Not yet run end to end
-- 3 Dec 2026: G `launch-build` ran for real (one new ad set and ad added to a live test campaign, built as a draft, published on the user's word). The two rows above came from it. H `ready-to-launch` on a fresh account is still to run.
+- 3 Dec 2026: L `launch-build` ran for real (one new ad set and ad added to a live test campaign, built as a draft, published on the user's word). The two rows above came from it. M `ready-to-launch` on a fresh account is still to run.

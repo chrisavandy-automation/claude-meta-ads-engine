@@ -27,7 +27,7 @@ Who it's for + the problem, and often the offer. On video, the hook is one uncut
 
 **Tick these in every hook:** who (an area or an audience), the problem, a promise, the offer, proof, a question. Most strong hooks tick two or three.
 **What runs most:** on video, H1 (call them out) is the most widely used, then H2 and H4. On statics, H3 (result) and H5 (offer) lead, and H4 works across the most businesses.
-**Never:** a hook that implies you know something personal about the viewer (money troubles, health); Meta rejects it (L `ad-check`).
+**Never:** a hook that implies you know something personal about the viewer (money troubles, health); Meta rejects it (I `ad-check`).
 
 ## O: Offer
 The locked first step from C `offer-check`: what they get, said **by about 5 seconds** on video and in the headline or an offer bar on a static, plus one or two believability lines. Value only if provable; urgency only if true.

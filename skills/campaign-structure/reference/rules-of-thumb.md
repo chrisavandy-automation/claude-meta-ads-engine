@@ -15,7 +15,7 @@ Currency: use your own. Where an example shows £ or $, swap in yours.
 
 Worked example: a sale is worth 3,000. 10% → 300 per customer. 25% close → 75 per conversation. 25% booking → about 19 per lead. One sale's worth of leads ≈ 16 × 19 ≈ 300 of budget, minimum.
 
-## 2. Testing (Parts 2 and 4)
+## 2. Testing (Parts 3 and 4)
 | Rule | Starting point | Used by |
 |---|---|---|
 | Ads per test round | As many as the budget can test fairly (section 5). Expect roughly 2 in 5 to work and 1 in 5 to win | `campaign-structure`, `idea-sheet` |
@@ -56,7 +56,7 @@ Decide with the result that pays (cost per lead, per call, per sale). Use these 
 | Retargeting budget | Small, and tied to cold spend: roughly 5–10% of it, and at least enough for a few results a week (about 5–10 a day). It only grows when cold spend (and so the audience) grows | `retargeting` |
 | Retargeting audience | People who visited the site in the last 180 days, minus anyone who already became a lead or customer | `retargeting` |
 
-## 5. Making ads (Part 3)
+## 5. Making ads (Part 2)
 Most of these depend on the budget and the offer, so they're worked out per business, not fixed. The one fixed line is how Meta displays text.
 
 | Rule | How to work it out | Used by |

@@ -5,12 +5,12 @@ description: One research batch before making ads: customers' own words from sal
 
 # What do my customers say, and what's working in my market?
 
-Step I of the engine (Part 3, Creative). Say "Step I.<letter>: <name>" as each step runs.
+Step F of the engine (Part 2, Creative). Say "Step F.<letter>: <name>" as each step runs.
 
 ## When it runs
 - Once, before the first round of ads, as one batch.
 - Again when ideas run dry, a new offer is coming, or a lot of new calls and reviews have come in (it adds to the file rather than starting again).
-Next skill: J `idea-sheet`.
+Next skill: G `idea-sheet`.
 
 ## Inputs
 Read `my-ads-profile.md` first, especially "My data sources".
@@ -44,7 +44,7 @@ Read `my-ads-profile.md` first, especially "My data sources".
 2. The customer voice, by kind, quoted.
 3. The competitor table and the pattern.
 4. 3–5 angles to test, each with its evidence.
-5. Next: "Next is J `idea-sheet`. Shall I start it?"
+5. Next: "Next is G `idea-sheet`. Shall I start it?"
 
 Statuses: `pass` · `hypothesis` (no customer material, competitors only) · `needs_data` (nothing to research: no material, no competitors found).
 

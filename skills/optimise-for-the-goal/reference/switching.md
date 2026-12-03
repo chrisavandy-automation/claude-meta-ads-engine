@@ -17,7 +17,7 @@ All three:
 
 ## How to switch without breaking what works
 Changing the event on a live ad set resets Meta's learning. Safer:
-- Build a **new** ad set (or campaign) optimised for the deeper event, with the current winners in it, as a draft (G `launch-build`).
+- Build a **new** ad set (or campaign) optimised for the deeper event, with the current winners in it, as a draft (L `launch-build`).
 - Run it beside the current one for 7 days at a modest budget.
 - Compare on the result that pays: cost per booked call or per sale, from the tracking sheet. Keep the one that wins; switch the other off (O `kill-or-keep`).
 

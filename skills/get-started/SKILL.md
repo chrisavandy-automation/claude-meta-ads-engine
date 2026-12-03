@@ -49,7 +49,7 @@ Once connected: list the ad accounts they can see and let them pick one; note wh
 - **Anything else in customers' words:** emails, DMs, survey answers, common questions
 - **Brand and photos:** "Got a logo, brand colours and photos of your work? Drop them in `my-ads/brand/` and `my-ads/photos/` (one folder per job), or tell me where they are. Nothing yet is fine."
 - **Optional, and only when running in Claude Code** (never offer it in the Claude app, where Treg can't make images): **Treg** for making ad images in the chat: "Want me to make your static ad images for you? Install Treg (two lines, `/plugin marketplace add superdesigndev/treg` then `/plugin install treg@treg`, then `/mcp` to sign in). $1 free to start; a few dollars covers plenty of images. Skip it and I'll give you prompts to paste into Gemini or ChatGPT."
-Whatever Claude has no connector for, a paste or export of the best 10–20 is plenty. Note in the profile's "My data sources" what's connected, what's pasted, what's missing. None at all is fine: I `market-research` works from competitors and their answers alone.
+Whatever Claude has no connector for, a paste or export of the best 10–20 is plenty. Note in the profile's "My data sources" what's connected, what's pasted, what's missing. None at all is fine: F `market-research` works from competitors and their answers alone.
 
 **D. Make the folder and write the profile.** Create `my-ads/` with the folders in `reference/folders.md`. Fill `reference/profile-template.md` with their answers (lead path defaults to Meta's own form; brand colours and font go in the profile). Write "not sure" rather than guess, and leave "My numbers" empty (`numbers-first` fills it).
 - In Claude Code or any app that can save files: save it as `my-ads/my-ads-profile.md`.
@@ -73,7 +73,7 @@ Statuses: `pass` (profile written) · `needs_data` (something needed to route is
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
-- Reads the ad account freely. Only G `launch-build` creates (unpublished drafts, after the user's yes); only H `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes. Say this once, plainly, in step C.
+- Reads the ad account freely. Only L `launch-build` creates (unpublished drafts, after the user's yes); only M `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes. Say this once, plainly, in step C.
 - Don't judge their ads or account here; that's Part 4. Just find the starting point.
 - Never invent a number for them. "Not sure" stays "not sure" until a skill works it out.
 - Plain words. If a Meta term has to come up (pixel, ad set), explain it in one line the first time.

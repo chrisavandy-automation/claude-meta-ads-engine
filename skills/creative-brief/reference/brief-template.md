@@ -60,4 +60,4 @@ Files back: <ad code>-4x5.jpg, <ad code>-9x16.jpg
 
 ## AI tools
 - Use them for anything: backgrounds, b-roll, voiceovers, AI presenters and UGC-style creators, whole ads. The brief works the same way; put the prompts or the tool's settings where the shot list would go.
-- Note on the brief which assets are AI-made: Meta asks advertisers to declare AI-made or AI-edited media in some regions, and G `launch-build` sets it from this note.
+- Note on the brief which assets are AI-made: Meta asks advertisers to declare AI-made or AI-edited media in some regions, and L `launch-build` sets it from this note.

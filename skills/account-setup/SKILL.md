@@ -48,7 +48,7 @@ Statuses: `pass` · `fix` · `needs_data`.
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
-- Never creates, changes, assigns or deletes anything in their set-up; they click. Reads the ad account freely. Only G `launch-build` creates (unpublished drafts, after the user's yes); only H `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
+- Never creates, changes, assigns or deletes anything in their set-up; they click. Reads the ad account freely. Only L `launch-build` creates (unpublished drafts, after the user's yes); only M `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Never ask for passwords or login codes, and never suggest sharing a login. Access goes through the business portfolio.
 - Menus move: if a step doesn't match their screen, say so and help them find it, don't insist.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

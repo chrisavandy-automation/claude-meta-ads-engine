@@ -5,17 +5,17 @@ description: Writes Meta ad words with HOME (Hook, Offer, Make it real, Easy yes
 
 # What do I say in the first 3 seconds, and after that?
 
-Step K of the engine (Part 3, Creative). Say "Step K.<letter>: <name>" as each step runs.
+Step H of the engine (Part 2, Creative). Say "Step H.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After J `idea-sheet`.
+- After G `idea-sheet`.
 - Any time someone needs ad words written or rewritten.
-Next skill: L `ad-check`.
+Next skill: I `ad-check`.
 
 ## Inputs
 Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-round-*.md` first.
 - **No offer locked?** Run C `offer-check` first; HOME needs one fixed offer.
-- **No idea sheet?** Ask for the angle and format of each ad, or run J `idea-sheet` quickly.
+- **No idea sheet?** Ask for the angle and format of each ad, or run G `idea-sheet` quickly.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, where, and what's the first step you offer?
   2. What proof do you have (reviews, numbers, finished jobs, years, guarantee)?
@@ -48,7 +48,7 @@ Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-roun
 ## Output
 1. One line: "<n> scripts, <n> hooks, recipes <list>. Next: check them."
 2. The script file.
-3. Next: "Next is L `ad-check`. Shall I run it on all of them?"
+3. Next: "Next is I `ad-check`. Shall I run it on all of them?"
 
 Statuses: `pass` · `needs_data` (no offer, or no idea what they sell).
 

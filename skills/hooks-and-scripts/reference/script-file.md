@@ -1,6 +1,6 @@
 # The script file
 
-Every round's scripts go in one file, `scripts/scripts-round-<n>.md`, one block per ad. This file is the hand-over: M `creative-brief` reads it to brief the ads, and any video tool or video skill can read it too.
+Every round's scripts go in one file, `scripts/scripts-round-<n>.md`, one block per ad. This file is the hand-over: J `creative-brief` reads it to brief the ads, and any video tool or video skill can read it too.
 
 ```
 ## <ad code> · <HOME hook> · <recipe>          e.g. FQ12-V01 · H1 · R1

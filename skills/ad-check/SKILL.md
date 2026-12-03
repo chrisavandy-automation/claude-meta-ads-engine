@@ -5,13 +5,13 @@ description: Scores a Meta ad or script on whether it will work and whether Meta
 
 # Will this ad work, and is it allowed?
 
-Step L of the engine (Part 3, Creative). Say "Step L.<letter>: <name>" as each step runs.
+Step I of the engine (Part 2, Creative). Say "Step I.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After K `hooks-and-scripts`, on every ad in the round.
+- After H `hooks-and-scripts`, on every ad in the round.
 - An ad was rejected by Meta.
 - P `where-its-breaking` points at the ad itself.
-Next skill: M `creative-brief` (new ads), or back to the skill that sent them here.
+Next skill: J `creative-brief` (new ads), or back to the skill that sent them here.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -36,14 +36,14 @@ Read `my-ads-profile.md` first.
 
 ## Decision rules
 - Allowed comes before score: a 14/14 ad that breaks Meta's rules won't run. Heads-ups are the user's call.
-- 12+ and no fixes → ready. 9–11 → fix the lowest check. Under 9 → back to K `hooks-and-scripts` or J `idea-sheet`.
+- 12+ and no fixes → ready. 9–11 → fix the lowest check. Under 9 → back to H `hooks-and-scripts` or G `idea-sheet`.
 - A policy call is a best read, not Meta's decision; say so.
 
 ## Output
 1. One line per ad: "<code>: <score>/14, allowed: <pass|fix>. <ready | fix: …>" plus any heads-ups
 2. The check table for each ad.
 3. The rewrite (before → after).
-4. Next: "Next is M `creative-brief`. Shall I start?"
+4. Next: "Next is J `creative-brief`. Shall I start?"
 
 Statuses: `pass` (ready) · `fix` · `needs_data` (can't see the image, video or page).
 

@@ -29,6 +29,8 @@
 
 - 1 Dec: local pass built on `draft/local-pass`: C `offer-check` (letters now A–V, 22 skills), HOME in `hooks-and-scripts` (+ examples linked to the free format library), static image prompts in `creative-brief`, £5–6 per ad set and 20–30 leads before scaling, Meta's lead form as the default path (`reference/lead-path.md`), `my-ads/` folder layout (`shared/folders.md`), brand/photos/reply-speed in `get-started`, dashboard + optional columns in `tracking-sheet`, home-improvement examples. Waiting for sign-off.
 
+- 3 Dec (Chris): Creative and Set-up swapped so the letters follow the real order: Part 2 Creative is now F `market-research`, G `idea-sheet`, H `hooks-and-scripts`, I `ad-check`, J `creative-brief`; Part 3 Campaign set-up is K `campaign-structure`, L `launch-build`, M `ready-to-launch`. Notes above this line use the old letters. Version 0.11.0. Also fixed `offer-check` calling `ad-check` "K".
+
 ## Gotchas
 - Source notes live in Chris's private brain repo (`sources/` folder there). Read them for the method; never copy their wording, names or examples into this repo.
 - Shared files: edit `shared/`, then run `scripts/sync-shared.sh`. Never edit a skill's `reference/rules-of-thumb.md` or `reference/profile-template.md` directly.

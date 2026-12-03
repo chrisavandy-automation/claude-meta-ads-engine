@@ -9,14 +9,14 @@
 | C | `offer-check` | 1 Foundations | What's the first step my ads ask for, and is it strong enough? |
 | D | `account-setup` | 1 Foundations | Is my Meta account built properly, in the right order? |
 | E | `pixel-and-events` | 1 Foundations | Is Meta being told when someone becomes a lead or a customer? |
-| F | `campaign-structure` | 2 Set-up | How should the test campaign be laid out, and how much goes on each ad? |
-| G | `launch-build` | 2 Set-up | What exactly do I click and type in Ads Manager? |
-| H | `ready-to-launch` | 2 Set-up | Is what I built safe to switch on? |
-| I | `market-research` | 3 Creative | What do my customers say, and which ads in my market have run longest? (one batch) |
-| J | `idea-sheet` | 3 Creative | What should my next ads be about, and how many can I afford to test? |
-| K | `hooks-and-scripts` | 3 Creative | What do I say in the first 3 seconds, and after that? |
-| L | `ad-check` | 3 Creative | Will this ad work, and is it allowed? |
-| M | `creative-brief` | 3 Creative | What do I hand to whoever films, designs or generates it? |
+| F | `market-research` | 2 Creative | What do my customers say, and which ads in my market have run longest? (one batch) |
+| G | `idea-sheet` | 2 Creative | What should my next ads be about, and how many can I afford to test? |
+| H | `hooks-and-scripts` | 2 Creative | What do I say in the first 3 seconds, and after that? |
+| I | `ad-check` | 2 Creative | Will this ad work, and is it allowed? |
+| J | `creative-brief` | 2 Creative | What do I hand to whoever films, designs or generates it? |
+| K | `campaign-structure` | 3 Set-up | How should the test campaign be laid out, and how much goes on each ad? |
+| L | `launch-build` | 3 Set-up | What exactly do I click and type in Ads Manager? |
+| M | `ready-to-launch` | 3 Set-up | Is what I built safe to switch on? |
 | N | `tracking-sheet` | 4 Analyse | Am I on target this week? |
 | O | `kill-or-keep` | 4 Analyse | Which ads stay on and which go off? |
 | P | `where-its-breaking` | 4 Analyse | Is a losing ad failing at the hook, the middle, the click or the page? |
@@ -30,14 +30,14 @@
 ## Where to start
 | You are… | Start at | Then |
 |---|---|---|
-| Never run ads | B `numbers-first` | C → D → E (foundations), then Part 3 (I → M) to make the ads, then F → G → H to launch |
+| Never run ads | B `numbers-first` | C → D → E (foundations), then Part 2 (F → J) to make the ads, then Part 3 (K → L → M) to launch |
 | Running ads, results are poor | S `why-not-working` | It sends you to the part that's broken |
 | Running ads, they work, you want more | V `weekly-readout` | R `scale-check` |
 | Just want to understand your account | V `weekly-readout` | Whatever it flags |
-| Need new ads made | I `market-research` (C `offer-check` first if there's no offer yet) | J → K → L → M |
-| Ads made, about to launch | F `campaign-structure` | G → H |
+| Need new ads made | F `market-research` (C `offer-check` first if there's no offer yet) | G → H → I → J, then K → L → M to launch |
+| Ads made, about to launch | K `campaign-structure` | L → M |
 
 Anyone who hasn't done B `numbers-first` gets sent there before Parts 4 and 5, because "is this ad winning?" has no answer without a target.
 
 ## The loop once you're running
-Make as many ads as the budget can test fairly (Part 3) → launch them (Part 2) → read them every 2–3 days (Part 4) → switch off losers, iterate winners → when enough ads hit target, scale (Part 5) → keep feeding new ads into the test. The weekly readout (V) runs the reading part for you.
+Make as many ads as the budget can test fairly (Part 2) → launch them (Part 3) → read them every 2–3 days (Part 4) → switch off losers, iterate winners → when enough ads hit target, scale (Part 5) → keep feeding new ads into the test. The weekly readout (V) runs the reading part for you.

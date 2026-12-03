@@ -14,7 +14,7 @@ A Get started → B Numbers → C Offer → D Account → E Pixel and events →
 | Running ads, not working | Part 4, then "why it's not working" |
 | Running ads, working, wants more | Part 5 |
 | Wants insights on their account | Weekly readout |
-| Needs ads made | Part 3 |
+| Needs ads made | Part 2 |
 
 ## The skills (22)
 | Step | Skill | Part | One job | Live data |
@@ -56,7 +56,7 @@ A Get started → B Numbers → C Offer → D Account → E Pixel and events →
 | Routine | V `weekly-readout` is the only routine candidate (user's own choice to schedule); passive, only flags kills, scales, tracking breaks |
 | Trigger | Every skill by phrase; V also on a schedule |
 | Memory | `CLAUDE.md` → README → `docs/next-up.md`; per user: `my-ads-profile.md` |
-| Apps | Meta Ads connector: read everywhere; create (draft only, after the user's yes) in G `launch-build` only; never publish, activate, pause, delete or change budgets. Fallback: screenshots, exports, the click-by-click sheet |
+| Apps | Meta Ads connector: read everywhere; create (draft only, after the user's yes) in L `launch-build` only; never publish, activate, pause, delete or change budgets. Fallback: screenshots, exports, the click-by-click sheet |
 
 ## Build order
 1. `shared/` files + A `get-started`

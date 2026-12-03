@@ -5,16 +5,16 @@ description: Turns ad scripts into a brief for whoever makes the ads, and static
 
 # What do I hand to whoever makes the ads?
 
-Step M of the engine (Part 3, Creative). Say "Step M.<letter>: <name>" as each step runs.
+Step J of the engine (Part 2, Creative). Say "Step J.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After L `ad-check` passes the scripts.
+- After I `ad-check` passes the scripts.
 - Any time ads are about to be filmed, designed or generated.
-Next skill: F `campaign-structure` (first launch) or G `launch-build` (a new round in an existing test).
+Next skill: K `campaign-structure` (first launch) or L `launch-build` (a new round in an existing test).
 
 ## Inputs
 Read `my-ads-profile.md` and the latest `scripts-round-*.md` first.
-- **No scripts?** Run K `hooks-and-scripts` first; a brief without words is a guess.
+- **No scripts?** Run H `hooks-and-scripts` first; a brief without words is a guess.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Who's making the ads: you on a phone, an editor, a designer, or an AI tool?
   2. Brand colours, font and logo (or "none yet")?
@@ -45,7 +45,7 @@ Read `my-ads-profile.md` and the latest `scripts-round-*.md` first.
 1. One line: "<n> briefs ready for <maker>, one session: <what to film / design>."
 2. The briefs.
 3. The session plan (and filming/editing steps if the owner's making them).
-4. Next: "When the files are back, G `launch-build` puts them in a campaign."
+4. Next: "When the files are back, L `launch-build` puts them in a campaign."
 
 Statuses: `pass` · `needs_data` (no scripts, or nothing that can be filmed or shown).
 

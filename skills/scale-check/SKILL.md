@@ -11,7 +11,7 @@ Step R of the engine (Part 5, Scale). Say "Step R.<letter>: <name>" as each step
 - O `kill-or-keep` counts enough winners.
 - The user wants to spend more.
 - Every review while scaling (step E onwards), and inside V `weekly-readout`.
-Next skill: G `launch-build` (to build the scaling campaign), then back here each review.
+Next skill: L `launch-build` (to build the scaling campaign), then back here each review.
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` first.
@@ -26,7 +26,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 
 **B. Which stage?** Find the stage ("The four stages") from the account: no scaling campaign yet → stage 2; one exists → stage 3 or 4.
 
-**C. Stage 2: plan the scaling campaign.** The winners, keeping their codes; one campaign budget; the starting budget ("Starting budget"); same objective and event; test campaign stays on. Hand to G `launch-build` to build it as a draft (it asks before building), then H `ready-to-launch`.
+**C. Stage 2: plan the scaling campaign.** The winners, keeping their codes; one campaign budget; the starting budget ("Starting budget"); same objective and event; test campaign stays on. Hand to L `launch-build` to build it as a draft (it asks before building), then M `ready-to-launch`.
 
 **D. Stage 3: the raise.** Last 3 days at or under target → the next budget (+~20%). Above target → hold. Show the number.
 
@@ -49,11 +49,11 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 2. The readiness check, the stage, and the budget schedule.
 3. What was changed (read back), or what to change and where.
 4. Run report if anything was changed.
-5. Next: G `launch-build` (stage 2) or the next review date.
+5. Next: L `launch-build` (stage 2) or the next review date.
 
 Statuses: `pass` · `fix` (not ready yet) · `needs_data` (no target, or no real results to check against).
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
-- Creates only through G `launch-build` (drafts, after the user's yes). Changes a budget only here, only on the scaling campaign, only on the user's word or standing permission. Never deletes.
+- Creates only through L `launch-build` (drafts, after the user's yes). Changes a budget only here, only on the scaling campaign, only on the user's word or standing permission. Never deletes.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

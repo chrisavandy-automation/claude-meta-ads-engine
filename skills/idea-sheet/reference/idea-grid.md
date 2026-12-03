@@ -4,7 +4,7 @@ An ad is three choices: **what it says** (the angle and hook), **how it looks** 
 
 ## Where angles come from (best first)
 1. **Customers' own words:** reviews (yours and competitors'), sales calls, emails, comments, the questions people ask before buying.
-2. **What's working:** your own winning ads (Part 4), and the long runners from I `market-research`.
+2. **What's working:** your own winning ads (Part 4), and the long runners from F `market-research`.
 3. **The business:** what's different about it, the proof it has, the guarantee it can really give.
 
 ## Five kinds of angle to cover across a round
@@ -19,13 +19,13 @@ An ad is three choices: **what it says** (the angle and hook), **how it looks** 
 A first round: as many kinds as the budget can test (rules of thumb, section 5), so you learn which kind of message your market answers.
 
 ## Formats
-Each format links to a HOME recipe (K `hooks-and-scripts`, `reference/home.md`); real examples of each are in the free Ad Format Library by Agency Club.
+Each format links to a HOME recipe (H `hooks-and-scripts`, `reference/home.md`); real examples of each are in the free Ad Format Library by Agency Club.
 | Format | Good for | Needs |
 |---|---|---|
 | Talking to camera | Trust, explaining, services | A person, a phone, a quiet room |
 | Voiceover over footage or photos | Showing work, products, places | Real footage or photos |
 | Text on screen (video or image) | Fast, cheap, testing a message | Nothing but words and a background |
-| Single image: result / before-and-after | Visible results | Real photos (and allowed by policy, see L `ad-check`) |
+| Single image: result / before-and-after | Visible results | Real photos (and allowed by policy, see I `ad-check`) |
 | Single image: offer or headline card | Clear offers | A strong line and brand colours |
 | Single image: review card | Proof | A review |
 | Carousel | Steps, options, several products | 3–5 images that tell a story in order |

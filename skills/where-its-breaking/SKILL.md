@@ -10,7 +10,7 @@ Step P of the engine (Part 4, Analyse). Say "Step P.<letter>: <name>" as each st
 ## When it runs
 - After O `kill-or-keep`, for ads switched off, watched or tired.
 - Any time an ad or the whole account is underperforming and they want to know why.
-Next skill: Q `next-iterations` (ad-level fixes), L `ad-check` (rewrite), E `pixel-and-events` (numbers don't add up), or S `why-not-working` (every ad weak at once).
+Next skill: Q `next-iterations` (ad-level fixes), I `ad-check` (rewrite), E `pixel-and-events` (numbers don't add up), or S `why-not-working` (every ad weak at once).
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` first.

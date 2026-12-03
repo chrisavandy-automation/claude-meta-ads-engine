@@ -65,8 +65,8 @@ Whenever Claude builds, publishes, switches off or changes a budget, it ends wit
 |---|---|
 | Start | `get-started`: your profile, your data, where to begin |
 | 1. Foundations | `numbers-first` · `offer-check` · `account-setup` · `pixel-and-events` |
-| 2. Campaign set-up | `campaign-structure` · `launch-build` · `ready-to-launch` |
-| 3. Creative | `market-research` · `idea-sheet` · `hooks-and-scripts` · `ad-check` · `creative-brief` |
+| 2. Creative | `market-research` · `idea-sheet` · `hooks-and-scripts` · `ad-check` · `creative-brief` |
+| 3. Campaign set-up | `campaign-structure` · `launch-build` · `ready-to-launch` |
 | 4. Analyse | `tracking-sheet` · `kill-or-keep` · `where-its-breaking` · `next-iterations` |
 | 5. Scale | `scale-check` · `why-not-working` · `retargeting` · `optimise-for-the-goal` |
 | Every week | `weekly-readout`: one page on your week, and the three things to do next |
@@ -99,4 +99,4 @@ Found a problem it can't fix? Open an issue on this repo.
 - `tests/run-triggers.sh <label>`: with the plugin installed, sends 22 everyday requests to Claude and records which skill starts for each (all 21 should match)
 - `docs/plan.md`: the plan · `docs/skill-template.md`: the shape every skill follows · `docs/next-up.md`: handover · `docs/tool-notes.md`: tool problems found while building
 
-MIT licence. Version 0.10.0.
+MIT licence. Version 0.11.0.

@@ -4,6 +4,11 @@ An ad is three choices: **what it says** (the angle and hook), **how it looks** 
 
 The idea sheet makes HOME's two decisions: **H**, which kind of hook each ad opens with, and **O**, the offer it asks for. F `hooks-and-scripts` then writes the words: the hook lines, **M** (make it real, the body) and **E** (easy yes, the close).
 
+## Proven formats first
+Before filling the sheet, list the **proven formats** from the research's competitor table (rules of thumb, section 5): ads running 30+ days, ads the advertiser made new versions of, and layouts 2+ advertisers run. For each: the advertiser, days running, the link, and its layout in one line ("question headline + real photo of the problem + circle").
+
+Then fill the rows **proven first**: put each angle on a proven format it fits. Only after that, at most 1–2 rows are **to try** (a format nobody in the market has proven yet). Mirror the layout, never the words, pictures or logo. A long run is a sign, not proof: two advertisers landing on the same layout is a stronger one.
+
 ## Where angles come from (best first)
 1. **Customers' own words:** reviews (yours and competitors'), sales calls, emails, comments, the questions people ask before buying.
 2. **What's working:** your own winning ads (Part 4), and the long runners from D `market-research`.
@@ -59,10 +64,11 @@ Each format links to a HOME recipe (F `hooks-and-scripts`, `reference/home.md`);
 # Idea sheet · <business> · round <n> (<date>)
 Offer in this round (HOME O): <the locked offer, word for word> · believability lines: <true ones only>
 What we're testing: <angles | formats | one angle in several formats>
+Proven formats in this market: <advertiser · days · link · layout, one line each>
 
-| # | Angle (kind + one line) | Hook type (H1–H11) + hook idea | Recipe (R1–R10) | Format | Proof it uses | Source of the idea |
-|---|---|---|---|---|---|---|
-| 1 | | | | | | |
+| # | Proven or to try | Modelled on (link) | Angle (kind + one line) | Hook type (H1–H11) + hook idea | Recipe (R1–R10) | Format | Proof it uses | Source of the idea |
+|---|---|---|---|---|---|---|---|---|
+| 1 | | | | | | | | |
 ...
 Spares (next round): <ideas that didn't make the 5>
 ```

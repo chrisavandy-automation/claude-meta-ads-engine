@@ -21,11 +21,11 @@ Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer
 - No research file? Run D `market-research` first; customer words are what this sheet is built from.
 
 ## Steps
-**A. Gather angles.** From the sources in order (`reference/idea-grid.md`, "Where angles come from"). Write each as a kind + one line. Quote customer words where you have them.
+**A. Gather angles and proven formats.** Angles from the sources in order (`reference/idea-grid.md`, "Where angles come from"), each as a kind + one line, quoting customer words where you have them. Proven formats from the research's competitor table (`idea-grid.md`, "Proven formats first"): advertiser, days, link, layout.
 
 **B. Pick the test.** Decide what this round tests ("One thing at a time"). First round, or no winners yet: test angles. A winning angle exists: test formats or new hooks on it.
 
-**C. How many ads.** Work out the number from their budget (rules of thumb, section 5, "New ads per round"); say the sum in one line. Then fill one row per ad: angle, hook type and hook idea, recipe, format, the proof it uses, where the idea came from. Cover different kinds of angle in an angle test.
+**C. How many ads.** Work out the number from their budget (rules of thumb, section 5, "New ads per round"); say the sum in one line. Then fill one row per ad, **proven formats first**: proven or to try, the ad it's modelled on, angle, hook type and hook idea, recipe, format, the proof it uses, where the idea came from. At most 1–2 "to try" rows. Cover different kinds of angle in an angle test.
 
 **C2. Pick the hook (HOME H).** For each ad, the hook type (H1–H11) and the recipe (R1–R10) that fits its angle and format (`reference/idea-grid.md`, "HOME H"). In an angle test, vary the angle and keep hook types comparable; in a hook test, keep the angle and vary the hook type.
 
@@ -36,6 +36,7 @@ Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer
 **F. Save.** `scripts/idea-sheet-round-<n>.md`, with spares listed for next round. Update "Current step" and "Next step" in the profile.
 
 ## Decision rules
+- Proven formats first, then at most 1–2 to try. Mirror the layout, never the words or pictures.
 - Customer words beat clever words.
 - One thing tested per round; if the round mixes, say what can't be concluded.
 - Proof makes ads work: note the proof each ad uses.

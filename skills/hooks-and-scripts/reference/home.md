@@ -26,6 +26,9 @@ Who it's for + the problem, and often the offer. On video, the hook is one uncut
 | H11 | Teach them | "Three things to check before you pick a roofer." |
 
 **Tick these in every hook:** who (an area or an audience), the problem, a promise, the offer, proof, a question. Most strong hooks tick two or three.
+**The first word.** Open on the strongest word that's true, or on something happening. "Free", "£0", "New" or "Warning" stops a thumb; "This is…" or "We are…" tells them nothing, so they scroll. "We're turning this garden into a driveway" moves; "This is a garden" sits still. Only use a word the offer backs up: "Free" only if the first step really is free. On video it's the first word spoken and on the screen; in the ad text it's the first word of the primary text and the headline.
+**Hint at the ending.** On video, one early line sets up what's coming and hints at the payoff ("By the end you'll know exactly what your extension costs"), so people stay to see it. Not yet proven on ads: test it like any hook.
+
 **What runs most:** on video, H1 (call them out) is the most widely used, then H2 and H4. On statics, H3 (result) and H5 (offer) lead, and H4 works across the most businesses.
 **Never:** a hook that implies you know something personal about the viewer (money troubles, health); Meta rejects it (I `ad-check`).
 

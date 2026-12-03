@@ -32,7 +32,7 @@ Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-roun
 
 **E. Write the close** (HOME E): what to tap, what happens next, one risk-reversal line, the end card.
 
-**F. Write the ad text:** primary text (hook in the first ~125 characters), headline, button.
+**F. Write the ad text:** primary text (hook in the first ~125 characters), headline, button. The first word of the primary text and of the headline is the strongest true word or an action ("The first word" in `reference/home.md`).
 
 **G. Self-check** against the hook rules and the writing rules (no personal-attribute questions, numbers from the user). Point to one or two matching real ads in `reference/examples.md` for inspiration.
 

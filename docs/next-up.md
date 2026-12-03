@@ -1,6 +1,7 @@
 # Next up
 
 ## In flight
+- **0.11.1 (3 Dec, Chris: "yes add it, leave the source out"):** H `hooks-and-scripts` gains "The first word" (open on the strongest true word or an action, never "This is…") and "Hint at the ending" in `reference/home.md`; step F applies it to the primary text and headline; L `ad-check`'s hook check now looks for it (still out of 14). Descriptions unchanged, so trigger tests not re-run.
 - Part 0 (shared files + A `get-started`) signed off and merged, 30 Nov.
 - Part 1 (B `numbers-first`, D `account-setup`, E `pixel-and-events`) signed off and merged, 30 Nov.
 - Part 2 (F `campaign-structure`, G `launch-build`, H `ready-to-launch`) built on `draft/part-2`, waiting for Chris's sign-off. Added two rows to `shared/rules-of-thumb.md` section 2 (small-budget start, ad sizes).

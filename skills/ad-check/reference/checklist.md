@@ -16,7 +16,7 @@
 ## Part 1b: the HOME checks (local ads)
 | Check | Pass when |
 |---|---|
-| Hook says who + problem | The first line names the area or audience and the problem (HOME H) |
+| Hook says who + problem | The first line names the area or audience and the problem (HOME H), and opens on its strongest true word or an action, not "This is…" |
 | Offer early | The locked offer is said by about 5 seconds, or is in the headline or on the image (HOME O) |
 | A reason to believe | At least one true believability line: fixed price in writing, no salesmen, guarantee, real review score |
 | What happens next | The ad (or the form's thank-you screen) says what happens after the tap (HOME E) |

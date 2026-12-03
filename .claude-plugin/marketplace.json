@@ -8,7 +8,7 @@
       "name": "meta-ads-engine",
       "source": "./",
       "description": "Free Claude skills that run Meta ads for local businesses (built on home improvement): numbers, offer, set-up, HOME ad scripts, static ad prompts, testing and scaling.",
-      "version": "0.11.0"
+      "version": "0.11.1"
     }
   ],
   "metadata": {

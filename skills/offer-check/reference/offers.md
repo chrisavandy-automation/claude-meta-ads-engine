@@ -11,6 +11,9 @@ For a local business the offer is rarely "buy now". It's the **first step**: a f
 | **How easy** | What do I have to do? | "Get in touch" | "Answer 4 quick questions, we'll call within the hour" |
 | **Why now** (only if true) | Why not next month? | Made-up deadline | "We're booking surveys for January now" |
 
+## The bar for sign-off
+An offer is ready to sign off only when the first four parts are all **strong**. "Why now" can be left out when there's no true reason; it is never invented. Score before asking for sign-off, every time; a weak part means change the offer, not the wording around it.
+
 ## Kinds of first step (home improvement examples)
 | Kind | Example | Good when |
 |---|---|---|

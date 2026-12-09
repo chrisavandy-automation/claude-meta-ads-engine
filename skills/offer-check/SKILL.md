@@ -32,9 +32,12 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` (competitor offer
 
 **E. Make it believable and easy.** For the chosen one: one or two believability lines that are true, the "how easy" line, and the "what happens next" line. Urgency only if there's a real reason.
 
-**F. Lock it.** Save it to "My offer" in `my-ads-profile.md`: the offer line, believability lines, what happens next, the value (if provable). Update "Current step" and "Next step".
+**F. Score it against the bar.** Score the chosen offer on the five parts in `reference/offers.md` (`strong`, `weak` or `missing`), each with the one line that earns the score. It clears the bar only when "what they get", "why it's worth it", "why believe it" and "how easy" are all `strong`; "why now" may be `none` when nothing true exists, never made up. Below the bar: say which part is short and the one change that would fix it, go back to C or E, and score again. Never ask for sign-off on an offer below the bar.
+
+**G. Lock it.** Only once it clears the bar (or the user accepts a named gap in so many words). Save it to "My offer" in `my-ads-profile.md`: the offer line, believability lines, what happens next, the value (if provable). Update "Current step" and "Next step".
 
 ## Decision rules
+- No sign-off below the bar: the five-part score comes before the sign-off question, every time.
 - One offer per test round; it changes only when the ads say the offer is the problem.
 - Nothing promised that the business can't honour.
 - Values and deadlines only if they're true; anything else gets a heads-up.
@@ -42,11 +45,11 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` (competitor offer
 
 ## Output
 1. One line: "Your offer: <offer line>. Believable because: <line>. What happens next: <line>."
-2. The five-part score for the old offer and the new one.
+2. The five-part score for the old offer and the new one, then one line: "Clears the bar: yes" or "Clears the bar: no, <part> is <score>; fix: <one change>".
 3. The three options with what each costs, and why the chosen one won.
 4. Next: "Next is D `market-research` (or E `idea-sheet` if the research is done). No ad account yet? Start I `account-setup` alongside, as it can take days."
 
-Statuses: `pass` · `fix` (current offer missing parts) · `needs_data` (don't know what they can give).
+Statuses: `pass` (clears the bar) · `fix` (below the bar, or current offer missing parts) · `needs_data` (don't know what they can give).
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.

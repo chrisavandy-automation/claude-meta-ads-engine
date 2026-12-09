@@ -99,4 +99,4 @@ Found a problem it can't fix? Open an issue on this repo.
 - `tests/run-triggers.sh <label>`: with the plugin installed, sends 22 everyday requests to Claude and records which skill starts for each (all 21 should match)
 - `docs/plan.md`: the plan · `docs/skill-template.md`: the shape every skill follows · `docs/next-up.md`: handover · `docs/tool-notes.md`: tool problems found while building
 
-MIT licence. Version 0.12.1.
+MIT licence. Version 0.12.2.

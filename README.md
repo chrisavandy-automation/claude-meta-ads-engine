@@ -64,8 +64,8 @@ Whenever Claude builds, publishes, switches off or changes a budget, it ends wit
 | Part | Skills |
 |---|---|
 | Start | `get-started`: your profile, your data, where to begin |
-| 1. Foundations | `numbers-first` · `offer-check` |
-| 2. Creative | `market-research` · `idea-sheet` · `hooks-and-scripts` · `ad-check` · `creative-brief` |
+| 1. Foundations | `numbers-first` · `market-research` · `offer-check` |
+| 2. Creative | `idea-sheet` · `hooks-and-scripts` · `ad-check` · `creative-brief` |
 | 3. Campaign set-up | `account-setup` · `pixel-and-events` · `campaign-structure` · `launch-build` · `ready-to-launch` |
 | 4. Analyse | `tracking-sheet` · `kill-or-keep` · `where-its-breaking` · `next-iterations` |
 | 5. Scale | `scale-check` · `why-not-working` · `retargeting` · `optimise-for-the-goal` |

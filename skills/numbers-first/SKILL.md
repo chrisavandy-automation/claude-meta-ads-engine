@@ -11,7 +11,7 @@ Step B of the engine (Part 1, Foundations). Say "Step B.<letter>: <name>" as eac
 - After `get-started` for anyone new to ads.
 - Any time a skill in Part 4 or 5 needs a target and the profile has none.
 - When prices, margins or conversion rates change ("my close rate went up, redo my numbers").
-Next skill: C `offer-check` (new to ads) or back to whichever skill sent them here.
+Next skill: C `market-research` (new to ads) or back to whichever skill sent them here.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -47,7 +47,7 @@ Read `my-ads-profile.md` first.
 1. One line: "Aim for <target> per <result>. Switch an ad off once it has spent <line> without hitting that."
 2. The chain as a short table (each step, the number, and where the number came from).
 3. The budget: daily test budget, monthly, and whether it fits.
-4. Next: "Next is C `offer-check`. Shall I start it?" (or back to the skill that sent them).
+4. Next: "Next is C `market-research`, then D `offer-check` built from it. Shall I start it?" (or back to the skill that sent them).
 
 Statuses: `pass` (targets set) · `hypothesis` (targets set on starting-point rates; will tighten once results come in) · `needs_data` (no idea what a sale is worth; can't set a target).
 

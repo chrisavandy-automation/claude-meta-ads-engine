@@ -5,7 +5,7 @@
 ## Why local ads are different
 - **The problem lives in the hook.** Local ads rarely spend body time explaining the problem; the first line names it.
 - **The body proves the fix.** It shows what you get and proves you're good at it.
-- **The offer barely changes.** One free first step (C `offer-check`), the same in every ad. **The hook is what gets tested.**
+- **The offer barely changes.** One free first step (D `offer-check`), the same in every ad. **The hook is what gets tested.**
 - **Believability beats urgency.** "Fixed price in writing", "no salesmen", a guarantee. Almost no good local ad uses a countdown.
 
 ## H: Hook (first 3–10 seconds, or a static's headline)
@@ -33,7 +33,7 @@ Who it's for + the problem, and often the offer. On video, the hook is one uncut
 **Never:** a hook that implies you know something personal about the viewer (money troubles, health); Meta rejects it (G `ad-check`).
 
 ## O: Offer
-The locked first step from C `offer-check`: what they get, said **by about 5 seconds** on video and in the headline or an offer bar on a static, plus one or two believability lines. Value only if provable; urgency only if true.
+The locked first step from D `offer-check`: what they get, said **by about 5 seconds** on video and in the headline or an offer bar on a static, plus one or two believability lines. Value only if provable; urgency only if true.
 
 ## M: Make it real (the body)
 Pick blocks and write them as a chain, e.g. **W→X→S→P**.

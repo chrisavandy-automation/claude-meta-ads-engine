@@ -5,12 +5,12 @@ description: One research batch before making ads, using the 6C method: your own
 
 # What do my customers say, what do they buy on, and what's working in my market?
 
-Step D of the engine (Part 2, Creative). Say "Step D.<letter>: <name>" as each step runs.
+Step C of the engine (Part 1, Foundations). Say "Step C.<letter>: <name>" as each step runs.
 
 ## When it runs
-- Once, before the first round of ads, as one batch.
+- Once, after B `numbers-first` and before D `offer-check`, as one batch: the offer is built from what this finds.
 - Again when ideas run dry, a new offer is coming, or a lot of new calls and reviews have come in (it adds to the file rather than starting again).
-Next skill: E `idea-sheet`.
+Next skill: D `offer-check` (no locked offer yet, or the research changes it), otherwise E `idea-sheet`.
 
 ## Inputs
 Read `my-ads-profile.md` first, especially "My data sources". The method, field by field: `reference/six-c.md`.
@@ -41,7 +41,7 @@ The six Cs, in order of proof (`reference/six-c.md`). One batch, two days at mos
 
 **I. The done test.** #1 want and #1 fear in their words, three objections and how to beat each, 10 angles, the wedge in one sentence. Any miss: say which C to dig into, and dig if there's time.
 
-**J. Save** `research/market-research-<yyyy-mm>.md`: the research brief on top, then the customer voice by kind, the competitor table with links, the pattern, and the 10 angles each with its evidence and C. Update "Current step" and "Next step" in the profile.
+**J. Save** `research/market-research-<yyyy-mm>.md`: the research brief on top, then "For the offer" (the #1 fear and top 3 objections in their words, competitors' first steps, prices and guarantees, and the gap none of them fills), the customer voice by kind, the competitor table with links, the pattern, and the 10 angles each with its evidence and C. Update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - Customer words beat competitor words beat ours.
@@ -56,7 +56,7 @@ The six Cs, in order of proof (`reference/six-c.md`). One batch, two days at mos
 3. The customer voice, by kind, quoted and tagged with its C.
 4. The competitor table (with links) and the pattern.
 5. 10 angles, each with its evidence.
-6. Next: "Next is E `idea-sheet`. Shall I start it?"
+6. Next: "Next is D `offer-check`, built from this research. Shall I start it?" (E `idea-sheet` if the offer is already locked and the research doesn't change it.)
 
 Statuses: `pass` (done test passes, with C1–C3 material) · `hypothesis` (C1–C3 empty: outside research only) · `needs_data` (nothing to research: no material, no competitors found).
 

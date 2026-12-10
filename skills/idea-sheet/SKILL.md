@@ -8,7 +8,7 @@ description: Plans the next round of Meta ads (angle, format and offer for each)
 Step E of the engine (Part 2, Creative). Say "Step E.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After D `market-research`, or straight away if they know their market.
+- After C `market-research`, or straight away if they know their market.
 - Every new test round, including when Q `next-iterations` asks for replacements.
 Next skill: F `hooks-and-scripts`.
 
@@ -18,7 +18,7 @@ Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer
   1. What do you sell, to whom, and what's the next step you want people to take?
   2. What do customers say they love, and what nearly stopped them buying?
   3. What can you film or photograph (you on camera, the work, the product, nothing)?
-- No research file? Run D `market-research` first; customer words are what this sheet is built from.
+- No research file? Run C `market-research` first; customer words are what this sheet is built from.
 
 ## Steps
 **A. Gather angles and proven formats.** Angles from the sources in order (`reference/idea-grid.md`, "Where angles come from"), each as a kind + one line, quoting customer words where you have them. Proven formats from the research's competitor table (`idea-grid.md`, "Proven formats first"): advertiser, days, link, layout.
@@ -31,7 +31,7 @@ Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer
 
 **D. Fit the formats to what they can make.** Only formats they can actually produce this week. No one on camera → text on screen, voiceover, images.
 
-**E. One offer (HOME O).** The locked offer from the profile (C `offer-check`) for every ad in the round, word for word, plus the true believability lines, so the hooks and formats are compared fairly. No offer yet → run C `offer-check` first.
+**E. One offer (HOME O).** The locked offer from the profile (D `offer-check`) for every ad in the round, word for word, plus the true believability lines, so the hooks and formats are compared fairly. No offer yet → run D `offer-check` first.
 
 **F. Save.** `scripts/idea-sheet-round-<n>.md`, with spares listed for next round. Update "Current step" and "Next step" in the profile.
 

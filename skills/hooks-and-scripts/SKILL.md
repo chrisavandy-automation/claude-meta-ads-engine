@@ -14,7 +14,7 @@ Next skill: G `ad-check`.
 
 ## Inputs
 Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-round-*.md` first (it holds each ad's hook type, recipe and the offer).
-- **No offer locked?** Run C `offer-check` first; HOME needs one fixed offer.
+- **No offer locked?** Run D `offer-check` first; HOME needs one fixed offer.
 - **No idea sheet?** Ask for the angle and format of each ad, or run E `idea-sheet` quickly.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, where, and what's the first step you offer?

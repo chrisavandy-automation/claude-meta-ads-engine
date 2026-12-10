@@ -6,8 +6,8 @@
 |---|---|---|---|
 | A | `get-started` | Start | Where am I, and where should I begin? |
 | B | `numbers-first` | 1 Foundations | What can I afford to pay for a lead, and when do I switch an ad off? |
-| C | `offer-check` | 1 Foundations | What's the first step my ads ask for, and is it strong enough? |
-| D | `market-research` | 2 Creative | What do my customers say, what do they buy on, and which ads in my market have run longest? (the 6C research, one batch) |
+| C | `market-research` | 1 Foundations | What do my customers say, what do they buy on, and which ads in my market have run longest? (the 6C research, one batch) |
+| D | `offer-check` | 1 Foundations | What's the first step my ads ask for, and is it strong enough? (built from the research) |
 | E | `idea-sheet` | 2 Creative | What should my next ads be about, which hook and offer, and how many can I afford to test? |
 | F | `hooks-and-scripts` | 2 Creative | What do I say in the first 3 seconds, and after that? |
 | G | `ad-check` | 2 Creative | Will this ad work, and is it allowed? |
@@ -30,11 +30,11 @@
 ## Where to start
 | You are… | Start at | Then |
 |---|---|---|
-| Never run ads | B `numbers-first` | C (foundations), then Part 2 (D → H) to make the ads, then Part 3 (I → J → K → L → M) to set up and launch. A brand-new ad account can take days to verify, so start I `account-setup` early, alongside Part 2 |
+| Never run ads | B `numbers-first` | C research then D offer (the offer is built from the research), then Part 2 (E → H) to make the ads, then Part 3 (I → J → K → L → M) to set up and launch. A brand-new ad account can take days to verify, so start I `account-setup` early, alongside Part 2 |
 | Running ads, results are poor | S `why-not-working` | It sends you to the part that's broken |
 | Running ads, they work, you want more | V `weekly-readout` | R `scale-check` |
 | Just want to understand your account | V `weekly-readout` | Whatever it flags |
-| Need new ads made | D `market-research` (C `offer-check` first if there's no offer yet) | E → F → G → H, then I → M to set up and launch |
+| Need new ads made | C `market-research` (then D `offer-check` if there's no offer yet) | E → F → G → H, then I → M to set up and launch |
 | Ads made, about to launch | I `account-setup` (K `campaign-structure` if the account and pixel are done) | J → K → L → M |
 
 Anyone who hasn't done B `numbers-first` gets sent there before Parts 4 and 5, because "is this ad winning?" has no answer without a target.

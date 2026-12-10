@@ -1,6 +1,6 @@
 # The idea sheet
 
-An ad is three choices: **what it says** (the angle and hook), **how it looks** (the format), and **what it asks for** (the offer). For local ads the offer is locked (C `offer-check`) and the same in every ad, so a round tests hooks and formats.
+An ad is three choices: **what it says** (the angle and hook), **how it looks** (the format), and **what it asks for** (the offer). For local ads the offer is locked (D `offer-check`) and the same in every ad, so a round tests hooks and formats.
 
 The idea sheet makes HOME's two decisions: **H**, which kind of hook each ad opens with, and **O**, the offer it asks for. F `hooks-and-scripts` then writes the words: the hook lines, **M** (make it real, the body) and **E** (easy yes, the close).
 
@@ -11,7 +11,7 @@ Then fill the rows **proven first**: put each angle on a proven format it fits. 
 
 ## Where angles come from (best first)
 1. **Customers' own words:** reviews (yours and competitors'), sales calls, emails, comments, the questions people ask before buying.
-2. **What's working:** your own winning ads (Part 4), and the long runners from D `market-research`.
+2. **What's working:** your own winning ads (Part 4), and the long runners from C `market-research`.
 3. **The business:** what's different about it, the proof it has, the guarantee it can really give.
 
 ## Five kinds of angle to cover across a round
@@ -44,7 +44,7 @@ Most used: on video H1, then H2 and H4; on statics H3 and H5, with H4 working ac
 **Recipe** (the shape the script will take): video R1 local call-out · R2 point and teach · R3 result first · R4 lift the lid · R5 text over footage; static R6 problem stack · R7 wanted poster · R8 offer headline · R9 same house (before and after) · R10 quiet question.
 
 ## HOME O: the offer
-One offer for the whole round: the locked first step from C `offer-check`, word for word, so the hooks are compared fairly. Note the one or two believability lines each ad will carry (fixed price, guarantee, no salesmen) and only ones that are true.
+One offer for the whole round: the locked first step from D `offer-check`, word for word, so the hooks are compared fairly. Note the one or two believability lines each ad will carry (fixed price, guarantee, no salesmen) and only ones that are true.
 
 ## Formats
 Each format links to a HOME recipe (F `hooks-and-scripts`, `reference/home.md`); real examples of each are in the free Ad Format Library by Agency Club.

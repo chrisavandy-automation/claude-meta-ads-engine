@@ -7,7 +7,26 @@ The idea sheet makes HOME's two decisions: **H**, which kind of hook each ad ope
 ## Proven formats first
 Before filling the sheet, list the **proven formats** from the research's competitor table (rules of thumb, section 5): ads running 30+ days, ads the advertiser made new versions of, and layouts 2+ advertisers run. For each: the advertiser, days running, the link, and its layout in one line ("question headline + real photo of the problem + circle").
 
-Then fill the rows **proven first**: put each angle on a proven format it fits. Only after that, at most 1–2 rows are **to try** (a format nobody in the market has proven yet). Mirror the layout, never the words, pictures or logo. A long run is a sign, not proof: two advertisers landing on the same layout is a stronger one.
+Then fill the rows **proven first**: put each angle on a proven format it fits. Mirror the layout, never the words, pictures or logo. A long run is a sign, not proof: two advertisers landing on the same layout is a stronger one.
+
+## Template, recreate or wildcard
+Every row starts from something real. Nothing is freestyled.
+| Source | When | What happens next |
+|---|---|---|
+| **Template** | A proven competitor ad matches a format card in the templates folder (same layout and beats, different words or colours) | Scripts are written into that card's slots; I `produce-ads` makes it from the card |
+| **Recreate** | A strong proven ad with no card yet | I `produce-ads` first breaks the competitor ad down into a new card (layout, type, beats, timing; never its words, pictures or logo), saves it to the templates folder, then makes ours from it. The folder grows every round |
+| **Wildcard** | At most one per round: a card in the folder that nobody in this market runs yet | Made like a template; it's the round's experiment, so it's always shown to the user first (gate level 1) |
+
+The free **Ad Format Library by Agency Club** ([formats.agencyclub.co](https://formats.agencyclub.co)) is a good place to find proven local formats to recreate; link to it and credit it, never copy its ads.
+
+## Statics and video
+Decide the split before the rows (rules of thumb, section 5, "Statics v video"). Video comes in four kinds, set by who or what's on screen, and the card says which:
+| Kind | On screen | Needs |
+|---|---|---|
+| Motion | Text, photos, cards, a voiceover; nobody on camera | Photos or footage of the work, or nothing for text-only |
+| Presenter | A person talking to camera (owner, staff, a paid creator, or an AI presenter) | Someone to film, or the user's yes to an AI presenter |
+| Real footage | The job itself, filmed (walkthroughs, before and after reveals) | Footage the business films |
+| Mixed | A presenter plus footage (picture in picture, side by side) | Both |
 
 ## Where angles come from (best first)
 1. **Customers' own words:** reviews (yours and competitors'), sales calls, emails, comments, the questions people ask before buying.
@@ -46,8 +65,8 @@ Most used: on video H1, then H2 and H4; on statics H3 and H5, with H4 working ac
 ## HOME O: the offer
 One offer for the whole round: the locked first step from D `offer-check`, word for word, so the hooks are compared fairly. Note the one or two believability lines each ad will carry (fixed price, guarantee, no salesmen) and only ones that are true.
 
-## Formats
-Each format links to a HOME recipe (F `hooks-and-scripts`, `reference/home.md`); real examples of each are in the free Ad Format Library by Agency Club.
+## Format families
+A card in the templates folder is one exact layout inside one of these families. Each family links to a HOME recipe (F `hooks-and-scripts`, `reference/home.md`); real examples of each are in the free Ad Format Library by Agency Club.
 | Format | Good for | Needs |
 |---|---|---|
 | Talking to camera | Trust, explaining, services | A person, a phone, a quiet room |
@@ -63,10 +82,10 @@ Each format links to a HOME recipe (F `hooks-and-scripts`, `reference/home.md`);
 ```
 # Idea sheet · <business> · round <n> (<date>)
 Offer in this round (HOME O): <the locked offer, word for word> · believability lines: <true ones only>
-What we're testing: <angles | formats | one angle in several formats>
+What we're testing: <angles | formats | one angle in several formats> · split: <s> statics, <v> videos
 Proven formats in this market: <advertiser · days · link · layout, one line each>
 
-| # | Proven or to try | Modelled on (link) | Angle (kind + one line) | Hook type (H1–H11) + hook idea | Recipe (R1–R10) | Format | Proof it uses | Source of the idea |
+| # | Static or video | Format card (or ad to recreate, link) | Template, recreate or wildcard | Angle (kind + one line) | Hook type (H1–H11) + hook idea | Recipe (R1–R10) | Proof it uses | Source of the idea |
 |---|---|---|---|---|---|---|---|---|
 | 1 | | | | | | | | |
 ...

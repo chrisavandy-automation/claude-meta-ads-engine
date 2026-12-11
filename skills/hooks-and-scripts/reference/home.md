@@ -78,4 +78,4 @@ Pick a recipe, write 1–3 hooks for it (rules of thumb, section 5), and keep th
 - **Edit:** hard cuts, a new shot every 1.5–5 s after the hook; wipe or blur for before → after. Most land at 30–35 s.
 
 ## Tag every ad
-Every ad gets its HOME tags in the tracker: ad code · hook code · recipe (e.g. `FQ12-V01 · H1 · R1`). Then N `tracking-sheet` and O `kill-or-keep` can say which hooks win, and Q `next-iterations` makes new versions by swapping the hook and keeping the body.
+Every ad gets its HOME tags in the tracker: ad code · hook code · recipe (e.g. `FQ12-V01 · H1 · R1`). Then O `tracking-sheet` and P `kill-or-keep` can say which hooks win, and R `next-iterations` makes new versions by swapping the hook and keeping the body.

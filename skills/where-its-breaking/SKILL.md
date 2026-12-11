@@ -5,12 +5,12 @@ description: Finds the step where a Meta ad loses people (scroll, watch, click, 
 
 # Is a losing ad failing at the hook, the middle, the click or the page?
 
-Step P of the engine (Part 4, Analyse). Say "Step P.<letter>: <name>" as each step runs.
+Step Q of the engine (Part 4, Analyse). Say "Step Q.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After O `kill-or-keep`, for ads switched off, watched or tired.
+- After P `kill-or-keep`, for ads switched off, watched or tired.
 - Any time an ad or the whole account is underperforming and they want to know why.
-Next skill: Q `next-iterations` (ad-level fixes), G `ad-check` (rewrite), J `pixel-and-events` (numbers don't add up), or S `why-not-working` (every ad weak at once).
+Next skill: R `next-iterations` (ad-level fixes), G `ad-check` (rewrite), K `pixel-and-events` (numbers don't add up), or T `why-not-working` (every ad weak at once).
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` first.
@@ -39,14 +39,14 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 - Compare with the account's own ads first, the starting points second.
 - The earliest broken step is the one to fix; fixing a later step won't help if people never get there.
 - Under ~1,000 impressions: `hypothesis`, not a verdict.
-- Every ad broken at the same step → it's not the ads; send to S `why-not-working`.
-- Results Meta reports far below real enquiries (or above) → tracking first (J `pixel-and-events`).
+- Every ad broken at the same step → it's not the ads; send to T `why-not-working`.
+- Results Meta reports far below real enquiries (or above) → tracking first (K `pixel-and-events`).
 
 ## Output
 1. One line per ad: "<code>: breaks at <step> (<measure> <value> v <account average>). Change: <one thing>."
 2. The table of rates per ad, with the break marked.
 3. The pattern in one or two lines, and any superpair.
-4. Next: Q `next-iterations` with the changes.
+4. Next: R `next-iterations` with the changes.
 
 Statuses: `pass` · `hypothesis` (too little data) · `needs_data`.
 

@@ -5,7 +5,7 @@ description: One page a week on the Meta ads: on target or not, what to switch o
 
 # What happened this week, and what do I do next?
 
-Step V of the engine (Readout). Say "Step V.<letter>: <name>" as each step runs.
+Step W of the engine (Readout). Say "Step W.<letter>: <name>" as each step runs.
 
 ## When it runs
 - Once a week, by hand or on a schedule the user sets up.

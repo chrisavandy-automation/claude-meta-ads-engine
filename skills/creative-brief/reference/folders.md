@@ -10,7 +10,8 @@ my-ads/
   photos/               real job photos and footage, one folder per job (before, during, after)
   research/             market-research-<yyyy-mm>.md
   scripts/              idea-sheet-round-<n>.md, scripts-round-<n>.md, ad checks
-  creative/             briefs-round-<n>.md, static prompts, finished ad files
+  templates/            one folder per format: card.md (what it is, slots, what it needs, the reference ad and who ran it), plus a locked template file if you have one
+  creative/             briefs-round-<n>.md, round-<n>/ (finished ads named by ad code), made-round-<n>.md
   campaigns/            test-plan-<yyyy-mm>.md, build-sheet-<campaign>.md, retargeting-plan.md
   reports/              ads-tracker.md, ads-dashboard.html, readouts/<yyyy-mm-dd>.md
 ```

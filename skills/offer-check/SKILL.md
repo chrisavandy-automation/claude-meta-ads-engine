@@ -10,8 +10,8 @@ Step D of the engine (Part 1, Foundations). Say "Step D.<letter>: <name>" as eac
 ## When it runs
 - New to ads, after C `market-research`: the offer is built from the research, never before it.
 - Before any new round of ads (E `idea-sheet` holds this offer fixed).
-- S `why-not-working` finds the offer is the problem.
-Next skill: E `idea-sheet` (new to ads), or back to the skill that sent them here. A brand-new ad account can take days to verify: if there isn't one yet, start I `account-setup` now too.
+- T `why-not-working` finds the offer is the problem.
+Next skill: E `idea-sheet` (new to ads), or back to the skill that sent them here. A brand-new ad account can take days to verify: if there isn't one yet, start J `account-setup` now too.
 
 ## Inputs
 Read `my-ads-profile.md` and the latest `market-research-*.md`, its brief and "For the offer" section first (the #1 fear, the objections, competitors' first steps, the wedge).
@@ -49,7 +49,7 @@ Read `my-ads-profile.md` and the latest `market-research-*.md`, its brief and "F
 1. One line: "Your offer: <offer line>. Believable because: <line>. What happens next: <line>."
 2. The five-part score for the old offer and the new one, then one line: "Clears the bar: yes" or "Clears the bar: no, <part> is <score>; fix: <one change>".
 3. The three options with what each costs, and why the chosen one won.
-4. Next: "Next is E `idea-sheet`. No ad account yet? Start I `account-setup` alongside, as it can take days."
+4. Next: "Next is E `idea-sheet`. No ad account yet? Start J `account-setup` alongside, as it can take days."
 
 Statuses: `pass` (clears the bar, built on the research) · `hypothesis` (no research yet) · `fix` (below the bar, or current offer missing parts) · `needs_data` (don't know what they can give).
 

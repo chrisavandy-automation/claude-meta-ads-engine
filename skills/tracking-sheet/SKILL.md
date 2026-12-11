@@ -5,13 +5,13 @@ description: Keeps the Meta ads tracking sheet: target v actual, daily log of ch
 
 # Am I on target?
 
-Step N of the engine (Part 4, Analyse). Say "Step N.<letter>: <name>" as each step runs.
+Step O of the engine (Part 4, Analyse). Say "Step O.<letter>: <name>" as each step runs.
 
 ## When it runs
 - The day a campaign goes live (set up).
 - Every 2–3 days while testing (rules of thumb, section 2), and at month end.
-- Before O `kill-or-keep`, so decisions use up-to-date numbers.
-Next skill: O `kill-or-keep`.
+- Before P `kill-or-keep`, so decisions use up-to-date numbers.
+Next skill: P `kill-or-keep`.
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` (if it exists) first.
@@ -46,12 +46,12 @@ Read `my-ads-profile.md` and `ads-tracker.md` (if it exists) first.
 - The sheet's sales and money in come from the user's records, not Meta's estimates; say when they're missing.
 - "On target" means cost per result at or under target, from the profile.
 - Month to date compares with the target pro rata (day 10 of 30 = a third of the month's target).
-- If Meta's lead count and the user's real lead count differ by more than a few, flag it: that's a tracking question for J `pixel-and-events`.
+- If Meta's lead count and the user's real lead count differ by more than a few, flag it: that's a tracking question for K `pixel-and-events`.
 
 ## Output
 1. One line: "<Month> so far: <spend> spent, <n> results at <cost> each (target <target>). <On|ahead of|behind> target."
 2. The updated parts of the sheet (month block, new log rows, ad tracker).
-3. Next: "Next is O `kill-or-keep`, to decide what stays on. Shall I run it?"
+3. Next: "Next is P `kill-or-keep`, to decide what stays on. Shall I run it?"
 
 Statuses: `pass` · `needs_data` (no targets, or no numbers for the period).
 

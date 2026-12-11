@@ -3,11 +3,11 @@
 One page a week that says how the ads did against target and what to do next. It runs the analysis skills in order, so the user doesn't have to.
 
 ## What it runs, in order
-1. N `tracking-sheet`: updates the numbers, including calls and sales from connected tools
-2. O `kill-or-keep`: verdict per ad (switches off only under standing permission, or asks)
-3. P `where-its-breaking`: only for ads marked switch off or tired
-4. R `scale-check`: ready? next budget? (raises only under standing permission, or asks)
-5. U `optimise-for-the-goal`: quick count of the deeper event; only mentioned if it's time
+1. O `tracking-sheet`: updates the numbers, including calls and sales from connected tools
+2. P `kill-or-keep`: verdict per ad (switches off only under standing permission, or asks)
+3. Q `where-its-breaking`: only for ads marked switch off or tired
+4. S `scale-check`: ready? next budget? (raises only under standing permission, or asks)
+5. V `optimise-for-the-goal`: quick count of the deeper event; only mentioned if it's time
 
 ## The page
 ```

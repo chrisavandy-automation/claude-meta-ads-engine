@@ -1,6 +1,6 @@
 # Static ads: a ready-to-paste image prompt
 
-For every static ad, the brief is a prompt the user pastes into an image tool (Gemini, ChatGPT, or similar), one per size. No design skills needed. A designer or Canva works just as well from the same prompt.
+For a static ad with no locked template, the picture is made from a prompt: Claude runs it (Claude Code with Treg), or the user pastes it into an image tool (Gemini, ChatGPT, or similar), one per size. The layout comes from the ad's format card: describe it exactly, slot by slot. A designer or Canva works just as well from the same prompt.
 
 ## First: real photo, or generated?
 Ask once per ad: **"Use a real photo of your work, or generate the picture?"**
@@ -11,6 +11,7 @@ Ask once per ad: **"Use a real photo of your work, or generate the picture?"**
 Read `brand/` and the profile: logo (attach it if they want it on the image), colours as hex codes, font style (bold sans, condensed caps, calm serif). No brand yet: one strong colour on white or on the photo is enough.
 
 ## The five static recipes (HOME R6–R10)
+Use these only to describe the words' job; the layout itself comes from the card.
 | Recipe | Layout to describe in the prompt |
 |---|---|
 | R6 Problem stack | Clean background; a small "who" tag at the top ("Romford homeowners"); a big question or problem line; an answer line; an offer bar; a small proof line (review score, guarantee) |
@@ -48,7 +49,7 @@ Photo-realistic, no extra text, no made-up logos, spell every word exactly as gi
 Only in Claude Code, and only if Treg's tools are available (the treg plugin installed and signed in). In the Claude app, skip this section entirely and don't suggest installing Treg: hand over the prompts.
 1. Find an image model in Treg's catalog that takes a reference photo and renders text well (search "generate an ad image from a photo"; Gemini Image and GPT Image are the usual picks). Read the price per image.
 2. Before generating, say the cost once for the batch: "That's <n> images at about <price> each from your Treg balance. Go?" Generate only on a yes.
-3. Send the same prompt as above, with the real job photo attached. Save each result to `creative/` named by ad code and size (`FQ12-S01-4x5.png`, `FQ12-S01-9x16.png`).
+3. Send the same prompt as above, with the real job photo attached. Save each result to `creative/round-<n>/` named by ad code and size (`FQ12-S01-4x5.png`, `FQ12-S01-9x16.png`).
 4. Run the check below on each image; re-run with "fix only <the problem>" if needed (that's another small charge: say so).
 Out of balance or no Treg: hand over the prompts instead.
 

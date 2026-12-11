@@ -1,6 +1,23 @@
 # The creative brief
 
-One brief per ad, for whoever makes it: the business owner on a phone, a video editor, a designer, or an AI image or video tool. A brief that leaves nothing to guess saves a reshoot.
+Two parts. **The concept page** is what the user picks from: one per ad, so they see exactly what will be made before anything is. **The hand-over briefs** go to whoever makes it when that's a person (the owner on a phone, an editor, a designer). A brief that leaves nothing to guess saves a reshoot.
+
+## The concept page (one per ad)
+```
+## <ad code> · <angle in a line> · <static | motion | presenter | real footage | mixed>
+Copies: <format card name> (templates folder) | recreate: <competitor, link, days running>
+Reference: <link or picture of the card's reference ad, side by side with our plan>
+Words, slot by slot:
+  <slot>: "<words>"
+  <slot>: "<words>"
+Picture: <real photo: photos/<job>/<file> | AI: <the scene in a line>>
+Video beats (video only): <time> · <what's said> · <what's on screen>
+Rough cut: <link, or "none (no video tools here)">
+Made by: <Claude (which tool) | owner on phone | editor | designer>
+AI-made assets: <none | list> (for Meta's AI disclosure)
+Cost: <£0 | about <amount> for <what>>
+Pick: [ ] make it  [ ] change: ____  [ ] drop
+```
 
 ## Video brief
 ```
@@ -28,7 +45,7 @@ Examples to look at: <links to ads with the feel you want>
 Files back: <ad code>-A-9x16.mp4, <ad code>-A-4x5.mp4, and the same for B and C
 ```
 
-## Image or carousel brief (for a designer; for an image tool use `static-prompts.md`)
+## Image or carousel brief (for a designer; Claude's own image prompts are in I `produce-ads`)
 ```
 ## <ad code> · <angle> · <single image | carousel>
 Made by: <owner | designer | AI tool>
@@ -60,4 +77,4 @@ Files back: <ad code>-4x5.jpg, <ad code>-9x16.jpg
 
 ## AI tools
 - Use them for anything: backgrounds, b-roll, voiceovers, AI presenters and UGC-style creators, whole ads. The brief works the same way; put the prompts or the tool's settings where the shot list would go.
-- Note on the brief which assets are AI-made: Meta asks advertisers to declare AI-made or AI-edited media in some regions, and L `launch-build` sets it from this note.
+- Note on the brief which assets are AI-made: Meta asks advertisers to declare AI-made or AI-edited media in some regions, and M `launch-build` sets it from this note.

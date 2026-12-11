@@ -5,16 +5,17 @@ description: Builds or sharpens the first step a local business's ads ask for (f
 
 # What's the first step my ads ask for, and is it strong enough?
 
-Step C of the engine (Part 1, Foundations). Say "Step C.<letter>: <name>" as each step runs.
+Step D of the engine (Part 1, Foundations). Say "Step D.<letter>: <name>" as each step runs.
 
 ## When it runs
-- New to ads, after B `numbers-first`.
+- New to ads, after C `market-research`: the offer is built from the research, never before it.
 - Before any new round of ads (E `idea-sheet` holds this offer fixed).
-- S `why-not-working` finds the offer is the problem.
-Next skill: D `market-research` (new to ads), or back to the skill that sent them here. A brand-new ad account can take days to verify: if there isn't one yet, start I `account-setup` now too.
+- T `why-not-working` finds the offer is the problem.
+Next skill: E `idea-sheet` (new to ads), or back to the skill that sent them here. A brand-new ad account can take days to verify: if there isn't one yet, start J `account-setup` now too.
 
 ## Inputs
-Read `my-ads-profile.md` and the latest `market-research-*.md` (competitor offers, customer objections) if they exist.
+Read `my-ads-profile.md` and the latest `market-research-*.md`, its brief and "For the offer" section first (the #1 fear, the objections, competitors' first steps, the wedge).
+- **No research file?** Run C `market-research` first, then come back. If the user wants an offer now anyway, build it from the quick questions below and mark it `hypothesis` until the research is done.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, and roughly what's a typical job worth?
   2. What do you offer people now before they buy (quote, visit, survey, nothing)?
@@ -24,9 +25,9 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` (competitor offer
 ## Steps
 **A. The current offer.** Write down what they offer now, in their words. Score it on the five parts in `reference/offers.md` (what they get, why it's worth it, why believe it, how easy, why now): `strong`, `weak` or `missing`.
 
-**B. What the market offers.** From the research file (or a quick look at 5–10 competitor ads): what first steps competitors use, and which one most of them use. The aim is a step that stands out, not the same "free quote" as everyone.
+**B. What the research says.** From the research file: the #1 fear and the top objections in the customers' words, the first steps competitors use (and which one most of them use), and the wedge. The aim is a step that answers the fear and stands out, not the same "free quote" as everyone.
 
-**C. Three options.** Draft three first steps from different kinds in "Kinds of first step", each built from what the business can genuinely give, each answering the customer's biggest worry.
+**C. Three options.** Draft three first steps from different kinds in "Kinds of first step", each built from what the business can genuinely give, each answering the #1 fear or a top objection from the research, quoted next to it. At least one leans on the wedge.
 
 **D. Check each pays.** Against B `numbers-first`: what each costs the business per lead and per job won. Drop any that doesn't fit.
 
@@ -38,6 +39,7 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` (competitor offer
 
 ## Decision rules
 - No sign-off below the bar: the five-part score comes before the sign-off question, every time.
+- Built from the research: each option names the fear or objection it answers, in the customers' words.
 - One offer per test round; it changes only when the ads say the offer is the problem.
 - Nothing promised that the business can't honour.
 - Values and deadlines only if they're true; anything else gets a heads-up.
@@ -47,9 +49,9 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` (competitor offer
 1. One line: "Your offer: <offer line>. Believable because: <line>. What happens next: <line>."
 2. The five-part score for the old offer and the new one, then one line: "Clears the bar: yes" or "Clears the bar: no, <part> is <score>; fix: <one change>".
 3. The three options with what each costs, and why the chosen one won.
-4. Next: "Next is D `market-research` (or E `idea-sheet` if the research is done). No ad account yet? Start I `account-setup` alongside, as it can take days."
+4. Next: "Next is E `idea-sheet`. No ad account yet? Start J `account-setup` alongside, as it can take days."
 
-Statuses: `pass` (clears the bar) · `fix` (below the bar, or current offer missing parts) · `needs_data` (don't know what they can give).
+Statuses: `pass` (clears the bar, built on the research) · `hypothesis` (no research yet) · `fix` (below the bar, or current offer missing parts) · `needs_data` (don't know what they can give).
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.

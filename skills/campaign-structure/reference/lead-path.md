@@ -24,4 +24,4 @@ Where does someone go when they tap the ad? For most local businesses starting o
 Whatever they choose, **speed matters most**: a lead called within minutes is far more likely to book than one called the next day. Write the reply time into the profile; if it's slow, keep the form stricter (more qualifying questions) and say so.
 
 ## When to use your own page instead
-They already have a page that turns visitors into enquiries, or the job is big and unfamiliar enough to need explaining first. Then: Leads → Website, with the pixel and events from J `pixel-and-events`.
+They already have a page that turns visitors into enquiries, or the job is big and unfamiliar enough to need explaining first. Then: Leads → Website, with the pixel and events from K `pixel-and-events`.

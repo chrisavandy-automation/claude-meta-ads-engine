@@ -5,13 +5,13 @@ description: Plans the layout of a Meta ads test campaign: objective, structure,
 
 # How should the test campaign be laid out?
 
-Step K of the engine (Part 3, Campaign set-up). Say "Step K.<letter>: <name>" as each step runs.
+Step L of the engine (Part 3, Campaign set-up). Say "Step L.<letter>: <name>" as each step runs.
 
 ## When it runs
-- New to ads, after J `pixel-and-events`.
-- Ads are made (Part 2) and about to go live.
+- New to ads, after K `pixel-and-events`.
+- Ads are made (Part 2, I `produce-ads`) and about to go live.
 - Starting a fresh test round on an account that's already running.
-Next skill: L `launch-build`.
+Next skill: M `launch-build`.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -25,7 +25,7 @@ Read `my-ads-profile.md` first.
 ## Steps
 **A. Lead path.** Meta's own form or their own page (`reference/lead-path.md`). Default to Meta's form unless they already have a page that converts; write the choice to the profile.
 
-**A2. Objective and event.** Match the lead path to a row in "Pick the objective from the funnel" (`reference/structures.md`). Website path: check the event was proven in J `pixel-and-events`; if not, stop and send them back. Meta's form: plan the form (`reference/lead-path.md`, "Setting up the form well") and how the leads will reach them.
+**A2. Objective and event.** Match the lead path to a row in "Pick the objective from the funnel" (`reference/structures.md`). Website path: check the event was proven in K `pixel-and-events`; if not, stop and send them back. Meta's form: plan the form (`reference/lead-path.md`, "Setting up the form well") and how the leads will reach them.
 
 **B. Shape.** Daily budget ÷ the per-ad floor (rules of thumb, section 2) = how many ads it can fund fairly. 3 or more → fair test. Fewer → small-budget start. Write the reason in one line.
 
@@ -49,13 +49,13 @@ Read `my-ads-profile.md` first.
 ## Output
 1. One line: "<Objective> campaign, <shape>, <n> ads at <budget> a day, optimising for <event>."
 2. The test plan: campaign, ad sets (name, location, budget, ad code), settings, switch-off line, review day.
-3. Next: "Next is L `launch-build`, the click-by-click sheet. Shall I start it?"
+3. Next: "Next is M `launch-build`, the click-by-click sheet. Shall I start it?"
 
 Statuses: `pass` (plan ready) · `fix` (event not proven, or fewer than 3 ads) · `needs_data` (no target or budget).
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
-- This plans; building is L `launch-build`. Reads the ad account freely. Only L `launch-build` creates (unpublished drafts, after the user's yes); only M `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
+- This plans; building is M `launch-build`. Reads the ad account freely. Only M `launch-build` creates (unpublished drafts, after the user's yes); only N `ready-to-launch` publishes (when the user asks); only P `kill-or-keep` switches ads off and only S `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Starting points, not laws: say that the per-ad budget and the 5-ad round are where to start, and their results will move them.
 - Special ad categories are Meta's rule, not a suggestion; when in doubt, check Meta's current list with them.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

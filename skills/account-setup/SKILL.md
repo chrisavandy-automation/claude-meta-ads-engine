@@ -5,14 +5,14 @@ description: Sets up or checks everything Meta needs before an ad can run (busin
 
 # Is my Meta account built properly?
 
-Step I of the engine (Part 3, Campaign set-up). Say "Step I.<letter>: <name>" as each step runs.
+Step J of the engine (Part 3, Campaign set-up). Say "Step J.<letter>: <name>" as each step runs.
 
 ## When it runs
 - New to ads, after B `numbers-first`.
 - Anything on launch day refuses to connect (pixel, page, Instagram, payment).
 - An ad account is restricted.
 - Giving someone else access.
-Next skill: J `pixel-and-events`.
+Next skill: K `pixel-and-events`.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -40,7 +40,7 @@ Read `my-ads-profile.md` first.
 - Currency or time zone wrong and the account has never spent: suggest a new ad account in the same portfolio now, before it has history.
 
 ## Output
-1. One line: "<n> of 9 done. Next fix: <piece>." or "All set. Next is J `pixel-and-events`."
+1. One line: "<n> of 9 done. Next fix: <piece>." or "All set. Next is K `pixel-and-events`."
 2. The checklist table: piece, status, what's wrong (if anything).
 3. Steps for the one current fix.
 
@@ -48,7 +48,7 @@ Statuses: `pass` · `fix` · `needs_data`.
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
-- Never creates, changes, assigns or deletes anything in their set-up; they click. Reads the ad account freely. Only L `launch-build` creates (unpublished drafts, after the user's yes); only M `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
+- Never creates, changes, assigns or deletes anything in their set-up; they click. Reads the ad account freely. Only M `launch-build` creates (unpublished drafts, after the user's yes); only N `ready-to-launch` publishes (when the user asks); only P `kill-or-keep` switches ads off and only S `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Never ask for passwords or login codes, and never suggest sharing a login. Access goes through the business portfolio.
 - Menus move: if a step doesn't match their screen, say so and help them find it, don't insist.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

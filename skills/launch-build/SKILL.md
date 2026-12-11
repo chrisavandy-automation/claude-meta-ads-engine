@@ -5,21 +5,21 @@ description: Turns a test plan into a build sheet, then builds the campaign in t
 
 # Build the campaign (as a draft)
 
-Step L of the engine (Part 3, Campaign set-up). Say "Step L.<letter>: <name>" as each step runs.
+Step M of the engine (Part 3, Campaign set-up). Say "Step M.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After K `campaign-structure` (the test plan), R `scale-check` (scaling campaign), T `retargeting` (retargeting campaign and audiences) or U `optimise-for-the-goal` (a new ad set on a deeper event).
+- After L `campaign-structure` (the test plan), S `scale-check` (scaling campaign), U `retargeting` (retargeting campaign and audiences) or V `optimise-for-the-goal` (a new ad set on a deeper event).
 - Any time they're about to build a campaign.
-Next skill: M `ready-to-launch`.
+Next skill: N `ready-to-launch`.
 
 ## Inputs
 Read `my-ads-profile.md` and the latest `campaigns/test-plan-<yyyy-mm>.md` first.
-- **No test plan?** Run K `campaign-structure` first (quickly, if they're in a hurry); the build comes from it.
+- **No test plan?** Run L `campaign-structure` first (quickly, if they're in a hurry); the build comes from it.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. The page and Instagram account the ads run under
   2. The dataset ID and the event
   3. The link each ad sends people to
-- Also needed: the ad files in both sizes, the words for each ad (or "write them" → F `hooks-and-scripts`), the button for each ad.
+- Also needed: the ad files in both sizes (from I `produce-ads`, in `creative/round-<n>/`), the words for each ad (or "write them" → F `hooks-and-scripts`), the button for each ad.
 - The Meta Ads connector. Not connected? Ask them to connect it (Settings → Connectors → Meta Ads). If they can't, the build is by hand from the sheet (step G).
 
 ## Steps
@@ -27,7 +27,7 @@ Read `my-ads-profile.md` and the latest `campaigns/test-plan-<yyyy-mm>.md` first
 
 **B. Fill the sheet.** Fill every field of the sheet in `reference/build-sheet.md` from the plan: campaign, ad sets (one row each), ads (one row each, with their codes from the campaign tag), the URL parameters line. Missing a file size → blocker.
 
-**B2. The form (Meta's form path).** Write the instant form into the sheet from K `campaign-structure`'s plan: form type (higher intent), intro, 2–4 qualifying questions, privacy link, thank-you screen with what happens next. The user builds the form in Ads Manager (the connector attaches an existing form by its ID); give the click path.
+**B2. The form (Meta's form path).** Write the instant form into the sheet from L `campaign-structure`'s plan: form type (higher intent), intro, 2–4 qualifying questions, privacy link, thank-you screen with what happens next. The user builds the form in Ads Manager (the connector attaches an existing form by its ID); give the click path.
 
 **C. Blockers.** Run "Before Publish" in `reference/build-sheet.md` against what's known. Anything that stops the build (no event proven, a missing file size, no link) goes at the top and the build waits.
 
@@ -52,13 +52,13 @@ Read `my-ads-profile.md` and the latest `campaigns/test-plan-<yyyy-mm>.md` first
 2. The filled build sheet (with IDs once built).
 3. What was built, read back from the account.
 4. The run report: what each tool call did, skipped or failed, and why.
-5. Next: "M `ready-to-launch` checks it; then I publish when you tell me to, or you press Publish."
+5. Next: "N `ready-to-launch` checks it; then I publish when you tell me to, or you press Publish."
 
 Statuses: `pass` (built as draft, or sheet ready to build by hand) · `fix` (blockers listed) · `needs_data` (no test plan, files or links).
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
-- Builds only as an unpublished draft (or paused), only after the user's yes. Never publishes or activates (that's M `ready-to-launch`, on the user's word), and never pauses, deletes or changes the budget of anything already in the account.
+- Builds only as an unpublished draft (or paused), only after the user's yes. Never publishes or activates (that's N `ready-to-launch`, on the user's word), and never pauses, deletes or changes the budget of anything already in the account.
 - The AI disclosure is the user's call: ask, never assume.
 - Menus move. Without the connector, if their screen doesn't match, find the setting by what it does.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

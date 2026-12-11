@@ -5,11 +5,11 @@ description: Finds the first thing to fix when Meta ads aren't hitting target at
 
 # Nothing is hitting target. What do I fix first?
 
-Step S of the engine (Part 5, Scale). Say "Step S.<letter>: <name>" as each step runs.
+Step T of the engine (Part 5, Scale). Say "Step T.<letter>: <name>" as each step runs.
 
 ## When it runs
 - An account with poor results across the board (the "results are poor" start in `get-started`).
-- P `where-its-breaking` finds every ad weak at the same step.
+- Q `where-its-breaking` finds every ad weak at the same step.
 - Costs climbed while scaling and adding winners didn't help.
 Next skill: whichever skill the first broken check points to.
 

@@ -5,7 +5,7 @@
 **Structure model:** one job per skill, grouped, each with the same six parts (`docs/skill-template.md`); numbers labelled as starting points; `needs_data` instead of guessing.
 
 ## The process, lettered (arms rule 0)
-A Get started → B Numbers → C Offer → D Account → E Pixel and events → F Campaign structure → G Launch build → H Ready-to-launch check → I Market research → J Idea sheet → K Hooks and scripts (HOME) → L Ad check → M Creative brief → N Tracking sheet → O Kill or keep → P Where it's breaking → Q Next versions → R Scale check → S Why it's not working → T Retargeting → U Optimise for the real result → V Weekly readout.
+Since 0.14.0 (11 Dec): Start A Get started · **Foundations** (AI leads, user checks) B Numbers → C Market research → D Offer check → E Idea sheet · **Creative** (user leads as creative director, gate levels in `shared/creative-gates.md`) F Hooks and scripts → G Ad check → H Creative brief → I Produce ads · **Campaign set-up** J Account → K Pixel and events → L Campaign structure → M Launch build → N Ready to launch · **Analyse** O Tracking sheet → P Kill or keep → Q Where it's breaking → R Next iterations · **Scale** S Scale check → T Why it's not working → U Retargeting → V Optimise for the goal · W Weekly readout. The skills table below keeps the 30 Nov letters for history; `skills/get-started/reference/engine-map.md` is the live map.
 
 ## Who starts where (get-started decides)
 | Situation | Start at |

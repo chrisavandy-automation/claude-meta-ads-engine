@@ -5,14 +5,14 @@ description: Sets up and tests Meta tracking: pixel, events, Conversions API, fo
 
 # Is Meta being told when someone becomes a lead or a customer?
 
-Step J of the engine (Part 3, Campaign set-up). Say "Step J.<letter>: <name>" as each step runs.
+Step K of the engine (Part 3, Campaign set-up). Say "Step K.<letter>: <name>" as each step runs.
 
 ## When it runs
-- New to ads, after I `account-setup`.
-- Before any campaign launches (M `ready-to-launch` sends people back here if tracking fails).
+- New to ads, after J `account-setup`.
+- Before any campaign launches (N `ready-to-launch` sends people back here if tracking fails).
 - Results in Ads Manager don't match real leads or sales.
-- S `why-not-working` suspects tracking.
-Next skill: K `campaign-structure`.
+- T `why-not-working` suspects tracking.
+Next skill: L `campaign-structure`.
 
 ## Inputs
 Read `my-ads-profile.md` first.
@@ -39,7 +39,7 @@ Read `my-ads-profile.md` first.
 
 ## Decision rules
 - An event only counts as working when they've seen it fire on the right page from their own test, not because the code is installed.
-- Optimise for the deepest event that will happen at least a few times a week at their budget. Below that, use the step before it (e.g. `Lead` instead of `Schedule`) and plan to switch later (U `optimise-for-the-goal`).
+- Optimise for the deepest event that will happen at least a few times a week at their budget. Below that, use the step before it (e.g. `Lead` instead of `Schedule`) and plan to switch later (V `optimise-for-the-goal`).
 - Instant forms, calls and messages: no website pixel needed for the first result; say so, and only set up the pixel for later steps if there's a website involved.
 - Duplicates or events on the wrong page are a blocker for launch. Missing server-side events are not (except online shops spending seriously).
 
@@ -52,7 +52,7 @@ Statuses: `pass` · `fix` · `needs_data` · `hypothesis` (looks right in code, 
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
-- Never changes their dataset, events, site or settings; they do it. Reads the ad account freely. Only L `launch-build` creates (unpublished drafts, after the user's yes); only M `ready-to-launch` publishes (when the user asks); only O `kill-or-keep` switches ads off and only R `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
+- Never changes their dataset, events, site or settings; they do it. Reads the ad account freely. Only M `launch-build` creates (unpublished drafts, after the user's yes); only N `ready-to-launch` publishes (when the user asks); only P `kill-or-keep` switches ads off and only S `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Test orders: suggest a cheap product or a refunded order; never a fake lead into a real client's CRM without telling them.
 - Privacy: advanced matching sends hashed customer details; tell them to make sure their privacy policy and cookie banner cover Meta tracking where the law requires it (UK and EU especially).
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

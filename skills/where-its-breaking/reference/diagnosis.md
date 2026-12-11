@@ -5,7 +5,7 @@ Follow the person's path: **see it → stop → watch → click → act on the p
 ## The path, step by step
 | Step | Measure | How to get it | Low means | Change |
 |---|---|---|---|---|
-| 1. Seen | CPM (cost per 1,000 views) | Meta reports it | High CPM: crowded market, narrow audience or a weak ad Meta shows less | Rarely the fix; check the audience isn't over-narrowed (K `campaign-structure`), then look at steps 2–4 |
+| 1. Seen | CPM (cost per 1,000 views) | Meta reports it | High CPM: crowded market, narrow audience or a weak ad Meta shows less | Rarely the fix; check the audience isn't over-narrowed (L `campaign-structure`), then look at steps 2–4 |
 | 2. Stopped (video) | Hook rate | 3-second plays ÷ impressions | The first 3 seconds / thumbnail don't stop the scroll | New hooks, a new first frame, a new thumbnail. Keep the body |
 | 3. Watched (video) | Hold rate | ThruPlays ÷ impressions | They stop, then leave: the middle loses them | Tighter body: cut the slow start, get to the problem faster, add movement and captions. Keep the hook |
 | 4. Clicked | Link click-through rate | Link clicks ÷ impressions | They watched but didn't want the next step | A clearer, easier or more worthwhile offer and ending; check the button and headline |
@@ -19,7 +19,7 @@ Image ads skip steps 2–3: use click-through rate as the first check.
 - **One ad weak where others are fine** → that ad's part (its hook, its middle, its ending).
 - **Strong early steps, weak result** → the ad attracts the wrong people: the hook promises something the offer doesn't deliver, or it's too broad ("free" with no qualifier). Sharpen who it's for.
 - **Weak early steps, good result** → a winner with room to grow: a better hook could bring more of the same people cheaper.
-- **Strong everywhere, then slipping** → tired: frequency up, results down. Make new versions (Q `next-iterations`).
+- **Strong everywhere, then slipping** → tired: frequency up, results down. Make new versions (R `next-iterations`).
 
 ## Superpairs
 Take the hook of the ad with the best hook rate and put it on the body of the ad with the best hold rate. Often the quickest new winner.

@@ -5,12 +5,12 @@ description: Plans a Meta retargeting campaign for people who visited, watched o
 
 # How do I win back people who looked but didn't act?
 
-Step T of the engine (Part 5, Scale). Say "Step T.<letter>: <name>" as each step runs.
+Step U of the engine (Part 5, Scale). Say "Step U.<letter>: <name>" as each step runs.
 
 ## When it runs
 - Once cold ads have been running long enough to have visitors (usually a few weeks).
 - The user asks for retargeting.
-Next skill: L `launch-build` (builds it as a draft), then M `ready-to-launch`.
+Next skill: M `launch-build` (builds it as a draft), then N `ready-to-launch`.
 
 ## Inputs
 Read `my-ads-profile.md` and the latest `market-research-*.md` first.
@@ -27,9 +27,9 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` first.
 
 **C. Campaign.** Settings from "The campaign", budget from rules of thumb section 4.
 
-**D. Ads.** One per reason people didn't act ("The ads"), using objections, reviews and proof from the research file. 3–6 ads. Hand the words to F `hooks-and-scripts` or write short ones here, then H `creative-brief` if they need making.
+**D. Ads.** One per reason people didn't act ("The ads"), using objections, reviews and proof from the research file. 3–6 ads. Hand the words to F `hooks-and-scripts` or write short ones here, then H `creative-brief` and I `produce-ads` if they need making.
 
-**E. Plan and hand over.** Save `campaigns/retargeting-plan.md` (audiences, campaign, budget, ads). L `launch-build` builds the audiences and campaign as a draft, after the user's yes.
+**E. Plan and hand over.** Save `campaigns/retargeting-plan.md` (audiences, campaign, budget, ads). M `launch-build` builds the audiences and campaign as a draft, after the user's yes.
 
 **F.** Update "Current step" and "Next step" in the profile.
 
@@ -42,12 +42,12 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` first.
 ## Output
 1. One line: "Retargeting <worth it now | not yet: reason>. Audiences: <n> (~<size>). Budget <x>/day. <n> ads, one per objection."
 2. The plan.
-3. Next: "L `launch-build` builds it as a draft. Shall I start?"
+3. Next: "M `launch-build` builds it as a draft. Shall I start?"
 
 Statuses: `pass` · `fix` (audiences too small) · `needs_data` (no pixel events yet).
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
-- Plans only; L `launch-build` creates audiences and the campaign, as drafts, after the user's yes.
+- Plans only; M `launch-build` creates audiences and the campaign, as drafts, after the user's yes.
 - No retargeting copy that implies you know personal details about the viewer ("Still thinking about your debt?"); Meta rejects it.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

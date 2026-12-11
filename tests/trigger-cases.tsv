@@ -9,7 +9,9 @@ market-research	Can you look at what ads my competitors are running on Facebook?
 idea-sheet	I need new ad ideas, my current ads are getting tired
 hooks-and-scripts	Write me a script for a 30 second video ad for my physio clinic
 ad-check	Will Meta approve this ad? "Struggling with back pain? Book a free assessment today"
-creative-brief	Make me a static ad image prompt I can paste into Gemini for my roofing offer
+creative-brief	Can you brief my video editor on the three ads we just wrote?
+produce-ads	Make me a static ad image prompt I can paste into Gemini for my roofing offer
+produce-ads	This competitor's ad has run for months, can you recreate the format for my driveway business?
 tracking-sheet	Am I on target this month with my Meta ads?
 kill-or-keep	Which of my Facebook ads should I turn off?
 where-its-breaking	My ad gets loads of clicks but no leads, why?

@@ -37,5 +37,5 @@ Browser tracking misses people (ad blockers, iPhone privacy settings). Server-si
 | Only PageView shows | Event line never added to the thank-you page, or the event setup tool rule doesn't match the URL |
 | Event fires on the wrong page | Event put on the form page, not the confirmation page |
 | Events doubled | Two pixels installed (plugin + pasted code), or browser + server without a shared event ID |
-| Dataset not offered when building an ad | Not assigned to you or not connected to the ad account (I `account-setup`) |
+| Dataset not offered when building an ad | Not assigned to you or not connected to the ad account (J `account-setup`) |
 | Booking event never arrives | Full code pasted instead of the dataset ID, or the booking tool's integration not switched on for that event type |

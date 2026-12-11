@@ -29,7 +29,7 @@ Meta's advertising rules change; these are the usual reasons ads get rejected or
 |---|---|
 | **Personal attributes** | The ad implies it knows something personal about the viewer: health, weight, money troubles, age, religion, sexuality, ethnicity ("Are you diabetic?", "Your debt is…"). Talk about the situation, not the person |
 | **Before-and-after** | Body or health before/after images, or results that imply everyone gets them |
-| **Health, money, jobs** | Promises of cures, guaranteed income, "get rich", or anything needing a special ad category that hasn't been set (K `campaign-structure`) |
+| **Health, money, jobs** | Promises of cures, guaranteed income, "get rich", or anything needing a special ad category that hasn't been set (L `campaign-structure`) |
 | **Guarantees** | Guaranteed results the business doesn't actually offer in writing |
 | **Fake buttons or notices** | Images of play buttons, close buttons, notifications or system messages that aren't real |
 | **Shock or sensational** | Graphic, scary or exaggerated content to grab attention |

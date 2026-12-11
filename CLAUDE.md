@@ -1,5 +1,6 @@
 # Claude Meta Ads Engine
 A free pack of Claude skills that walks local businesses (built on home improvement) through running Meta (Facebook and Instagram) ads with Claude, from never having run an ad to scaling. Built by Chris Vandy; given away free.
+- One engine (Chris, 11 Dec): the same skills Chris uses for agency clients and gives away. The only private part is his templates folder (reference ads and locked templates, in the Agency Drive); users build their own in `my-ads/templates/`. Phases: Foundations (data, AI leads), Creative (taste, the user leads; gate levels in `shared/creative-gates.md`), Campaign set-up, Analyse, Scale.
 - Start of a session: read `docs/next-up.md`. The plan: `docs/plan.md`. Layout: `README.md`.
 - Building or changing a skill here: run the `arms` skill (brain repo, `chrisavandy-automation/chris-vandy-brain`; attach it if missing).
 - Every skill has the same six parts (when it runs, inputs, lettered steps, decision rules, output, guardrails); template in `docs/skill-template.md`.

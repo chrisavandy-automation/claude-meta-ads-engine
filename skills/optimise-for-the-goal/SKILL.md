@@ -5,13 +5,13 @@ description: Decides when Meta should optimise for booked calls, qualified leads
 
 # When should Meta chase sales or calls instead of leads?
 
-Step U of the engine (Part 5, Scale). Say "Step U.<letter>: <name>" as each step runs.
+Step V of the engine (Part 5, Scale). Say "Step V.<letter>: <name>" as each step runs.
 
 ## When it runs
 - Leads are plentiful but low quality.
 - The tracking sheet shows the deeper result building up.
-- Inside V `weekly-readout`, as a quick check.
-Next skill: L `launch-build` (the new ad set, as a draft), then O `kill-or-keep` to pick the winner after 7 days.
+- Inside W `weekly-readout`, as a quick check.
+Next skill: M `launch-build` (the new ad set, as a draft), then P `kill-or-keep` to pick the winner after 7 days.
 
 ## Inputs
 Read `my-ads-profile.md` and `ads-tracker.md` first.
@@ -30,7 +30,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 
 **D. Verdict.** Not yet → what's missing, and the date or volume to look again. Ready → plan the switch ("How to switch without breaking what works"): a new ad set with the winners, optimised for the deeper event, its budget, the 7-day comparison. Off-line sales with no send-back → recommend setting it up ("Sending results back from the CRM").
 
-**E. Hand over.** The plan to L `launch-build` (builds the new ad set as a draft, after the user's yes). Add the comparison date to the tracking sheet.
+**E. Hand over.** The plan to M `launch-build` (builds the new ad set as a draft, after the user's yes). Add the comparison date to the tracking sheet.
 
 **F.** Update "Current step" and "Next step" in the profile.
 
@@ -44,12 +44,12 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 1. One line: "<Stay on <event>: reason, look again <when> | Ready: test <event> beside <current> for 7 days>."
 2. The counts and the three checks.
 3. The switch plan, if ready.
-4. Next: L `launch-build`, or the look-again date.
+4. Next: M `launch-build`, or the look-again date.
 
 Statuses: `pass` · `fix` (tracking of the deeper event not reliable) · `needs_data`.
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
-- Plans only; L `launch-build` builds, as a draft, after the user's yes.
+- Plans only; M `launch-build` builds, as a draft, after the user's yes.
 - Reads the account and connected tools; changes nothing here.
 - Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

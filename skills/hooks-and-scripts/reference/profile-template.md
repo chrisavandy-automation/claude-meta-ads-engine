@@ -34,10 +34,13 @@ Last updated: <date>
 - What I've tried: <one or two lines, or "nothing yet">
 - Monthly budget I'm comfortable with: <amount>
 - Who makes the ads: <me on my phone / a designer or editor / AI tools / nobody yet>
+- Who can be on camera: <me / a staff member / a creator I'd pay / an AI presenter / nobody>
+- Templates folder: <my-ads/templates/ (built up as we go) / a link to my own folder of reference ads and templates>
 
 ## Set-up
 - Meta Ads connector connected: <yes / no / can't (reason)>
-- Treg connected (makes ad images in the chat): <yes / no>
+- Treg connected (makes ad images and video in the chat, Claude Code): <yes / no>
+- HyperFrames installed (renders videos from code, Claude Code): <yes / no>
 - Ad account ID: <act_… or "not sure">
 - Pixel or dataset installed: <yes / no / not sure>
 - Website or landing page: <URL or "none yet">
@@ -50,6 +53,9 @@ Last updated: <date>
 - Leads and sales: <CRM or shop connected (which) / export / none>
 - Reviews: <where they live: Google, Trustpilot, site, connected or pasted / none>
 - Other customer words: <emails, DMs, survey answers / none>
+
+## How much I check (Creative gates, only you set this)
+- Gate level: <1 tight (start) / 2 batch / 3 final ad / 4 go or no-go> (see `creative-gates.md`)
 
 ## Standing permissions (only you set these)
 - Switch off ads past the switch-off line without asking (e.g. when a routine runs kill-or-keep): <no / yes>

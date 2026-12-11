@@ -1,50 +1,53 @@
 ---
 name: idea-sheet
-description: Plans the next round of Meta ads (angle, format and offer for each) from customer words, research and past winners. Use when someone says "what ads should I make", "ad ideas", "I need new ads", "creative ideas", "plan the next ads", "what angles should I test", "my ads are getting tired", or after market research.
+description: Plans the next round of Meta ads (angle, hook, static or video, and the format each copies) from customer words, research and past winners. Use when someone says "what ads should I make", "ad ideas", "I need new ads", "creative ideas", "plan the next ads", "what angles should I test", "my ads are getting tired", or after market research.
 ---
 
 # What should my next ads be about?
 
-Step E of the engine (Part 2, Creative). Say "Step E.<letter>: <name>" as each step runs.
+Step E of the engine (Part 1, Foundations: the last one, and the hand-over to Creative). Say "Step E.<letter>: <name>" as each step runs.
 
 ## When it runs
-- After D `market-research`, or straight away if they know their market.
-- Every new test round, including when Q `next-iterations` asks for replacements.
+- After C `market-research`, or straight away if they know their market.
+- Every new test round, including when R `next-iterations` asks for replacements.
 Next skill: F `hooks-and-scripts`.
 
 ## Inputs
-Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer voice + competitor ads) and any past results.
+Read `my-ads-profile.md` first, then the latest `market-research-*.md` (customer voice + competitor ads), any past results, and the templates folder (profile, "Templates folder"; default `my-ads/templates/`).
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, to whom, and what's the next step you want people to take?
   2. What do customers say they love, and what nearly stopped them buying?
-  3. What can you film or photograph (you on camera, the work, the product, nothing)?
-- No research file? Run D `market-research` first; customer words are what this sheet is built from.
+  3. What can you film or photograph, and who can be on camera (you, staff, a creator, an AI presenter, nobody)?
+- No research file? Run C `market-research` first; customer words are what this sheet is built from.
+- No templates folder yet: fine. Every row is a "recreate" until the folder fills up (`reference/idea-grid.md`, "Template, recreate or wildcard").
 
 ## Steps
-**A. Gather angles and proven formats.** Angles from the sources in order (`reference/idea-grid.md`, "Where angles come from"), each as a kind + one line, quoting customer words where you have them. Proven formats from the research's competitor table (`idea-grid.md`, "Proven formats first"): advertiser, days, link, layout.
+**A. Gather angles and proven formats.** Angles from the sources in order (`reference/idea-grid.md`, "Where angles come from"), each as a kind + one line, quoting customer words where you have them. Proven formats from the research's competitor table (`idea-grid.md`, "Proven formats first"): advertiser, days, link, layout, and whether it's a static or a video.
 
 **B. Pick the test.** Decide what this round tests ("One thing at a time"). First round, or no winners yet: test angles. A winning angle exists: test formats or new hooks on it.
 
-**C. How many ads.** Work out the number from their budget (rules of thumb, section 5, "New ads per round"); say the sum in one line. Then fill one row per ad, **proven formats first**: proven or to try, the ad it's modelled on, angle, hook type and hook idea, recipe, format, the proof it uses, where the idea came from. At most 1–2 "to try" rows. Cover different kinds of angle in an angle test.
+**C. How many ads, and how many of each kind.** Work out the number from their budget (rules of thumb, section 5, "New ads per round"), then the statics v video split from what they can make ("Statics v video"). Say both sums in one line.
 
-**C2. Pick the hook (HOME H).** For each ad, the hook type (H1–H11) and the recipe (R1–R10) that fits its angle and format (`reference/idea-grid.md`, "HOME H"). In an angle test, vary the angle and keep hook types comparable; in a hook test, keep the angle and vary the hook type.
+**D. Match each proven format to the templates folder.** For each proven competitor ad: does a format card in the templates folder have the same layout and beats? Yes → **template**. No, but it's a strong proven ad → **recreate** (I `produce-ads` builds its card from the competitor's layout first). Weak or one-off → leave it out. Never a format with nothing behind it: no freestyling.
 
-**D. Fit the formats to what they can make.** Only formats they can actually produce this week. No one on camera → text on screen, voiceover, images.
+**E. Fill one row per ad, proven formats first:** static or video, the format card (or the competitor ad to recreate, with its link), template / recreate / wildcard, angle, hook type and hook idea (HOME H, `idea-grid.md`), recipe, the proof it uses, where the idea came from. At most one wildcard per round (a format from the folder nobody in this market runs yet, to try). Cover different kinds of angle in an angle test.
 
-**E. One offer (HOME O).** The locked offer from the profile (C `offer-check`) for every ad in the round, word for word, plus the true believability lines, so the hooks and formats are compared fairly. No offer yet → run C `offer-check` first.
+**F. Fit the formats to what they can make.** Only formats whose "needs" they have this week (the card says; no one on camera strikes talking head and presenter formats unless they choose an AI presenter).
 
-**F. Save.** `scripts/idea-sheet-round-<n>.md`, with spares listed for next round. Update "Current step" and "Next step" in the profile.
+**G. One offer (HOME O).** The locked offer from the profile (D `offer-check`) for every ad in the round, word for word, plus the true believability lines, so the hooks and formats are compared fairly. No offer yet → run D `offer-check` first.
+
+**H. Save and hand over.** `scripts/idea-sheet-round-<n>.md`, with spares for next round. Update "Current step" and "Next step" in the profile. This is the hand-over from Foundations to Creative: show it and stop for the user's yes at every gate level (`reference/creative-gates.md`).
 
 ## Decision rules
-- Proven formats first, then at most 1–2 to try. Mirror the layout, never the words or pictures.
+- Proven formats first; every row starts from a template or a recreated competitor format. At most one wildcard. Mirror the layout, never the words, pictures or logo.
 - Customer words beat clever words.
 - One thing tested per round; if the round mixes, say what can't be concluded.
 - Proof makes ads work: note the proof each ad uses.
 
 ## Output
-1. One line: "Round <n>: <n> ads (what <budget>/day can test fairly), testing <angles|formats|hooks> with <offer>; hook types <list>."
+1. One line: "Round <n>: <n> ads (<s> statics, <v> videos; what <budget>/day can test fairly), testing <angles|formats|hooks> with <offer>; <t> from templates, <r> to recreate."
 2. The idea sheet (one row per ad + spares).
-3. Next: "Next is F `hooks-and-scripts`, to write these. Shall I start?"
+3. Next: "Foundations done. Next is Creative, starting with F `hooks-and-scripts`. Shall I start?"
 
 Statuses: `pass` · `needs_data` (no idea what customers want or object to; ask for reviews or a call note).
 

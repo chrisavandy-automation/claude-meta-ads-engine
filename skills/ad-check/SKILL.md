@@ -10,7 +10,7 @@ Step G of the engine (Part 2, Creative). Say "Step G.<letter>: <name>" as each s
 ## When it runs
 - After F `hooks-and-scripts`, on every ad in the round.
 - An ad was rejected by Meta.
-- P `where-its-breaking` points at the ad itself.
+- Q `where-its-breaking` points at the ad itself.
 Next skill: H `creative-brief` (new ads), or back to the skill that sent them here.
 
 ## Inputs
@@ -32,7 +32,7 @@ Read `my-ads-profile.md` first.
 
 **E. Rewrite the weakest part.** The lowest-scoring check (or the first allowed fix), rewritten in their voice. Show before and after. Don't rewrite what already scores 2.
 
-**F. Save** the scores and rewrites into the script file (or `scripts/ad-check-<date>.md`). Update "Current step" and "Next step" in the profile.
+**F. Save** the scores and rewrites into the script file (or `scripts/ad-check-<date>.md`). Update "Current step" and "Next step" in the profile. At gate level 2 and above (`reference/creative-gates.md`) a rewrite that lifts the score is applied without asking; at level 1 the user picks.
 
 ## Decision rules
 - Allowed comes before score: a 14/14 ad that breaks Meta's rules won't run. Heads-ups are the user's call.

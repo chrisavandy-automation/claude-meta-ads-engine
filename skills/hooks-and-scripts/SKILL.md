@@ -13,8 +13,8 @@ Step F of the engine (Part 2, Creative). Say "Step F.<letter>: <name>" as each s
 Next skill: G `ad-check`.
 
 ## Inputs
-Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-round-*.md` first (it holds each ad's hook type, recipe and the offer).
-- **No offer locked?** Run C `offer-check` first; HOME needs one fixed offer.
+Read `my-ads-profile.md` (especially "My offer" and "How much I check") and the latest `idea-sheet-round-*.md` first (it holds each ad's hook type, recipe, offer, and the format card each ad copies).
+- **No offer locked?** Run D `offer-check` first; HOME needs one fixed offer.
 - **No idea sheet?** Ask for the angle and format of each ad, or run E `idea-sheet` quickly.
 - **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, where, and what's the first step you offer?
@@ -24,7 +24,7 @@ Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-roun
 ## Steps
 **A. Read the idea sheet**: each ad's hook type and recipe, the offer and the proof available. The idea sheet made HOME's decisions (H: hook type, O: offer); this skill writes the words.
 
-**B. Check the recipe** each ad was given (`reference/home.md`, "The 10 recipes"). No hook type or recipe on the sheet: pick one here and say so.
+**B. Check the recipe and the card** each ad was given (`reference/home.md`, "The 10 recipes"). No hook type or recipe on the sheet: pick one here and say so. Read the ad's format card (templates folder): its slots (headline, lines, on-screen text, voiceover, end card) and how long each can be. The words are written into those slots, so the ad can be made without rewriting. A "recreate" row has no card yet: write to the competitor ad's layout (how many lines, where they sit) and say so.
 
 **C. Write the hook lines** (HOME H): 1–3 per ad by the rule in rules of thumb section 5, in the hook type the idea sheet chose (extra hooks may try a second type), each ticking who + problem (and often the offer).
 
@@ -34,7 +34,7 @@ Read `my-ads-profile.md` (especially "My offer") and the latest `idea-sheet-roun
 
 **F. Write the ad text:** primary text (hook in the first ~125 characters), headline, button. The first word of the primary text and of the headline is the strongest true word or an action ("The first word" in `reference/home.md`).
 
-**G. Self-check** against the hook rules and the writing rules (no personal-attribute questions, numbers from the user). Point to one or two matching real ads in `reference/examples.md` for inspiration.
+**G. Self-check** against the hook rules and the writing rules (no personal-attribute questions, numbers from the user). Point to one or two matching real ads in `reference/examples.md` for inspiration. At gate level 1, show each script and stop for the user's yes; at 2 and above, carry on to G `ad-check` (`reference/creative-gates.md`).
 
 **H. Save** `scripts/scripts-round-<n>.md` in the format in `reference/script-file.md`, each ad tagged with its code, hook code and recipe. Update "Current step" and "Next step" in the profile.
 

@@ -4,23 +4,23 @@ Market research in the engine follows the 6C method (Sean Ferris, from his free 
 
 | C | Where | What it proves | Step |
 |---|---|---|---|
-| C1 Controls | Your own best ads, posts, flyers, emails, pages | What your market already responded to | D.B |
-| C2 Customers | Your reviews, and a few past customers asked 5 questions | Why real people bought | D.C |
-| C3 Conversations | Sales calls and phone notes | Why people bought, and why they didn't | D.D |
-| C4 Competitors | Meta Ad Library, their websites and prices | What the market is told, and what nobody says | D.E |
-| C5 Communities | Forums, Reddit, review sites, Facebook groups | The words people use. Language only, unverified | D.F |
-| C6 Creators | Organic videos in the niche | Hooks, angles and formats people watch | D.G |
+| C1 Controls | Your own best ads, posts, flyers, emails, pages | What your market already responded to | C.B |
+| C2 Customers | Your reviews, and a few past customers asked 5 questions | Why real people bought | C.C |
+| C3 Conversations | Sales calls and phone notes | Why people bought, and why they didn't | C.D |
+| C4 Competitors | Meta Ad Library, their websites and prices | What the market is told, and what nobody says | C.E |
+| C5 Communities | Forums, Reddit, review sites, Facebook groups | The words people use. Language only, unverified | C.F |
+| C6 Creators | Organic videos in the niche | Hooks, angles and formats people watch | C.G |
 
 C1–C3 are your own (they prove people pay). C4–C6 are outside (they show the market). **Weight every finding by how much proof there is that people buy for that reason.** A forum moan and a paying customer are not the same thing.
 
 **Time:** one batch, two days at most. Stop when the done test (below) passes. A new business with no customers yet has C1–C3 empty: do C4–C6, ask the owner what customers say to them face to face, and mark the file `hypothesis`.
 
-## C1 Controls (step D.B)
+## C1 Controls (step C.B)
 - Gather the best of what's already been used: the longest-running or cheapest ads, organic posts or videos that got about five times their normal views (the audience voted), flyers that brought calls, the website page most leads come from.
 - Ask: what do these have in common? The feeling, the promise, the proof, the hook style, the format. Quote the lines that carry each. Then: what does none of them do?
 - None yet: skip it and say so.
 
-## C2 Customers (step D.C)
+## C2 Customers (step C.C)
 - **Reviews:** up to ~50 of theirs, plus competitors' 2–3 star ones (what the market hates about the usual option).
 - **Ask 3–5 past customers** (a text, a call, or a short form on the thank-you page), these five questions:
   1. What happened that made you decide "I'm sorting this now"?
@@ -30,13 +30,13 @@ C1–C3 are your own (they prove people pay). C4–C6 are outside (they show the
   5. What made you nervous about buying?
   Question 3 gives the real competitor list, in a buyer's words. Question 5 gives the objection that stopped everyone who didn't buy. A small thank-you (a discount on the next job) helps; frame it as "so we can do a better job for you".
 
-## C3 Conversations (step D.D)
+## C3 Conversations (step C.D)
 - Sales calls, phone notes or quote-visit notes: up to the last 100, **read 20 at a time** so nothing gets skimmed.
 - The **5 and 5:** for the ones that bought, the top five reasons, in their words; for the ones that didn't, the objection that ended it. Plus the objections that came up just before people bought anyway.
 - Merge the batches into one page: reasons people buy, reasons they don't.
 - Leads and sales data (CRM, booking tool, payments) sits here too: what actually sells, average value, how long people take to decide.
 
-## C4 Competitors (step D.E)
+## C4 Competitors (step C.E)
 **Who:** 3–5 direct competitors, 2–3 bigger brands selling to the same people, 1–2 businesses in another trade that sell the same way (e.g. another local service that books a free visit). Confirm the list in one line.
 
 **Meta Ad Library** (facebook.com/ads/library): country, "All ads", search by name and by keyword. Keep the long runners (rules of thumb, section 5). Record for each ad worth studying:
@@ -61,11 +61,11 @@ C1–C3 are your own (they prove people pay). C4–C6 are outside (they show the
 
 **Fair use:** learn from the angle, the structure and the offer. Never copy wording, images, logos or claims, and never use a competitor's name in a way that misleads.
 
-## C5 Communities (step D.F)
+## C5 Communities (step C.F)
 - Reddit, consumer forums, review sites, local Facebook groups, YouTube comments. Searches: "[thing] worth it", "[thing] rip off", "[thing] reviews", "tried [fix] didn't work", "best way to [solve problem]".
 - Take the **exact phrasing and the objections**. Don't make decisions from it: reviews lean to 5 and 1 star. Check anything here against C1–C4. Mark it "language only, unverified".
 
-## C6 Creators (step D.G)
+## C6 Creators (step C.G)
 - The top organic creators and trades accounts in the niche (TikTok, Instagram, YouTube Shorts, Facebook). Sort by views where you can; look at their top five.
 - Take the **hook, angle and format**, never the words. The topic is theirs; the structure is fair game.
 - Optional: a fresh account that only follows the niche, so the feed shows the market.
@@ -84,7 +84,7 @@ C1–C3 are your own (they prove people pay). C4–C6 are outside (they show the
 
 Quote word for word and tag each line with its C and source (call date, review site, link), so anyone asking "where's that from?" gets an answer.
 
-## The research brief (step D.J saves this at the top of the file)
+## The research brief (step C.J saves this at the top of the file)
 | Field | Content |
 |---|---|
 | #1 want (their words) | |
@@ -100,7 +100,7 @@ Quote word for word and tag each line with its C and source (call date, review s
 | 10 ad angles, each with its evidence and C | |
 | Hooks and formats to model (links) | |
 
-## The done test (step D.I)
+## The done test (step C.I)
 Research is done when you can:
 1. Say their **number one want, in their words**.
 2. Say their **number one fear, in their words**.
